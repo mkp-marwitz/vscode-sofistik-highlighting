@@ -1,0 +1,14 @@
+{
+  "name": "SOFiSTiK RAW",
+  "scopeName": "source.sofistik-raw",
+  "patterns": [
+    {
+      "name": "comment.line.raw.sofistik",
+      "match": "^\\s*[-=*]{3,}.*$"
+    },
+    {
+      "name": "constant.numeric.sofistik",
+      "match": "(?<![A-Za-z_])[-+]?(?:\\d+\\.\\d*|\\.\\d+|\\d+)(?:[Ee][-+]?\\d+)?(?![A-Za-z_])"
+    }
+  ]
+}

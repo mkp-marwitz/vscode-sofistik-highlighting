@@ -1,0 +1,26 @@
+{
+  "+PROG block": {
+    "prefix": "+PROG",
+    "body": [
+      "+PROG ${1:ASE}",
+      "KOPF ${2:description}",
+      "$0",
+      "ENDE"
+    ],
+    "description": "SOFiSTiK +PROG ... ENDE block"
+  },
+  "SOFILOAD LF": {
+    "prefix": "lf",
+    "body": [
+      "LF ${1:1} TYP ${2:G} BEZ '${3:Lastfall}'"
+    ],
+    "description": "German SOFILOAD load case"
+  },
+  "SOFIMSHA node": {
+    "prefix": "knot",
+    "body": [
+      "KNOT NR ${1:1} X ${2:0.0} Y ${3:0.0} Z ${4:0.0}"
+    ],
+    "description": "German node definition"
+  }
+}

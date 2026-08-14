@@ -1,0 +1,7 @@
++PROG SOFILOAD urs:1
+KOPF 'statische Belastung'
+$ECHO ACT WERT JA
+ECHO VOLL EXTR
+LF 1 TYP G BEZ 'Eigengewicht'
+LINE REF BGRP NR 100 P1 232
+ENDE

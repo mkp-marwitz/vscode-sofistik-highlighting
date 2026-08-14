@@ -1,0 +1,66 @@
+
+'use strict';
+const vscode = require('vscode');
+const fs = require('fs');
+const path = require('path');
+let cache = new Map(); let diag; let index = emptyIndex();
+const ENT = new Set(['NODE','KNOT','GRP','GRUP','LC','LF','BEAM','STAB','QUAD','BRIC','TRUS','CABL','SPRI','FEDE','DAMP','MASS','MAT','MATE','NMAT','SECT','SREC','SLN','SAR','SPT']);
+const CTRL = new Set(['PROG','+PROG','$PROG','-PROG','END','ENDE','HEAD','KOPF','LOOP','ENDLOOP','IF','ELSEIF','ELSE','ENDIF','LET','STO','DEL','DBG','PRT','TXA','TXB','TXE']);
+function activate(ctx){
+  diag = vscode.languages.createDiagnosticCollection('sofistik'); ctx.subscriptions.push(diag);
+  ctx.subscriptions.push(vscode.languages.registerCompletionItemProvider('sofistik', new Completion(ctx), ' ', '\t'));
+  ctx.subscriptions.push(vscode.languages.registerInlineCompletionItemProvider('sofistik', new Inline(ctx)));
+  ctx.subscriptions.push(vscode.languages.registerHoverProvider('sofistik', new Hover(ctx)));
+  ctx.subscriptions.push(vscode.languages.registerDocumentSymbolProvider('sofistik', new Symbols()));
+  ctx.subscriptions.push(vscode.languages.registerFoldingRangeProvider('sofistik', new Folding()));
+  ctx.subscriptions.push(vscode.languages.registerDefinitionProvider('sofistik', new Defs()));
+  ctx.subscriptions.push(vscode.languages.registerReferenceProvider('sofistik', new Refs()));
+  ctx.subscriptions.push(vscode.commands.registerCommand('sofistik.reloadKeywordData',()=>{cache.clear();vscode.window.showInformationMessage('SOFiSTiK keyword data reloaded.')}));
+  ctx.subscriptions.push(vscode.commands.registerCommand('sofistik.showDetectedContext',()=>{const e=vscode.window.activeTextEditor;if(!e)return;const c=context(ctx,e.document,e.selection.active.line);const db=load(ctx,c.version,c.language);vscode.window.showInformationMessage(`SOFiSTiK ${c.version}/${c.language}, module: ${c.module||'none'}, loaded modules: ${Object.keys(db).length}`)}));
+  ctx.subscriptions.push(vscode.commands.registerCommand('sofistik.rebuildWorkspaceIndex',async()=>{await rebuild();vscode.window.showInformationMessage(stats())}));
+  ctx.subscriptions.push(vscode.commands.registerCommand('sofistik.showWorkspaceIndexStats',async()=>{await ensure();vscode.window.showInformationMessage(stats())}));
+  ctx.subscriptions.push(vscode.workspace.onDidOpenTextDocument(d=>validate(ctx,d)));
+  ctx.subscriptions.push(vscode.workspace.onDidSaveTextDocument(async d=>{validate(ctx,d);await rebuild()}));
+  if(vscode.window.activeTextEditor) validate(ctx,vscode.window.activeTextEditor.document); rebuild();
+}
+function deactivate(){}
+function emptyIndex(){return{ready:false,defs:new Map(),refs:new Map(),files:0,defsCount:0,refsCount:0}}
+function up(s){return(s||'').toUpperCase()} function strip(s){let c=s.length; for(const m of ['!','//']){let i=s.indexOf(m); if(i>=0&&i<c)c=i} let d=s.search(/(?<!\$)\$(?!\$)(?!\()/); if(d>=0&&d<c)c=d; return s.slice(0,c)}
+function configLang(doc){const l=vscode.workspace.getConfiguration('sofistik').get('language')||'auto'; if(l!=='auto') return l; const sample=doc.getText(new vscode.Range(0,0,Math.min(doc.lineCount,250),0)).toUpperCase(); let de=(sample.match(/\b(KOPF|ENDE|STEU|LF|BEZ|TYP|WERT|NR)\b/g)||[]).length; let en=(sample.match(/\b(HEAD|END|CTRL|LC|TITL|TYPE|VAL|NO)\b/g)||[]).length; return de>en?'de':'en'}
+function context(ctx,doc,line){let cfg=vscode.workspace.getConfiguration('sofistik'),v=cfg.get('version')||'2026',l=configLang(doc),t0=doc.lineCount?doc.lineAt(0).text:'',m=t0.match(/@\s*SOFiSTiK\s+(2018|2020|2022|2023|2024|2025|2026)(?:-\d\d?)?(?:\s+(EN|DE))?/i); if(m){v=m[1]; if(m[2]) l=m[2].toLowerCase()} let mod=null; for(let i=0;i<=Math.min(line,doc.lineCount-1);i++){let x=strip(doc.lineAt(i).text),p=x.match(/^\s*[\$\+-]?PROG\s+([A-Za-z0-9_]+)/i); if(p)mod=up(p[1]); if(/^\s*(END|ENDE)\b/i.test(x))mod=null} return{version:v,language:l,module:mod}}
+function load(ctx,v,l){for(const k of [`${v}.${l}`,`${v}.en`,`${v}.de`,'2026.en','2026.de']){if(cache.has(k))return cache.get(k);let p=path.join(ctx.extensionPath,'data','commands',`sofistik.${k}.json`);if(fs.existsSync(p)){let d=JSON.parse(fs.readFileSync(p,'utf8'));cache.set(k,d);return d}}return{}}
+function loadOther(ctx,v,l){return load(ctx,v,l==='de'?'en':'de')}
+function mergedModule(ctx,c){let a=load(ctx,c.version,c.language)[c.module]||{}, b=loadOther(ctx,c.version,c.language)[c.module]||{}; return Object.assign({}, b, a)}
+function info(doc,line){let text=strip(doc.lineAt(line).text), toks=text.trim().split(/\s+|;|(?=#)/).filter(Boolean); return{text,toks,cmd:toks[0]?up(toks[0]):null}}
+function cols(text){let t=[],i=0,n=text.length;while(i<n){while(i<n&&/\s/.test(text[i]))i++;if(i>=n)break;if(text[i]===';'){i++;continue}if(text[i]==="'"||text[i]==='"'){let q=text[i],j=i+1;while(j<n&&text[j]!==q)j++;j=j<n?j+1:j;t.push(text.slice(i,j));i=j;continue}let s=i;while(i<n&&!/\s/.test(text[i])&&text[i]!==';')i++;t.push(text.slice(s,i))}return t}
+function posCols(text){return cols(text).filter(t=>t[0]==="'"||t[0]==='"'||!t.includes('='))}
+function params(def){let ps=new Set(),en=new Map(),prev=null;if(Array.isArray(def))for(const x of def){if(typeof x==='string'){prev=up(x);ps.add(prev)}else if(Array.isArray(x)&&prev)en.set(prev,x.map(String));else if(x&&typeof x==='object')Object.keys(x).forEach(k=>ps.add(up(k)))}else if(def&&typeof def==='object')Object.entries(def).forEach(([k,v])=>{ps.add(up(k)); if(Array.isArray(v))en.set(up(k),v.map(String))}); return{params:[...ps].sort(),enums:en}}
+function ci(label,kind,detail){let x=new vscode.CompletionItem(label,kind);x.detail=detail;x.insertText=label;return x}
+class Completion{constructor(ctx){this.ctx=ctx} provideCompletionItems(doc,pos){const c=context(this.ctx,doc,pos.line),db=Object.assign({},load(this.ctx,c.version,'en'),load(this.ctx,c.version,'de')),inf=info(doc,pos.line),pre=strip(doc.lineAt(pos.line).text.slice(0,pos.character)); if(!c.module||/^\s*[\$\+-]?PROG\s+[A-Za-z0-9_]*$/i.test(pre))return Object.keys(db).sort().map(m=>ci(m,vscode.CompletionItemKind.Module,'SOFiSTiK module')); const mdb=mergedModule(this.ctx,c); if(/^\s*[A-Za-z0-9_]*$/.test(pre))return Object.keys(mdb).sort().map(r=>ci(r,vscode.CompletionItemKind.Keyword,`${c.module} record`)); let d=mdb[inf.cmd]; if(!d)return[];let p=params(d),items=[],tt=inf.toks.map(up),last=tt.at(-1),prev=tt.at(-2),ev=(prev&&p.enums.get(prev))||(last&&p.enums.get(last)); if(ev)ev.forEach(v=>items.push(ci(v,vscode.CompletionItemKind.Value,`${inf.cmd} enum`))); p.params.forEach(v=>items.push(ci(v,vscode.CompletionItemKind.Property,`${inf.cmd} parameter`))); return items}}
+class Inline{constructor(ctx){this.ctx=ctx} provideInlineCompletionItems(doc,pos){let pre=strip(doc.lineAt(pos.line).text.slice(0,pos.character)),m=pre.match(/^\s*([A-Za-z][A-Za-z0-9_]*)\s*$/); if(!m)return[];let c=context(this.ctx,doc,pos.line); if(!c.module)return[];let mdb=mergedModule(this.ctx,c),typed=up(m[1]),cmd=Object.keys(mdb).find(x=>x===typed)||Object.keys(mdb).find(x=>x.startsWith(typed)); if(!cmd)return[]; let p=params(mdb[cmd]).params, order=c.language==='de'?['NR','TYP','BEZ','X','Y','Z','GRP','LF','WERT','OPT']:['NO','TYPE','TITL','X','Y','Z','GRP','LC','VAL','OPT']; let sel=p.filter(x=>order.includes(x)).slice(0,6); if(!sel.length)sel=p.slice(0,5); let s=(cmd===typed?'':cmd.slice(typed.length))+(sel.length?' '+sel.join(' '):''); return s.trim()?[new vscode.InlineCompletionItem(s,new vscode.Range(pos,pos))]:[]}}
+class Hover{constructor(ctx){this.ctx=ctx} provideHover(doc,pos){let r=doc.getWordRangeAtPosition(pos,/[A-Za-z_][A-Za-z0-9_-]*/); if(!r)return; let w=up(doc.getText(r)),c=context(this.ctx,doc,pos.line),mdb=c.module?mergedModule(this.ctx,c):null,md=new vscode.MarkdownString(); if(mdb&&mdb[w]){let p=params(mdb[w]);md.appendMarkdown(`**${w}**\n\nRecord in module **${c.module}** (${c.language}).\n\n`); if(p.params.length)md.appendMarkdown(`Parameters: ${p.params.slice(0,40).join(', ')}${p.params.length>40?', ...':''}\n`); return new vscode.Hover(md,r)} if(mdb){let hits=[];Object.entries(mdb).forEach(([cmd,d])=>{if(params(d).params.includes(w))hits.push(cmd)}); if(hits.length){md.appendMarkdown(`**${w}**\n\nParameter in module **${c.module}** (${c.language}).\n\nRecords: ${hits.slice(0,20).join(', ')}${hits.length>20?', ...':''}`);return new vscode.Hover(md,r)}}}}
+class Symbols{provideDocumentSymbols(doc){let out=[],cur=null;for(let i=0;i<doc.lineCount;i++){let l=doc.lineAt(i).text,p=l.match(/^\s*[\$\+-]?PROG\s+([A-Za-z0-9_]+)/i);if(p){let r=new vscode.Range(i,0,i,l.length);cur=new vscode.DocumentSymbol(`+PROG ${up(p[1])}`,'SOFiSTiK module',vscode.SymbolKind.Module,r,r);out.push(cur);continue}let h=l.match(/^\s*(HEAD|KOPF)\s*(.*)$/i);if(h){let r=new vscode.Range(i,0,i,l.length),s=new vscode.DocumentSymbol(`${up(h[1])} ${h[2].trim()}`.trim(),'',vscode.SymbolKind.String,r,r);cur?cur.children.push(s):out.push(s)}let lc=l.match(/^\s*(LC|LF)\s+([0-9]+)/i);if(lc&&cur){let r=new vscode.Range(i,0,i,l.length);cur.children.push(new vscode.DocumentSymbol(`${up(lc[1])} ${lc[2]}`,'load case',vscode.SymbolKind.Number,r,r))}}return out}}
+function isFullCommentLine(t){return /^(!|\$|\/\/)/.test(t.trim())}
+class Folding{provideFoldingRanges(doc){let rs=[],st=[];for(let i=0;i<doc.lineCount;i++){let l=strip(doc.lineAt(i).text);if(/^\s*([\$\+-]?PROG|LOOP|IF|#if)\b/i.test(l))st.push(i);if(/^\s*(END|ENDE|ENDLOOP|ENDIF|#endif)\b/i.test(l)&&st.length){let s=st.pop();if(i>s)rs.push(new vscode.FoldingRange(s,i))}}
+  let i=0;
+  while(i<doc.lineCount){
+    if(isFullCommentLine(doc.lineAt(i).text)){let j=i;while(j<doc.lineCount&&isFullCommentLine(doc.lineAt(j).text))j++;if(j-i>1)rs.push(new vscode.FoldingRange(i,j-1,vscode.FoldingRangeKind.Comment));i=j}
+    else i++
+  }
+  return rs
+}}
+function key(k,id){return `${up(k)}:${String(id).toUpperCase()}`} function add(map,k,id,uri,range){let kk=key(k,id);if(!map.has(kk))map.set(kk,[]);map.get(kk).push({uri,range})}
+function tokens(line){let a=[],re=/[A-Za-z_][A-Za-z0-9_]*|[-+]?\d+(?:\.\d+)?/g,m;while((m=re.exec(strip(line))))a.push({text:m[0],start:m.index,end:m.index+m[0].length});return a}
+function idOf(t){let u=t.map(x=>up(x.text)),i=u.findIndex(x=>['NO','NR','LC','LF'].includes(x));if(i>=0&&t[i+1])return t[i+1]; if(t[1]&&/^[-+]?\d/.test(t[1].text))return t[1];return null}
+async function rebuild(){index=emptyIndex();let files=await vscode.workspace.findFiles('**/*.{dat,inc,sofistik}','**/{node_modules,.git}/**',2000);index.files=files.length;for(let uri of files){try{let d=await vscode.workspace.openTextDocument(uri);for(let i=0;i<d.lineCount;i++){let t=tokens(d.lineAt(i).text);if(!t.length)continue;let cmd=up(t[0].text),id=idOf(t);if(ENT.has(cmd)&&id){let r=new vscode.Range(i,id.start,i,id.end);add(index.defs,cmd,id.text,d.uri,r);add(index.refs,cmd,id.text,d.uri,r);index.defsCount++;index.refsCount++}for(let j=0;j<t.length-1;j++){let k=up(t[j].text),n=t[j+1];if(ENT.has(k)&&/^[-+]?\d/.test(n.text)){add(index.refs,k,n.text,d.uri,new vscode.Range(i,n.start,i,n.end));index.refsCount++}}}}catch{}}index.ready=true}
+async function ensure(){if(!index.ready)await rebuild()} function stats(){return `SOFiSTiK workspace index: ${index.files} files, ${index.defsCount} definitions, ${index.refsCount} references.`}
+function entityAt(doc,pos){let t=tokens(doc.lineAt(pos.line).text),tok=t.find(x=>pos.character>=x.start&&pos.character<=x.end);if(!tok)return null;let inf=info(doc,pos.line),cmd=up(inf.cmd); if(ENT.has(cmd)){let id=/^[-+]?\d/.test(tok.text)?tok:idOf(t);return id?{kind:cmd,id:id.text}:null}let ix=t.indexOf(tok),prev=ix>0?up(t[ix-1].text):null;if(prev&&ENT.has(prev)&&/^[-+]?\d/.test(tok.text))return{kind:prev,id:tok.text};return null}
+class Defs{async provideDefinition(doc,pos){await ensure();let e=entityAt(doc,pos);return e?(index.defs.get(key(e.kind,e.id))||[]).map(x=>new vscode.Location(x.uri,x.range)):undefined}}
+class Refs{async provideReferences(doc,pos){await ensure();let e=entityAt(doc,pos);return e?(index.refs.get(key(e.kind,e.id))||[]).map(x=>new vscode.Location(x.uri,x.range)):[]}}
+// tblCols/tblOn track the positional (non keyword=value) column count of the
+// last recognized record so that matching-shape follow-up rows (tabular
+// continuation data) aren't flagged, since indentation in CADINP is arbitrary.
+// Lines ending in $$ continue on the next physical line, so that next line
+// isn't itself checked against the record database.
+function validate(ctx,doc){if(doc.languageId!=='sofistik'||!vscode.workspace.getConfiguration('sofistik').get('enableDiagnostics'))return;let ds=[],tblCols=-1,tblOn=false;for(let i=0;i<doc.lineCount;i++){if(i>0&&strip(doc.lineAt(i-1).text).trim().endsWith('$$'))continue;let c=context(ctx,doc,i),mdb=c.module?mergedModule(ctx,c):null,inf=info(doc,i);if(!mdb||!inf.cmd||CTRL.has(inf.cmd)||/^[#@!$]/.test(inf.text.trim()))continue;if(mdb[inf.cmd]){tblCols=Math.max(posCols(inf.text).length-1,0);tblOn=true;continue}if(tblOn&&posCols(inf.text).length===tblCols)continue;tblOn=false;let s=Math.max(doc.lineAt(i).text.search(/\S/),0);ds.push(new vscode.Diagnostic(new vscode.Range(i,s,i,s+inf.cmd.length),`${inf.cmd} is not known as a ${c.module} record in the loaded SOFiSTiK ${c.language} database.`,vscode.DiagnosticSeverity.Warning))}diag.set(doc.uri,ds)}
+module.exports={activate,deactivate};

@@ -1,0 +1,146 @@
+{
+  "name": "vscode-sofistik-teddy",
+  "displayName": "SOFiSTiK CADINP Support",
+  "description": "VS Code support for SOFiSTiK/TEDDY/CADINP with Teddy-like colors, German and English keyword databases, completion, hover, inline suggestions and navigation.",
+  "version": "0.4.0",
+  "publisher": "local",
+  "engines": {
+    "vscode": "^1.90.0"
+  },
+  "categories": [
+    "Programming Languages",
+    "Themes",
+    "Other"
+  ],
+  "activationEvents": [
+    "onLanguage:sofistik",
+    "onLanguage:sofistik-def",
+    "onLanguage:sofistik-raw"
+  ],
+  "main": "./src/extension.js",
+  "contributes": {
+    "languages": [
+      {
+        "id": "sofistik",
+        "aliases": [
+          "SOFiSTiK",
+          "CADINP",
+          "TEDDY"
+        ],
+        "extensions": [
+          ".dat",
+          ".inc",
+          ".sofistik",
+          ".gra",
+          ".grb",
+          ".results"
+        ],
+        "configuration": "./language-configuration.json"
+      },
+      {
+        "id": "sofistik-raw",
+        "aliases": [
+          "SOFiSTiK RAW"
+        ],
+        "extensions": [
+          ".erg",
+          ".lst",
+          ".prt",
+          ".urs"
+        ]
+      },
+      {
+        "id": "sofistik-def",
+        "aliases": [
+          "SOFiSTiK DEF"
+        ],
+        "filenames": [
+          "sofistik.def"
+        ],
+        "extensions": [
+          ".def"
+        ]
+      }
+    ],
+    "grammars": [
+      {
+        "language": "sofistik",
+        "scopeName": "source.sofistik",
+        "path": "./syntaxes/sofistik.tmLanguage.json"
+      },
+      {
+        "language": "sofistik-raw",
+        "scopeName": "source.sofistik-raw",
+        "path": "./syntaxes/sofistik-raw.tmLanguage.json"
+      },
+      {
+        "language": "sofistik-def",
+        "scopeName": "source.sofistik-def",
+        "path": "./syntaxes/sofistik-def.tmLanguage.json"
+      }
+    ],
+    "themes": [
+      {
+        "label": "SOFiSTiK TEDDY Light",
+        "uiTheme": "vs",
+        "path": "./themes/sofistik-teddy-light-color-theme.json"
+      }
+    ],
+    "snippets": [
+      {
+        "language": "sofistik",
+        "path": "./snippets/sofistik.code-snippets"
+      }
+    ],
+    "configuration": {
+      "title": "SOFiSTiK",
+      "properties": {
+        "sofistik.version": {
+          "type": "string",
+          "default": "2026",
+          "enum": [
+            "2018",
+            "2020",
+            "2022",
+            "2023",
+            "2024",
+            "2025",
+            "2026"
+          ]
+        },
+        "sofistik.language": {
+          "type": "string",
+          "default": "auto",
+          "enum": [
+            "auto",
+            "de",
+            "en"
+          ],
+          "description": "Keyword language for completion/hover. auto detects German/English from the current document."
+        },
+        "sofistik.enableDiagnostics": {
+          "type": "boolean",
+          "default": true
+        }
+      }
+    },
+    "commands": [
+      {
+        "command": "sofistik.showDetectedContext",
+        "title": "SOFiSTiK: Show Detected Context"
+      },
+      {
+        "command": "sofistik.reloadKeywordData",
+        "title": "SOFiSTiK: Reload Keyword Data"
+      },
+      {
+        "command": "sofistik.rebuildWorkspaceIndex",
+        "title": "SOFiSTiK: Rebuild Workspace Index"
+      },
+      {
+        "command": "sofistik.showWorkspaceIndexStats",
+        "title": "SOFiSTiK: Show Workspace Index Stats"
+      }
+    ]
+  }
+}

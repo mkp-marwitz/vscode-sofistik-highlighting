@@ -1,0 +1,69 @@
+{
+  "AQUA": {
+    "HEAD": {},
+    "UNIT": { "TYPE": null },
+    "MATE": { "NO": null, "TYPE": ["CONC", "STEE", "ALUM", "TIMB"], "E": null, "GAM": null, "MUE": null },
+    "NORM": { "TYPE": null },
+    "STEE": { "NO": null, "TYPE": null },
+    "CONC": { "NO": null, "TYPE": null },
+    "SREC": { "NO": null, "MNO": null, "H": null, "B": null },
+    "SECT": { "NO": null, "MNO": null, "A": null, "AY": null, "AZ": null, "IT": null, "IY": null, "IZ": null },
+    "END": {}
+  },
+  "SOFIMSHA": {
+    "HEAD": {},
+    "SYST": { "TYPE": ["3D", "2D", "GIRD"], "GDIV": null },
+    "NODE": { "NO": null, "X": null, "Y": null, "Z": null, "FIX": null, "REF": null },
+    "SPT": { "NO": null, "X": null, "Y": null, "Z": null, "FIX": null },
+    "SLN": { "NO": null, "NPA": null, "NPE": null, "GRP": null, "SNO": null },
+    "SAR": { "NO": null, "GRP": null, "MNO": null, "T": null },
+    "GRP": { "NO": null, "TITL": null },
+    "CTRL": { "OPT": null, "VAL": null },
+    "END": {}
+  },
+  "SOFIMSHC": {
+    "HEAD": {},
+    "NODE": { "NO": null, "X": null, "Y": null, "Z": null, "FIX": null },
+    "BEAM": { "NO": null, "NA": null, "NE": null, "NCS": null, "GRP": null },
+    "QUAD": { "NO": null, "N1": null, "N2": null, "N3": null, "N4": null, "MNO": null, "GRP": null },
+    "GRP": { "NO": null },
+    "END": {}
+  },
+  "SOFILOAD": {
+    "HEAD": {},
+    "LC": { "NO": null, "TYPE": ["G", "Q", "W", "S", "A"], "TITL": null, "FACD": null },
+    "ACT": { "TYPE": null, "PART": null, "GAMU": null, "GAMF": null, "PSI0": null, "PSI1": null, "PSI2": null },
+    "BORE": { "NO": null },
+    "POIN": { "TYPE": ["P", "PG", "PX", "PY", "PZ"], "P": null, "X": null, "Y": null, "Z": null },
+    "LINE": { "TYPE": ["P", "PG", "PX", "PY", "PZ"], "P1": null, "P2": null, "X1": null, "Y1": null, "Z1": null, "X2": null, "Y2": null, "Z2": null },
+    "AREA": { "TYPE": ["P", "PG", "PX", "PY", "PZ"], "P": null, "GRP": null },
+    "COPY": { "LC": null, "FAC": null },
+    "END": {}
+  },
+  "ASE": {
+    "HEAD": {},
+    "SYST": { "PROB": ["LINE", "NONL", "TH2", "TH3"], "PLC": null },
+    "LC": { "NO": null, "TYPE": ["G", "Q", "W", "S", "A"], "FAC": null, "TITL": null },
+    "CTRL": { "OPT": null, "VAL": null },
+    "GRP": { "NO": null, "FAK": null },
+    "ECHO": { "OPT": null, "VAL": null },
+    "END": {}
+  },
+  "DYNA": {
+    "HEAD": {},
+    "CTRL": { "OPT": null, "VAL": null },
+    "EIGE": { "NEIG": null, "FMAX": null, "LC": null, "TYPE": null },
+    "MASS": { "LC": null, "FAC": null, "TYPE": null },
+    "DAMP": { "TYPE": ["RAYL", "MODA"], "A": null, "B": null, "GRP": null },
+    "LC": { "NO": null, "TYPE": null },
+    "STEP": { "N": null, "DT": null },
+    "END": {}
+  },
+  "MAXIMA": {
+    "HEAD": {},
+    "COMB": { "NO": null, "EXTR": ["MAX", "MIN"], "BASE": null, "TITL": null },
+    "ACT": { "TYPE": null },
+    "SUPP": { "LC": null, "TYPE": null, "FACT": null },
+    "END": {}
+  }
+}

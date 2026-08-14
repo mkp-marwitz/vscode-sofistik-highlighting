@@ -1,0 +1,140 @@
+{
+  "name": "SOFiSTiK TEDDY Light",
+  "type": "light",
+  "colors": {
+    "editor.background": "#FFFFFF",
+    "editor.foreground": "#000000",
+    "editorLineNumber.foreground": "#666666",
+    "editorCursor.foreground": "#000000",
+    "editor.selectionBackground": "#ADD6FF80"
+  },
+  "tokenColors": [
+    {
+      "name": "SOFiSTiK comments",
+      "scope": [
+        "comment.line.sofistik",
+        "comment.line.dollar.sofistik",
+        "comment.line.exclamation.sofistik",
+        "comment.line.double-slash.sofistik",
+        "comment.line.number-sign.sofistik-def"
+      ],
+      "settings": {
+        "foreground": "#008000"
+      }
+    },
+    {
+      "name": "SOFiSTiK program line",
+      "scope": [
+        "keyword.control.program.sofistik",
+        "support.class.sofistik",
+        "entity.name.section.module.sofistik"
+      ],
+      "settings": {
+        "foreground": "#FF0000"
+      }
+    },
+    {
+      "name": "SOFiSTiK commands",
+      "scope": [
+        "support.function.command.sofistik"
+      ],
+      "settings": {
+        "foreground": "#0000FF"
+      }
+    },
+    {
+      "name": "SOFiSTiK control keywords",
+      "scope": [
+        "keyword.control.sofistik",
+        "markup.heading.head.sofistik"
+      ],
+      "settings": {
+        "foreground": "#0000FF"
+      }
+    },
+    {
+      "name": "SOFiSTiK parameters",
+      "scope": [
+        "variable.parameter.sofistik",
+        "entity.name.function.sofistik"
+      ],
+      "settings": {
+        "foreground": "#3399FF"
+      }
+    },
+    {
+      "name": "SOFiSTiK strings",
+      "scope": [
+        "string.quoted.single.sofistik",
+        "string.quoted.double.sofistik"
+      ],
+      "settings": {
+        "foreground": "#CC3300"
+      }
+    },
+    {
+      "name": "SOFiSTiK hash variables/preprocessor",
+      "scope": [
+        "variable.other.hash.sofistik",
+        "keyword.control.preprocessor.sofistik"
+      ],
+      "settings": {
+        "foreground": "#808080"
+      }
+    },
+    {
+      "name": "SOFiSTiK line continuation",
+      "scope": [
+        "keyword.control.continuation.sofistik"
+      ],
+      "settings": {
+        "foreground": "#808080"
+      }
+    },
+    {
+      "name": "SOFiSTiK dollar variables",
+      "scope": [
+        "variable.other.dollar.sofistik"
+      ],
+      "settings": {
+        "foreground": "#008000"
+      }
+    },
+    {
+      "name": "SOFiSTiK numbers",
+      "scope": [
+        "constant.numeric.sofistik"
+      ],
+      "settings": {
+        "foreground": "#008080"
+      }
+    },
+    {
+      "name": "SOFiSTiK enum values",
+      "scope": [
+        "constant.language.enum.sofistik"
+      ],
+      "settings": {
+        "foreground": "#800080"
+      }
+    },
+    {
+      "name": "SOFiSTiK DEF keys",
+      "scope": [
+        "variable.other.key.sofistik-def"
+      ],
+      "settings": {
+        "foreground": "#0000FF"
+      }
+    },
+    {
+      "name": "SOFiSTiK DEF values",
+      "scope": [
+        "string.unquoted.value.sofistik-def"
+      ],
+      "settings": {
+        "foreground": "#CC3300"
+      }
+    }
+  ]
+}

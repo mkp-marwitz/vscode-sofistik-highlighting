@@ -1,0 +1,1755 @@
+{
+  "$schema": "https://raw.githubusercontent.com/martinring/tmlanguage/master/tmlanguage.json",
+  "name": "SOFiSTiK",
+  "scopeName": "source.sofistik",
+  "patterns": [
+    {
+      "include": "#meta"
+    },
+    {
+      "begin": "(?i)^\\s*([\\$\\+-]?PROG)\\s+(AQB)(\\b.*)?$",
+      "beginCaptures": {
+        "1": {
+          "name": "keyword.control.program.sofistik support.class.sofistik"
+        },
+        "2": {
+          "name": "entity.name.section.module.sofistik support.class.sofistik"
+        },
+        "3": {
+          "name": "comment.line.sofistik"
+        }
+      },
+      "end": "(?i)(?=^\\s*[\\$\\+-]?PROG\\b)",
+      "name": "module.aqb.sofistik",
+      "patterns": [
+        {
+          "include": "#module_AQB"
+        }
+      ]
+    },
+    {
+      "begin": "(?i)^\\s*([\\$\\+-]?PROG)\\s+(AQUA)(\\b.*)?$",
+      "beginCaptures": {
+        "1": {
+          "name": "keyword.control.program.sofistik support.class.sofistik"
+        },
+        "2": {
+          "name": "entity.name.section.module.sofistik support.class.sofistik"
+        },
+        "3": {
+          "name": "comment.line.sofistik"
+        }
+      },
+      "end": "(?i)(?=^\\s*[\\$\\+-]?PROG\\b)",
+      "name": "module.aqua.sofistik",
+      "patterns": [
+        {
+          "include": "#module_AQUA"
+        }
+      ]
+    },
+    {
+      "begin": "(?i)^\\s*([\\$\\+-]?PROG)\\s+(ASE)(\\b.*)?$",
+      "beginCaptures": {
+        "1": {
+          "name": "keyword.control.program.sofistik support.class.sofistik"
+        },
+        "2": {
+          "name": "entity.name.section.module.sofistik support.class.sofistik"
+        },
+        "3": {
+          "name": "comment.line.sofistik"
+        }
+      },
+      "end": "(?i)(?=^\\s*[\\$\\+-]?PROG\\b)",
+      "name": "module.ase.sofistik",
+      "patterns": [
+        {
+          "include": "#module_ASE"
+        }
+      ]
+    },
+    {
+      "begin": "(?i)^\\s*([\\$\\+-]?PROG)\\s+(BASIC)(\\b.*)?$",
+      "beginCaptures": {
+        "1": {
+          "name": "keyword.control.program.sofistik support.class.sofistik"
+        },
+        "2": {
+          "name": "entity.name.section.module.sofistik support.class.sofistik"
+        },
+        "3": {
+          "name": "comment.line.sofistik"
+        }
+      },
+      "end": "(?i)(?=^\\s*[\\$\\+-]?PROG\\b)",
+      "name": "module.basic.sofistik",
+      "patterns": [
+        {
+          "include": "#module_BASIC"
+        }
+      ]
+    },
+    {
+      "begin": "(?i)^\\s*([\\$\\+-]?PROG)\\s+(BDK)(\\b.*)?$",
+      "beginCaptures": {
+        "1": {
+          "name": "keyword.control.program.sofistik support.class.sofistik"
+        },
+        "2": {
+          "name": "entity.name.section.module.sofistik support.class.sofistik"
+        },
+        "3": {
+          "name": "comment.line.sofistik"
+        }
+      },
+      "end": "(?i)(?=^\\s*[\\$\\+-]?PROG\\b)",
+      "name": "module.bdk.sofistik",
+      "patterns": [
+        {
+          "include": "#module_BDK"
+        }
+      ]
+    },
+    {
+      "begin": "(?i)^\\s*([\\$\\+-]?PROG)\\s+(BEAM)(\\b.*)?$",
+      "beginCaptures": {
+        "1": {
+          "name": "keyword.control.program.sofistik support.class.sofistik"
+        },
+        "2": {
+          "name": "entity.name.section.module.sofistik support.class.sofistik"
+        },
+        "3": {
+          "name": "comment.line.sofistik"
+        }
+      },
+      "end": "(?i)(?=^\\s*[\\$\\+-]?PROG\\b)",
+      "name": "module.beam.sofistik",
+      "patterns": [
+        {
+          "include": "#module_BEAM"
+        }
+      ]
+    },
+    {
+      "begin": "(?i)^\\s*([\\$\\+-]?PROG)\\s+(BEMESS)(\\b.*)?$",
+      "beginCaptures": {
+        "1": {
+          "name": "keyword.control.program.sofistik support.class.sofistik"
+        },
+        "2": {
+          "name": "entity.name.section.module.sofistik support.class.sofistik"
+        },
+        "3": {
+          "name": "comment.line.sofistik"
+        }
+      },
+      "end": "(?i)(?=^\\s*[\\$\\+-]?PROG\\b)",
+      "name": "module.bemess.sofistik",
+      "patterns": [
+        {
+          "include": "#module_BEMESS"
+        }
+      ]
+    },
+    {
+      "begin": "(?i)^\\s*([\\$\\+-]?PROG)\\s+(COLUMN)(\\b.*)?$",
+      "beginCaptures": {
+        "1": {
+          "name": "keyword.control.program.sofistik support.class.sofistik"
+        },
+        "2": {
+          "name": "entity.name.section.module.sofistik support.class.sofistik"
+        },
+        "3": {
+          "name": "comment.line.sofistik"
+        }
+      },
+      "end": "(?i)(?=^\\s*[\\$\\+-]?PROG\\b)",
+      "name": "module.column.sofistik",
+      "patterns": [
+        {
+          "include": "#module_COLUMN"
+        }
+      ]
+    },
+    {
+      "begin": "(?i)^\\s*([\\$\\+-]?PROG)\\s+(COMPOSITE)(\\b.*)?$",
+      "beginCaptures": {
+        "1": {
+          "name": "keyword.control.program.sofistik support.class.sofistik"
+        },
+        "2": {
+          "name": "entity.name.section.module.sofistik support.class.sofistik"
+        },
+        "3": {
+          "name": "comment.line.sofistik"
+        }
+      },
+      "end": "(?i)(?=^\\s*[\\$\\+-]?PROG\\b)",
+      "name": "module.composite.sofistik",
+      "patterns": [
+        {
+          "include": "#module_COMPOSITE"
+        }
+      ]
+    },
+    {
+      "begin": "(?i)^\\s*([\\$\\+-]?PROG)\\s+(CSA)(\\b.*)?$",
+      "beginCaptures": {
+        "1": {
+          "name": "keyword.control.program.sofistik support.class.sofistik"
+        },
+        "2": {
+          "name": "entity.name.section.module.sofistik support.class.sofistik"
+        },
+        "3": {
+          "name": "comment.line.sofistik"
+        }
+      },
+      "end": "(?i)(?=^\\s*[\\$\\+-]?PROG\\b)",
+      "name": "module.csa.sofistik",
+      "patterns": [
+        {
+          "include": "#module_CSA"
+        }
+      ]
+    },
+    {
+      "begin": "(?i)^\\s*([\\$\\+-]?PROG)\\s+(CSM)(\\b.*)?$",
+      "beginCaptures": {
+        "1": {
+          "name": "keyword.control.program.sofistik support.class.sofistik"
+        },
+        "2": {
+          "name": "entity.name.section.module.sofistik support.class.sofistik"
+        },
+        "3": {
+          "name": "comment.line.sofistik"
+        }
+      },
+      "end": "(?i)(?=^\\s*[\\$\\+-]?PROG\\b)",
+      "name": "module.csm.sofistik",
+      "patterns": [
+        {
+          "include": "#module_CSM"
+        }
+      ]
+    },
+    {
+      "begin": "(?i)^\\s*([\\$\\+-]?PROG)\\s+(DBINFO)(\\b.*)?$",
+      "beginCaptures": {
+        "1": {
+          "name": "keyword.control.program.sofistik support.class.sofistik"
+        },
+        "2": {
+          "name": "entity.name.section.module.sofistik support.class.sofistik"
+        },
+        "3": {
+          "name": "comment.line.sofistik"
+        }
+      },
+      "end": "(?i)(?=^\\s*[\\$\\+-]?PROG\\b)",
+      "name": "module.dbinfo.sofistik",
+      "patterns": [
+        {
+          "include": "#module_DBINFO"
+        }
+      ]
+    },
+    {
+      "begin": "(?i)^\\s*([\\$\\+-]?PROG)\\s+(DBMERG)(\\b.*)?$",
+      "beginCaptures": {
+        "1": {
+          "name": "keyword.control.program.sofistik support.class.sofistik"
+        },
+        "2": {
+          "name": "entity.name.section.module.sofistik support.class.sofistik"
+        },
+        "3": {
+          "name": "comment.line.sofistik"
+        }
+      },
+      "end": "(?i)(?=^\\s*[\\$\\+-]?PROG\\b)",
+      "name": "module.dbmerg.sofistik",
+      "patterns": [
+        {
+          "include": "#module_DBMERG"
+        }
+      ]
+    },
+    {
+      "begin": "(?i)^\\s*([\\$\\+-]?PROG)\\s+(DBPRIN)(\\b.*)?$",
+      "beginCaptures": {
+        "1": {
+          "name": "keyword.control.program.sofistik support.class.sofistik"
+        },
+        "2": {
+          "name": "entity.name.section.module.sofistik support.class.sofistik"
+        },
+        "3": {
+          "name": "comment.line.sofistik"
+        }
+      },
+      "end": "(?i)(?=^\\s*[\\$\\+-]?PROG\\b)",
+      "name": "module.dbprin.sofistik",
+      "patterns": [
+        {
+          "include": "#module_DBPRIN"
+        }
+      ]
+    },
+    {
+      "begin": "(?i)^\\s*([\\$\\+-]?PROG)\\s+(DECREATOR)(\\b.*)?$",
+      "beginCaptures": {
+        "1": {
+          "name": "keyword.control.program.sofistik support.class.sofistik"
+        },
+        "2": {
+          "name": "entity.name.section.module.sofistik support.class.sofistik"
+        },
+        "3": {
+          "name": "comment.line.sofistik"
+        }
+      },
+      "end": "(?i)(?=^\\s*[\\$\\+-]?PROG\\b)",
+      "name": "module.decreator.sofistik",
+      "patterns": [
+        {
+          "include": "#module_DECREATOR"
+        }
+      ]
+    },
+    {
+      "begin": "(?i)^\\s*([\\$\\+-]?PROG)\\s+(DOLFYN)(\\b.*)?$",
+      "beginCaptures": {
+        "1": {
+          "name": "keyword.control.program.sofistik support.class.sofistik"
+        },
+        "2": {
+          "name": "entity.name.section.module.sofistik support.class.sofistik"
+        },
+        "3": {
+          "name": "comment.line.sofistik"
+        }
+      },
+      "end": "(?i)(?=^\\s*[\\$\\+-]?PROG\\b)",
+      "name": "module.dolfyn.sofistik",
+      "patterns": [
+        {
+          "include": "#module_DOLFYN"
+        }
+      ]
+    },
+    {
+      "begin": "(?i)^\\s*([\\$\\+-]?PROG)\\s+(DSYNC)(\\b.*)?$",
+      "beginCaptures": {
+        "1": {
+          "name": "keyword.control.program.sofistik support.class.sofistik"
+        },
+        "2": {
+          "name": "entity.name.section.module.sofistik support.class.sofistik"
+        },
+        "3": {
+          "name": "comment.line.sofistik"
+        }
+      },
+      "end": "(?i)(?=^\\s*[\\$\\+-]?PROG\\b)",
+      "name": "module.dsync.sofistik",
+      "patterns": [
+        {
+          "include": "#module_DSYNC"
+        }
+      ]
+    },
+    {
+      "begin": "(?i)^\\s*([\\$\\+-]?PROG)\\s+(DYNA)(\\b.*)?$",
+      "beginCaptures": {
+        "1": {
+          "name": "keyword.control.program.sofistik support.class.sofistik"
+        },
+        "2": {
+          "name": "entity.name.section.module.sofistik support.class.sofistik"
+        },
+        "3": {
+          "name": "comment.line.sofistik"
+        }
+      },
+      "end": "(?i)(?=^\\s*[\\$\\+-]?PROG\\b)",
+      "name": "module.dyna.sofistik",
+      "patterns": [
+        {
+          "include": "#module_DYNA"
+        }
+      ]
+    },
+    {
+      "begin": "(?i)^\\s*([\\$\\+-]?PROG)\\s+(DYNR)(\\b.*)?$",
+      "beginCaptures": {
+        "1": {
+          "name": "keyword.control.program.sofistik support.class.sofistik"
+        },
+        "2": {
+          "name": "entity.name.section.module.sofistik support.class.sofistik"
+        },
+        "3": {
+          "name": "comment.line.sofistik"
+        }
+      },
+      "end": "(?i)(?=^\\s*[\\$\\+-]?PROG\\b)",
+      "name": "module.dynr.sofistik",
+      "patterns": [
+        {
+          "include": "#module_DYNR"
+        }
+      ]
+    },
+    {
+      "begin": "(?i)^\\s*([\\$\\+-]?PROG)\\s+(ELLA)(\\b.*)?$",
+      "beginCaptures": {
+        "1": {
+          "name": "keyword.control.program.sofistik support.class.sofistik"
+        },
+        "2": {
+          "name": "entity.name.section.module.sofistik support.class.sofistik"
+        },
+        "3": {
+          "name": "comment.line.sofistik"
+        }
+      },
+      "end": "(?i)(?=^\\s*[\\$\\+-]?PROG\\b)",
+      "name": "module.ella.sofistik",
+      "patterns": [
+        {
+          "include": "#module_ELLA"
+        }
+      ]
+    },
+    {
+      "begin": "(?i)^\\s*([\\$\\+-]?PROG)\\s+(FEABENCH)(\\b.*)?$",
+      "beginCaptures": {
+        "1": {
+          "name": "keyword.control.program.sofistik support.class.sofistik"
+        },
+        "2": {
+          "name": "entity.name.section.module.sofistik support.class.sofistik"
+        },
+        "3": {
+          "name": "comment.line.sofistik"
+        }
+      },
+      "end": "(?i)(?=^\\s*[\\$\\+-]?PROG\\b)",
+      "name": "module.feabench.sofistik",
+      "patterns": [
+        {
+          "include": "#module_FEABENCH"
+        }
+      ]
+    },
+    {
+      "begin": "(?i)^\\s*([\\$\\+-]?PROG)\\s+(FEACHECK)(\\b.*)?$",
+      "beginCaptures": {
+        "1": {
+          "name": "keyword.control.program.sofistik support.class.sofistik"
+        },
+        "2": {
+          "name": "entity.name.section.module.sofistik support.class.sofistik"
+        },
+        "3": {
+          "name": "comment.line.sofistik"
+        }
+      },
+      "end": "(?i)(?=^\\s*[\\$\\+-]?PROG\\b)",
+      "name": "module.feacheck.sofistik",
+      "patterns": [
+        {
+          "include": "#module_FEACHECK"
+        }
+      ]
+    },
+    {
+      "begin": "(?i)^\\s*([\\$\\+-]?PROG)\\s+(FOOTING)(\\b.*)?$",
+      "beginCaptures": {
+        "1": {
+          "name": "keyword.control.program.sofistik support.class.sofistik"
+        },
+        "2": {
+          "name": "entity.name.section.module.sofistik support.class.sofistik"
+        },
+        "3": {
+          "name": "comment.line.sofistik"
+        }
+      },
+      "end": "(?i)(?=^\\s*[\\$\\+-]?PROG\\b)",
+      "name": "module.footing.sofistik",
+      "patterns": [
+        {
+          "include": "#module_FOOTING"
+        }
+      ]
+    },
+    {
+      "begin": "(?i)^\\s*([\\$\\+-]?PROG)\\s+(HASE)(\\b.*)?$",
+      "beginCaptures": {
+        "1": {
+          "name": "keyword.control.program.sofistik support.class.sofistik"
+        },
+        "2": {
+          "name": "entity.name.section.module.sofistik support.class.sofistik"
+        },
+        "3": {
+          "name": "comment.line.sofistik"
+        }
+      },
+      "end": "(?i)(?=^\\s*[\\$\\+-]?PROG\\b)",
+      "name": "module.hase.sofistik",
+      "patterns": [
+        {
+          "include": "#module_HASE"
+        }
+      ]
+    },
+    {
+      "begin": "(?i)^\\s*([\\$\\+-]?PROG)\\s+(HYDRA)(\\b.*)?$",
+      "beginCaptures": {
+        "1": {
+          "name": "keyword.control.program.sofistik support.class.sofistik"
+        },
+        "2": {
+          "name": "entity.name.section.module.sofistik support.class.sofistik"
+        },
+        "3": {
+          "name": "comment.line.sofistik"
+        }
+      },
+      "end": "(?i)(?=^\\s*[\\$\\+-]?PROG\\b)",
+      "name": "module.hydra.sofistik",
+      "patterns": [
+        {
+          "include": "#module_HYDRA"
+        }
+      ]
+    },
+    {
+      "begin": "(?i)^\\s*([\\$\\+-]?PROG)\\s+(MAXIMA)(\\b.*)?$",
+      "beginCaptures": {
+        "1": {
+          "name": "keyword.control.program.sofistik support.class.sofistik"
+        },
+        "2": {
+          "name": "entity.name.section.module.sofistik support.class.sofistik"
+        },
+        "3": {
+          "name": "comment.line.sofistik"
+        }
+      },
+      "end": "(?i)(?=^\\s*[\\$\\+-]?PROG\\b)",
+      "name": "module.maxima.sofistik",
+      "patterns": [
+        {
+          "include": "#module_MAXIMA"
+        }
+      ]
+    },
+    {
+      "begin": "(?i)^\\s*([\\$\\+-]?PROG)\\s+(RELY)(\\b.*)?$",
+      "beginCaptures": {
+        "1": {
+          "name": "keyword.control.program.sofistik support.class.sofistik"
+        },
+        "2": {
+          "name": "entity.name.section.module.sofistik support.class.sofistik"
+        },
+        "3": {
+          "name": "comment.line.sofistik"
+        }
+      },
+      "end": "(?i)(?=^\\s*[\\$\\+-]?PROG\\b)",
+      "name": "module.rely.sofistik",
+      "patterns": [
+        {
+          "include": "#module_RELY"
+        }
+      ]
+    },
+    {
+      "begin": "(?i)^\\s*([\\$\\+-]?PROG)\\s+(RESULTS)(\\b.*)?$",
+      "beginCaptures": {
+        "1": {
+          "name": "keyword.control.program.sofistik support.class.sofistik"
+        },
+        "2": {
+          "name": "entity.name.section.module.sofistik support.class.sofistik"
+        },
+        "3": {
+          "name": "comment.line.sofistik"
+        }
+      },
+      "end": "(?i)(?=^\\s*[\\$\\+-]?PROG\\b)",
+      "name": "module.results.sofistik",
+      "patterns": [
+        {
+          "include": "#module_RESULTS"
+        }
+      ]
+    },
+    {
+      "begin": "(?i)^\\s*([\\$\\+-]?PROG)\\s+(SHEARWALL)(\\b.*)?$",
+      "beginCaptures": {
+        "1": {
+          "name": "keyword.control.program.sofistik support.class.sofistik"
+        },
+        "2": {
+          "name": "entity.name.section.module.sofistik support.class.sofistik"
+        },
+        "3": {
+          "name": "comment.line.sofistik"
+        }
+      },
+      "end": "(?i)(?=^\\s*[\\$\\+-]?PROG\\b)",
+      "name": "module.shearwall.sofistik",
+      "patterns": [
+        {
+          "include": "#module_SHEARWALL"
+        }
+      ]
+    },
+    {
+      "begin": "(?i)^\\s*([\\$\\+-]?PROG)\\s+(SIR)(\\b.*)?$",
+      "beginCaptures": {
+        "1": {
+          "name": "keyword.control.program.sofistik support.class.sofistik"
+        },
+        "2": {
+          "name": "entity.name.section.module.sofistik support.class.sofistik"
+        },
+        "3": {
+          "name": "comment.line.sofistik"
+        }
+      },
+      "end": "(?i)(?=^\\s*[\\$\\+-]?PROG\\b)",
+      "name": "module.sir.sofistik",
+      "patterns": [
+        {
+          "include": "#module_SIR"
+        }
+      ]
+    },
+    {
+      "begin": "(?i)^\\s*([\\$\\+-]?PROG)\\s+(SOFILOAD)(\\b.*)?$",
+      "beginCaptures": {
+        "1": {
+          "name": "keyword.control.program.sofistik support.class.sofistik"
+        },
+        "2": {
+          "name": "entity.name.section.module.sofistik support.class.sofistik"
+        },
+        "3": {
+          "name": "comment.line.sofistik"
+        }
+      },
+      "end": "(?i)(?=^\\s*[\\$\\+-]?PROG\\b)",
+      "name": "module.sofiload.sofistik",
+      "patterns": [
+        {
+          "include": "#module_SOFILOAD"
+        }
+      ]
+    },
+    {
+      "begin": "(?i)^\\s*([\\$\\+-]?PROG)\\s+(SOFIMSHA)(\\b.*)?$",
+      "beginCaptures": {
+        "1": {
+          "name": "keyword.control.program.sofistik support.class.sofistik"
+        },
+        "2": {
+          "name": "entity.name.section.module.sofistik support.class.sofistik"
+        },
+        "3": {
+          "name": "comment.line.sofistik"
+        }
+      },
+      "end": "(?i)(?=^\\s*[\\$\\+-]?PROG\\b)",
+      "name": "module.sofimsha.sofistik",
+      "patterns": [
+        {
+          "include": "#module_SOFIMSHA"
+        }
+      ]
+    },
+    {
+      "begin": "(?i)^\\s*([\\$\\+-]?PROG)\\s+(SOFIMSHC)(\\b.*)?$",
+      "beginCaptures": {
+        "1": {
+          "name": "keyword.control.program.sofistik support.class.sofistik"
+        },
+        "2": {
+          "name": "entity.name.section.module.sofistik support.class.sofistik"
+        },
+        "3": {
+          "name": "comment.line.sofistik"
+        }
+      },
+      "end": "(?i)(?=^\\s*[\\$\\+-]?PROG\\b)",
+      "name": "module.sofimshc.sofistik",
+      "patterns": [
+        {
+          "include": "#module_SOFIMSHC"
+        }
+      ]
+    },
+    {
+      "begin": "(?i)^\\s*([\\$\\+-]?PROG)\\s+(STAR2)(\\b.*)?$",
+      "beginCaptures": {
+        "1": {
+          "name": "keyword.control.program.sofistik support.class.sofistik"
+        },
+        "2": {
+          "name": "entity.name.section.module.sofistik support.class.sofistik"
+        },
+        "3": {
+          "name": "comment.line.sofistik"
+        }
+      },
+      "end": "(?i)(?=^\\s*[\\$\\+-]?PROG\\b)",
+      "name": "module.star2.sofistik",
+      "patterns": [
+        {
+          "include": "#module_STAR2"
+        }
+      ]
+    },
+    {
+      "begin": "(?i)^\\s*([\\$\\+-]?PROG)\\s+(TALPA)(\\b.*)?$",
+      "beginCaptures": {
+        "1": {
+          "name": "keyword.control.program.sofistik support.class.sofistik"
+        },
+        "2": {
+          "name": "entity.name.section.module.sofistik support.class.sofistik"
+        },
+        "3": {
+          "name": "comment.line.sofistik"
+        }
+      },
+      "end": "(?i)(?=^\\s*[\\$\\+-]?PROG\\b)",
+      "name": "module.talpa.sofistik",
+      "patterns": [
+        {
+          "include": "#module_TALPA"
+        }
+      ]
+    },
+    {
+      "begin": "(?i)^\\s*([\\$\\+-]?PROG)\\s+(TEMPLATE)(\\b.*)?$",
+      "beginCaptures": {
+        "1": {
+          "name": "keyword.control.program.sofistik support.class.sofistik"
+        },
+        "2": {
+          "name": "entity.name.section.module.sofistik support.class.sofistik"
+        },
+        "3": {
+          "name": "comment.line.sofistik"
+        }
+      },
+      "end": "(?i)(?=^\\s*[\\$\\+-]?PROG\\b)",
+      "name": "module.template.sofistik",
+      "patterns": [
+        {
+          "include": "#module_TEMPLATE"
+        }
+      ]
+    },
+    {
+      "begin": "(?i)^\\s*([\\$\\+-]?PROG)\\s+(TENDON)(\\b.*)?$",
+      "beginCaptures": {
+        "1": {
+          "name": "keyword.control.program.sofistik support.class.sofistik"
+        },
+        "2": {
+          "name": "entity.name.section.module.sofistik support.class.sofistik"
+        },
+        "3": {
+          "name": "comment.line.sofistik"
+        }
+      },
+      "end": "(?i)(?=^\\s*[\\$\\+-]?PROG\\b)",
+      "name": "module.tendon.sofistik",
+      "patterns": [
+        {
+          "include": "#module_TENDON"
+        }
+      ]
+    },
+    {
+      "begin": "(?i)^\\s*([\\$\\+-]?PROG)\\s+(TEXTILE)(\\b.*)?$",
+      "beginCaptures": {
+        "1": {
+          "name": "keyword.control.program.sofistik support.class.sofistik"
+        },
+        "2": {
+          "name": "entity.name.section.module.sofistik support.class.sofistik"
+        },
+        "3": {
+          "name": "comment.line.sofistik"
+        }
+      },
+      "end": "(?i)(?=^\\s*[\\$\\+-]?PROG\\b)",
+      "name": "module.textile.sofistik",
+      "patterns": [
+        {
+          "include": "#module_TEXTILE"
+        }
+      ]
+    },
+    {
+      "begin": "(?i)^\\s*([\\$\\+-]?PROG)\\s+(TUNARS)(\\b.*)?$",
+      "beginCaptures": {
+        "1": {
+          "name": "keyword.control.program.sofistik support.class.sofistik"
+        },
+        "2": {
+          "name": "entity.name.section.module.sofistik support.class.sofistik"
+        },
+        "3": {
+          "name": "comment.line.sofistik"
+        }
+      },
+      "end": "(?i)(?=^\\s*[\\$\\+-]?PROG\\b)",
+      "name": "module.tunars.sofistik",
+      "patterns": [
+        {
+          "include": "#module_TUNARS"
+        }
+      ]
+    },
+    {
+      "begin": "(?i)^\\s*([\\$\\+-]?PROG)\\s+(WING)(\\b.*)?$",
+      "beginCaptures": {
+        "1": {
+          "name": "keyword.control.program.sofistik support.class.sofistik"
+        },
+        "2": {
+          "name": "entity.name.section.module.sofistik support.class.sofistik"
+        },
+        "3": {
+          "name": "comment.line.sofistik"
+        }
+      },
+      "end": "(?i)(?=^\\s*[\\$\\+-]?PROG\\b)",
+      "name": "module.wing.sofistik",
+      "patterns": [
+        {
+          "include": "#module_WING"
+        }
+      ]
+    },
+    {
+      "include": "#normalText"
+    },
+    {
+      "include": "#genericCommand"
+    }
+  ],
+  "repository": {
+    "comments": {
+      "patterns": [
+        {
+          "name": "comment.line.dollar.sofistik",
+          "match": "(?<!\\$)\\$(?!\\$)(?!\\().*$"
+        },
+        {
+          "name": "comment.line.exclamation.sofistik",
+          "match": "!.*$"
+        },
+        {
+          "name": "comment.line.double-slash.sofistik",
+          "match": "//.*$"
+        }
+      ]
+    },
+    "strings": {
+      "patterns": [
+        {
+          "name": "string.quoted.single.sofistik",
+          "begin": "'",
+          "end": "'"
+        },
+        {
+          "name": "string.quoted.double.sofistik",
+          "begin": "\"",
+          "end": "\""
+        }
+      ]
+    },
+    "meta": {
+      "patterns": [
+        {
+          "name": "meta.version.sofistik",
+          "match": "(?i)^@ *SOFiSTiK *(\\d{4})(-\\d\\d?)?( +(EN|DE))? *$"
+        },
+        {
+          "name": "meta.sofistik",
+          "match": "(?i)^@ .+"
+        }
+      ]
+    },
+    "preprocessor": {
+      "patterns": [
+        {
+          "name": "keyword.control.preprocessor.sofistik",
+          "match": "(?i)^\\s*#(DEFINE|ENDDEF|INCLUDE|IF|ELSEIF|ELSE|ENDIF)\\b.*$"
+        },
+        {
+          "name": "keyword.control.continuation.sofistik",
+          "match": "\\$\\$"
+        },
+        {
+          "name": "variable.other.hash.sofistik",
+          "match": "(?i)#\\(?[A-Za-z_][A-Za-z0-9_]*\\)?"
+        },
+        {
+          "name": "variable.other.dollar.sofistik",
+          "match": "\\$\\([^)]*\\)"
+        }
+      ]
+    },
+    "control": {
+      "patterns": [
+        {
+          "name": "keyword.control.program.sofistik",
+          "match": "(?i)^(\\s*)([\\$\\+-]?PROG)\\b(?:\\s+([A-Za-z_][A-Za-z0-9_]*))?",
+          "captures": {
+            "2": {
+              "name": "keyword.control.program.sofistik support.class.sofistik"
+            },
+            "3": {
+              "name": "entity.name.section.module.sofistik support.class.sofistik"
+            }
+          }
+        },
+        {
+          "name": "keyword.control.sofistik",
+          "match": "(?i)^\\s*(END|ENDE|LOOP|ENDLOOP|IF|ELSEIF|ELSE|ENDIF|LET|STO|DEL|DBG|PRT|TXA|TXB|TXE)\\b"
+        },
+        {
+          "name": "markup.heading.head.sofistik",
+          "match": "(?i)^\\s*(HEAD|KOPF)\\b.*$"
+        }
+      ]
+    },
+    "genericCommand": {
+      "patterns": [
+        {
+          "name": "support.function.command.sofistik",
+          "match": "(?i)^(\\s*)(?![!$#/]|@|[\\$\\+-]?PROG\\b)([A-Za-z][A-Za-z0-9_]*)\\b",
+          "captures": {
+            "2": {
+              "name": "support.function.command.sofistik"
+            }
+          }
+        }
+      ]
+    },
+    "numbers": {
+      "patterns": [
+        {
+          "name": "constant.numeric.sofistik",
+          "match": "(?<![A-Za-z_])[-+]?(?:\\d+\\.\\d*|\\.\\d+|\\d+)(?:[Ee][-+]?\\d+)?(?![A-Za-z_])"
+        }
+      ]
+    },
+    "operators": {
+      "patterns": [
+        {
+          "name": "keyword.operator.sofistik",
+          "match": "[+\\-*/=<>]+"
+        }
+      ]
+    },
+    "normalText": {
+      "patterns": [
+        {
+          "include": "#comments"
+        },
+        {
+          "include": "#strings"
+        },
+        {
+          "include": "#preprocessor"
+        },
+        {
+          "include": "#control"
+        },
+        {
+          "include": "#numbers"
+        },
+        {
+          "include": "#operators"
+        }
+      ]
+    },
+    "module_AQB": {
+      "patterns": [
+        {
+          "name": "support.function.command.sofistik",
+          "match": "(?i)(?:^\\s*|;\\s*)(BEAM|BEME|BEW|CAPA|COMB|CTRL|DEHN|DESI|ECHO|EIGE|END|ENDE|HEAD|KOMB|KOPF|LC|LF|NORM|NSTR|REIN|S|SPAN|STAB|STEU|STRA|STRE|TEND|TEST|TVAR|XLIT)(?=\\b|;|$)"
+        },
+        {
+          "name": "variable.parameter.sofistik",
+          "match": "(?i)(?<!\\w)(AHR|ALPH|ALT|AM1|AM2|AM3|AM4|AMAX|APAR|AR|AS0|AS1|AS2|AS3|AS4|AS5|AS6|AS7|AS8|AS9|AZ|BA|BA0|BA1|BA10|BA11|BA12|BA13|BA14|BA15|BA16|BA17|BA18|BA19|BA2|BA20|BA21|BA22|BA23|BA24|BA25|BA26|BA27|BA28|BA29|BA3|BA30|BA31|BA4|BA5|BA6|BA7|BA8|BA9|BB|BETA|BETS|BEZ|BIS|BMOD|C1|C2|CAT|CBBC|CBC|CC|CHKC|CHKR|CHKS|CHKT|CMNT|COUN|CRAC|CS|CS0|CS1|CS10|CS11|CS12|CS13|CS14|CS15|CS16|CS17|CS18|CS19|CS2|CS20|CS21|CS22|CS23|CS24|CS25|CS26|CS27|CS28|CS29|CS3|CS30|CS31|CS4|CS5|CS6|CS7|CS8|CS9|CST|CW|DBBD|DBD|DC|DD|DELR|DELT|DUMP|DZ|EPS|EXP|EXTR|F1|F2|F3|F4|F5|F6|FACT|FAT|FFAK|FFCT|FMAX|FROM|G|GAMA|GAMF|GAMU|GRP|GRZA|HMAX|HMIN|IBA1|IBA2|IBA3|ICS1|ICS2|ICS3|INC|KMAX|KMIN|KMOD|KSB|KSV|KTAU|LAMC|LAML|LAMM|LAMS|LAMT|LAT|LC1|LC2|LC3|LC4|LC5|LC6|LCR|LCST|LEV|LF1|LF2|LF3|LF4|LF5|LF6|LFB|LFSP|LIMA|LON|MB|MNO|MNR|MOD|MSCD|MT|MT2|MY|MZ|N|NAME|NCS|NDC|NO|NOB|NQ|NR|NRS|NY|NZ|OPT|P10|P11|P12|P6|P7|P8|P9|PHI|PRED|PS1S|PSI0|PSI1|PSI2|QT|REF|REL|RH|RISS|RMOD|RW|S1|S2|SBBC|SBBD|SBBT|SBBZ|SBC|SBD|SBT|SBZ|SC|SC1|SC2|SCL|SCMG|SCOM|SCOP|SCS|SD|SDIF|SEIS|SELE|SFAC|SFAK|SI|SIGS|SII|SKOM|SMOD|SNOW|SPRA|SS0|SS1|SS2|SSEM|SSER|SSKM|SSKR|SSTM|ST|STAT|STYP|SUP|SV|SZ|T|T0|TANA|TANB|TANC|TANS|TASK|TAU|TAUS|TCDB|TDIF|TEMP|TITL|TO|TS|TTOL|TVS|TYP|TYPE|UNIT|UZ|VAL|VAL2|VAL3|VAL4|VON|VY|VZ|WCAT|WERT|WIND|X|XE|Y|YHR|Z|Z1|Z2|ZDIF|ZGRP|ZHR|ZMAX|ZUS|ZZ)(?!\\w)"
+        },
+        {
+          "name": "constant.language.enum.sofistik",
+          "match": "(?i)(?<!\\w)(A|ABS|ABSC|ACCI|ACCU|ACHS|ACSA|ACSP|ACSU|ACT|ACUE|ADRU|AGEL|AGEN|AIND|AK0|AK1|AKN|ALEX|ALL|ALUM|AND|ANSC|ARID|AS|ASN|ASV|AT0|AT1|ATN|AUSN|AUSR|AUTO|AUTX|AXIA|BETO|BIEG|BK0|BK1|BKN|BREF|BRIC|BRUC|BRUT|BS|BS1|BSEC|BSN|BT0|BT1|BTN|BUND|C2T|CABL|CAL|CALC|CALD|CHEC|CNOM|COMP|CONC|COND|DBEA|DCOL|DECO|DEKO|DESV|DIN|DINF|DRUC|DSLN|E|EC|EC2|ED|EFFE|EFPA|EGRE|EHE|EINZ|EL|ELD|ELIM|EN10|EN92|ETOL|EXCL|EXEX|FACE|FACH|FELD|FEM|FIRE|FIX|FIXL|FIXM|FIXS|FIXT|FK0|FK1|FKN|FLEX|FMAM|FMIN|FORC|FS1|FSMA|FSMI|FSMX|FSN|FSOL|FSUM|FT0|FT1|FTN|GAM|GEBR|GK0|GK1|GKN|GLOB|GMAX|GMIN|GROS|GS1|GSN|GT0|GT1|GTN|HFAC|HOLZ|IDEA|IDEE|IFAC|IMAX|INTE|IRC|JA|K0|K1|K1S|K2|K2S|KEIN|KFG|KFG0|KFG1|KFG2|KFGS|KFI|KN|KP|KR|KS|LINE|LOSS|M|MAMA|MAMD|MAME|MAMF|MAMI|MAMN|MAMP|MAMR|MAUE|MAX|MAXA|MAXD|MAXE|MAXF|MAXN|MAXP|MAXR|MC|MC10|MC90|MIDE|MIN|MINA|MIND|MINE|MINF|MINN|MINP|MINR|MITW|MSEL|MWTE|MY10|MZ10|N10|NBR|NEIN|NEU|NEW|NGRE|NK0|NK1|NKN|NLIM|NM|NM2|NMS|NMS2|NONL|NRIL|NS1|NSN|NT0|NT1|NTN|NULL|NUM|P|P1SA|P1SF|P1SG|P1SU|PART|PERC|PERM|PIIA|PK1|PK1S|PK2|PK2S|PL|PLAT|PLB|PLBD|PLC|PLD|PLF|PS1A|PS1F|PS1G|PS1U|PS2A|PS2F|PS2G|PS2U|PSIA|PSIF|PSIG|PSIU|Q|QRED|QSUM|QUER|QWF|RCRE|REQU|REST|S0|SAFE|SAVE|SCHN|SCHU|SECT|SEIL|SERV|SHEA|SIG|SING|SK0|SK1|SK1S|SK2|SK2S|SKN|SL|SLAB|SLD|SLN|SMAM|SMAX|SMIN|SMOO|SN|SNIP|SOLO|SPEI|SSN|SSUM|ST0|ST1|STAH|STD|STEE|STN|STR|STRN|SUM|SUMA|SUMD|SUME|SUMF|SUMN|SUMP|SUMR|SUPE|SVRF|T1|TAB|TABS|TEIL|TENS|TIMB|TN|TOTA|TOTL|TROP|TRUS|UEBE|UK0|UK1|UKN|UL|ULD|ULTI|UND|UNSI|US1|USEP|USEX|USN|UT0|UT1|UTN|V|VERB|VERT|VIIA|VM|VRED|XKFG|XKFI|XKGA|XKGF|XKGU|XSI|XSIA|XSIF|XSIG|XSIU|YES|ZSYM)(?!\\w)"
+        },
+        {
+          "include": "#normalText"
+        }
+      ]
+    },
+    "module_AQUA": {
+      "patterns": [
+        {
+          "name": "support.function.command.sofistik",
+          "match": "(?i)(?:^\\s*|;\\s*)(ARBL|BA|BBAX|BBLA|BETO|BEW|BLAY|BLEC|BMAT|BOHR|BORE|BTAB|CABL|CIRC|CONC|CRF|CS|CTRL|CURF|CUT|ECHO|EDGB|END|ENDE|EXPO|FLAY|FPB|HEAD|HMAT|HOLZ|IMPO|INTE|KBEW|KOPF|KREI|LAY|LBEW|LCA|LNAH|LRF|MASO|MAT|MATE|MAUE|MEXT|MLAY|NEFF|NMAT|NORM|PANE|PLAT|POLY|PROF|QB|QC|QK|QNR|QP|QPOL|QS|QSP|QUER|QW|RANG|RF|ROHR|SARB|SCIR|SCIT|SECT|SEIL|SFLA|SHRW|SMAT|SPT|SREC|SSLA|STAH|STEE|STEU|SV|SVAL|TCHK|TIMB|TUBE|TVAR|UBEW|UNIT|VERT|WAND|WELD|WIND|WPAR)(?=\\b|;|$)"
+        },
+        {
+          "name": "variable.parameter.sofistik",
+          "match": "(?i)(?<!\\w)(A|AG|AIR|AK|ALF|ALFA|ALPH|ALT|AMAX|AMIN|AR|ART|AS|ASA|ASB|ASI|ASL|ASMA|ASO|ASU|ASUP|ATIL|AUS|AY|AYZ|AZ|B|B2H|B2TF|B2TW|BA|BC|BCT|BCY|BCYZ|BCZ|BDL|BEFF|BET|BETA|BEZ|BMAX|BNEI|BNO|BO|BRED|BTYP|C|C0|CA0|CA2|CAT|CDYN|CENT|CFUG|CHYD|CINT|CL0|CL1|CL2|CL3|CLAS|CLAT|CM|CMNT|CMS|COH|CORN|COUN|CQ|CRAC|CUTF|CUTZ|CW|CWF|CWT|CWY|CWZ|D|D0|D2|D3|DAS|DASO|DASS|DASU|DC|DE|DEFF|DES|DIG|DIL|DIST|DPHI|DTYP|DY|DZ|E|E90|EC|ECR|EIS|EP|EPS|EPSS|EPST|EPSY|ES|ETA|ETA2|ETA3|EXP|EY|F|FACE|FACG|FACS|FAKE|FAKG|FB|FBD|FC|FC0|FC90|FCN|FCR|FCT|FCTD|FCTF|FCTK|FDYN|FEM|FEQR|FEQT|FFAT|FIX|FIXB|FIXE|FIXS|FK|FLIE|FLIP|FM|FM90|FP|FRIC|FROM|FSYM|FT|FT0|FT90|FTB|FTC|FV|FVB|FVK0|FVR|FXMX|FXRF|FY|FYC|G|G90|GAM|GAMA|GAMB|GAMR|GAP|GAPN|GF|GKLA|GMOD|GUET|H|HEBY|HEBZ|HGWH|HGWL|HO|IBA|IBA2|IBA3|IBA4|IBA5|IBA6|IBA7|IBA8|IBA9|INCL|INL|INTE|IT|ITF|IY|IYZ|IZ|K|K0|K1|K2|K3|KDEF|KE|KL|KLS|KMO1|KMO2|KMO3|KMO4|KMOD|KR|KSIG|KX|KXX|KXY|KXZ|KYY|KYZ|KZZ|L|LAGA|LAGE|LAT|LAY|LEV|LEVY|LEVZ|LIMT|LON|LSIG|LTAU|LTEM|LTYP|LZ|M0|M90|MAT|MATI|MBPL|MBW|MBWL|MCLA|MKLA|MNO|MNOC|MNR|MNRB|MREF|MRF|MRFL|MS|MT2P|MTPL|MTYP|MU|MU2|MU3|MUE|MUEC|MUET|MUF|MUF2|MUF3|MXY|MY|MYPL|MZ|MZPL|NAME|NDC|NO|NPL|NPLC|NPLT|NR|NR0|NR1|NR2|NR3|NR4|NR5|NR6|NR7|NR8|NR9|NREF|NS|NS0|NS1|NSP|NX|NY|NZ|OAF|OAL|OPT|OUT|P|P0|P1|P10|P11|P12|P13|P14|P15|P16|P17|P18|P19|P2|P20|P21|P22|P23|P24|P25|P26|P27|P28|P29|P3|P30|P4|P5|P6|P7|P8|P9|PASS|PASU|PHAS|PHI|PMA1|PMA2|PMAL|PMAX|QH|QH90|QMAX|QNR|R|R2|RA|RANG|REF|REFA|REFD|REFE|REFI|REFP|REFR|REFS|REL1|REL2|RFAC|RFDA|RFDE|RFDI|RFF|RFF2|RFF3|RFSA|RFSE|RFSI|RHO|RI|RISS|RTYP|RZ|S|S1|S2|SA|SCLA|SCM|SCM0|SCM1|SCM2|SCOP|SECT|SEIS|SET|SH|SI|SIG|SIGC|SIGY|SKLA|SM0|SM2|SMAX|SMIN|SNIV|SNOW|SNR|SO|SPM|SPRA|SPT|SS|STYP|SU|SXE|SYM|SZ|T|T0|T1|T2|T3|T4|T5|T6|T7|T8|T9|TA|TANA|TAND|TANR|TAUC|TB|TEFF|TEMP|TID|TITL|TK|TMAX|TO|TOLI|TORS|TS|TYP|TYPE|TYPR|U|UNIT|USE|V0|V1|V10|V11|V12|V13|V14|V15|V16|V17|V18|V19|V2|V20|V21|V22|V23|V24|V25|V26|V3|V4|V5|V6|V7|V8|V9|VA10|VA11|VA12|VA13|VA14|VA15|VA16|VA17|VA18|VA19|VA20|VA21|VA22|VA23|VA24|VA25|VA26|VA27|VA28|VA29|VA30|VA31|VA32|VA33|VA34|VA35|VA36|VA37|VA38|VA39|VAL|VAL1|VAL2|VAL3|VAL4|VAL5|VAL6|VAL7|VAL8|VAL9|VARI|VB|VB2|VD|VERK|VR0|VR1|VR10|VR11|VR12|VR13|VR14|VR15|VR16|VR17|VR18|VR19|VR2|VR20|VR21|VR22|VR23|VR24|VR25|VR26|VR27|VR3|VR4|VR5|VR6|VR7|VR8|VR9|VS|VT|VT2|VY|VYFK|VYPL|VZ|VZFK|VZPL|W|WBIS|WCAT|WERT|WIDT|WIND|WT|WTD|WTM|WTY|WTZ|WU1|WU2|WU3|WVY|WVZ|X|Y|YA|YB|YE|YM|YMAX|YMIN|YREF|YS|YSC|YSMP|Z|Z1|Z2|Z3|ZA|ZB|ZE|ZM|ZMAX|ZMIN|ZREF|ZS|ZSC|ZSMP|ZSYM)(?!\\w)"
+        },
+        {
+          "name": "constant.language.enum.sofistik",
+          "match": "(?i)(?<!\\w)(A1|A2|A3|A4|A5|A6|AC|ACE|ACI|ACRY|ACT|ACT1|ACT2|ACT3|ACT4|ACT5|ACT6|ACT7|ACT8|ACT9|ACTI|ADD|ADDI|ADJA|ADJE|ADM|ADMS|ADMV|AE|AFFU|AFLA|AFUG|AGUR|AGVO|AKT1|AKT2|AKT3|AKT4|AKT5|AKT6|AKT7|AKT8|AKT9|AKTI|AL|ALL|APY|APZ|ASPH|ASRE|ASTE|ASYM|ASZM|ATP|AW|AWEB|AWP|AWRE|B1|B10|B11|B12|B13|B14|B15|B1K0|B1K1|B1K2|B1K3|B1K4|B1W0|B1W1|B1W2|B2|B2K0|B2K1|B2K2|B2K3|B2K4|B2W0|B2W1|B2W2|B3|B3K0|B3K1|B3K2|B3K3|B3K4|B3W0|B3W1|B3W2|B4|B4K0|B4K1|B4K2|B4K3|B4K4|B4W0|B4W1|B4W2|B5|B5K0|B5K1|B5K2|B5K3|B5K4|B5W0|B5W1|B5W2|B6|B6K0|B6K1|B6K2|B6K3|B6K4|B6W0|B6W1|B6W2|B7|B8|B9|BAEL|BDS|BE|BEAM|BEAR|BEM|BEND|BEWQ|BH|BIEG|BILI|BITU|BMSZ|BNS|BOE|BPEL|BRAS|BRIC|BRON|BRUC|BS|BSIA|BSK|BSOE|BST|BSWS|BUCK|BUTA|BWS|B_EN|CA|CAE|CAL|CALC|CAMC|CAN|CAP|CARP|CBBK|CDIN|CE|CEB1|CEB2|CEB3|CEEN|CFK|CH|CH4|CI|CIR|CL|CLAY|CLIN|CLON|CNOM|CO2|COE|COLU|COMP|CONS|CORK|CORZ|CP|CRW|CSA|CSE|CU|CU0|CUBI|C_EN|DARC|DIN|DM|DMAX|DP|DRUC|DS|DUCT|DUNC|E1|E2|E3|E4|E5|E6|E7|EA|EB|EBEN|EBON|EC4C|EC4S|ECKE|ECKZ|EIGC|EIGE|EIGS|EN|ENC1|ENC2|ENC3|EPDM|EPOX|ESG|EVEN|EXPL|EXT|EXTR|FACH|FAUL|FE|FEB|FEC|FEDE|FEDR|FEE|FEEP|FEG|FEI|FEMX|FEN|FEP|FFUL|FIB|FIXL|FLAN|FLOW|FOAC|FOAE|FOAM|FOAR|FOAS|FOAU|FORC|FOUR|FREE|FSIN|FSIT|FTK|FULL|FVOL|GB|GBWS|GC|GDIV|GEBR|GEN|GFK|GL|GLAS|GLAT|GM|GP|GPOL|GPRF|GRAN|GRP|GSOE|GSPL|GU|GUDE|GURT|GVOL|GW|GWP|GYPS|H1|H2|H2O|H3|H4|H5|H6|HA|HALF|HB|HDIV|HE|HLIN|HMIN|HOOP|HP|HSCM|HTOL|HYPE|HYPO|I|IEQ|IGYP|IHNG|II|IIA|III|IIIA|II_S|IL|IN|INDE|INOU|INS|INSC|IPY|IPZ|IRC|IRCL|IS|ISWS|ITP|IV|IVA|I_F|I_FS|I_S|JA|JIS|JOIN|JONA|JRA|JSWS|KII|KIII|KIIX|KIV|KIX|KONS|KS|KSY|KV|KVI|KVII|LA|LACI|LADE|LB|LBBK|LBOE|LBS|LC|LCEN|LCSA|LDIN|LDS|LEON|LGB|LIM|LINE|LINO|LIS|LJIS|LL|LM|LM21|LM36|LNS|LR|LSIA|LSNI|M|M1|M12|M2|M3|M4|M5|M6|M7|M8|M9|MA|MAE|ME|MEMB|MG|MH|MI|MID|MIN|MISE|MISS|ML|MOCE|MOCH|MOGY|MOHR|MSZ|MT|MTAK|MTU|MYU|MZU|N|N2|NA|NBR|NCHK|NE|NEG|NEIN|NEOP|NMW|NNCH|NNMW|NU|NZS|O|O2|OFF|OL|OM|OPY|OPZ|OR|OSB|OTP|PA|PAIN|PAN|PAR|PARA|PART|PAS|PB|PC|PCSA|PEHD|PELD|PERF|PESS|PEST|PFLA|PHEN|PICT|PIPE|PISO|PIVO|PKIN|PLA|PLAS|PLY|PM|PMM|PMMA|PMSZ|PNS|PNZS|POIS|POL|POM|POS|POSI|PP|PPT|PRF|PS|PSAC|PSBS|PSGB|PSIA|PSIS|PSJS|PSOE|PST|PSUL|PT|PTAI|PTFE|PTMA|PTMI|PUR|PVC|Q|QDEF|QUAD|RAUH|REC|RECH|RECT|REST|RFCS|RIGD|RMAT|RN|ROC1|ROC2|ROC3|ROC4|ROCK|ROUG|RUBB|S0|S3|S4|S5|S6|S7|S8|S9|SABS|SACI|SAND|SAS|SB|SBS|SC|SCSA|SCUT|SDEF|SDIN|SDIV|SE|SEL|SEQ|SERV|SES|SF6|SFK|SFPB|SGB|SHIF|SIA|SIAB|SIAE|SIAL|SIL|SILA|SINT|SIS|SJS|SLAB|SLBR|SM|SMOO|SNIA|SNIB|SNIP|SNZS|SP|SPHE|SPL|SPRI|SQS|SRED|SSNI|ST|STD|STEG|STOE|STUE|SUPP|SW|SWEL|SYST|SZM|S_EN|TABD|TABS|TABT|TABV|TADP|TASP|TATP|TAVP|TBR|TENS|TFPB|TMAI|TMIN|TP|TRUS|TVG|U0|UL|ULTI|UM|UMSC|UNDR|UPY|UPZ|UR|USD1|USD2|USD3|USD4|USD5|USD6|USD7|USD8|USP1|USP2|USP3|USP4|USP5|USP6|USP7|USP8|UTP|V|VERZ|VGUR|VMIS|VOLL|VP|VSGH|VSGV|VYU|VZU|W914|W915|WB|WBH|WEB|WEL|WESC|WH|WHB|WI|WII|WIII|WOOL|WRED|XE|XX|YC|YDS|YES|YFLP|YY|Y_EN|Z0|Z4|Z5|Z6|Z7|Z8|Z9|ZFLP|ZN|ZZ)(?!\\w)"
+        },
+        {
+          "include": "#normalText"
+        }
+      ]
+    },
+    "module_ASE": {
+      "patterns": [
+        {
+          "name": "support.function.command.sofistik",
+          "match": "(?i)(?:^\\s*|;\\s*)(ACTB|AUSW|BBAX|BBLA|BEME|BEW|BEWQ|BLAY|BOHR|BORE|CREP|CTRL|DEHN|DESI|ECHO|EIGE|ELEM|ELLO|END|ENDE|EVAL|FIXH|FIXT|FLAS|FREE|FUNK|GRP|GRP2|GRUP|HEAD|HIGH|HIST|HOCH|KL|KONF|KOPF|KRIE|LAG|LAST|LAUN|LC|LCC|LEN0|LF|LOAD|MASS|MAT|MOVS|NL|NMAT|NSTR|OBLI|PAUS|PEXT|PLAB|PLEX|PLOT|PSEL|PUSH|Q8X8|REIN|REIQ|SCHI|SFIX|SLIP|SOIL|STEP|STEU|SYST|TAKT|TBEA|TBEX|TEMB|TEMP|TEST|TRAG|ULTI|UTIL|V0|VOLU)(?=\\b|;|$)"
+        },
+        {
+          "name": "variable.parameter.sofistik",
+          "match": "(?i)(?<!\\w)(ALF|ALF2|ALF3|ALFA|ALP0|ALPH|AM1|AM2|AM3|AM4|AMAX|AREA|ART|B|BA|BAEG|BB|BEAM|BET|BET2|BETA|BEZ|BIS|BMOD|BWES|C|C0|C1|C2|CA0|CA2|CHKC|CHKR|CHKS|CHKT|CL0|CL1|CL2|CL3|CONT|CP|CQ|CRAC|CRI1|CRI2|CRI3|CS|CSDL|CW|D0|D2|DEL|DELR|DELT|DES|DFAK|DIRE|DL|DMIN|DPZ|DT|DUMP|DV|DX|DY|DZ|E|EG|EGX|EGY|EGZ|EIGE|EINH|EMAX|EMIN|EMOD|EPS|EPSC|EPSS|ES|ETYP|EXPO|EX_Q|EY|F|F001|F002|F003|F004|F005|F006|FACB|FACD|FACL|FACP|FACS|FACT|FACV|FAK1|FAKB|FAKE|FAKG|FAKL|FAKP|FAKS|FAKT|FAKV|FAT|FCTK|FDL|FFAK|FFCT|FIXE|FMA4|FMA8|FMAX|FMIN|FREE|FROM|FUNC|F_GZ|F_IZ|G|GAM|GAMA|GAMF|GAMU|GELE|GEOM|GRP|H|HGWH|HGWL|HING|HMAX|HMIN|HW|INC|INT|IPOS|ITER|K|K0|K1|K2|K3|KALK|KBIS|KDEL|KMAX|KMIN|KMOD|KNR|KSB|KSIG|KSV|KTAU|KVON|L0|LC|LC1|LC2|LCR|LCRS|LEV|LF|LF1|LF2|LFB|LFBS|LFNR|LFSM|LFSP|LMIN|M0|MASS|MEND|MITE|MNO|MNR|MOD|MODD|MODE|MSCD|MT|MUE|MX|MXX|MXY|MXZ|MY|MYY|MYZ|MZ|MZZ|N|NAME|NC|NCRE|NEFF|NEIG|NFRO|NINC|NITE|NKRI|NMAT|NNO|NO|NO1|NO2|NOG|NONL|NQ|NR|NR1|NR2|NREL|NRG|NRSL|NSHI|NTO|NTRA|NULL|NX|NXX|NXY|NY|NYY|NZ|OAF|OAL|OPT|OUTF|P|P0|P1|P10|P11|P12|P13|P14|P15|P16|P17|P18|P19|P2|P20|P21|P22|P23|P24|P25|P26|P27|P28|P29|P3|P30|P4|P5|P6|P7|P8|P9|PARX|PARY|PCS|PF|PHI|PHIF|PHIS|PHIX|PHIY|PHIZ|PLC|PLF|PMA1|PMA2|PMAL|PMAX|POSI|POST|PR1|PREX|PREY|PRIM|PRO|PROB|PROJ|PRZ|PS1S|PSI0|PSI1|PSI2|PTPR|PX|PY|PZ|QBIS|QEMX|QEMY|QUEA|QUEX|QUEY|QU_M|QVON|QX|QY|RADA|RADB|RCRE|REDA|REDP|REDQ|REDT|REF|RELA|RELZ|RH|RICH|RISS|RKRI|RMOD|RO|RW|S|S1|S2|SC1|SC2|SCL|SCS|SEIT|SELE|SFAC|SIGH|SIGN|SIGS|SLOW|SM0|SM2|SMOD|SPEI|SPM|SS|SS0|SS1|SS2|STAB|STAT|STEA|STEP|STEX|STIT|STOR|ST_M|SX|SY|SZ|T|T0|T1|T10|T11|T12|T13|T14|T15|T16|T17|T18|T19|T2|T20|T21|T22|T3|T4|T5|T6|T7|T8|T9|TANA|TANB|TANC|TAND|TANR|TANS|TEIL|TEMP|THE|TITL|TO|TOL|TOL4|TOL8|TOLQ|TOLS|TRAG|TRAU|TTOL|TVS|TYP|TYPE|UEBE|ULTI|UX|UY|UZ|V0|V10|V11|V12|V13|V14|V2|V3|V4|V5|V6|V7|V8|V9|VAL|VARI|VBA|VMAX|VON|VORX|VORY|VR1|VTVR|VX|VY|VZ|W10|W11|W12|W13|W14|W2|W3|W4|W5|W6|W7|W8|W9|WERT|X|XI|XM|XMAX|XMIN|Y|YM|YMAX|YMIN|Z|Z1|Z2|ZEIL|ZGRP|ZM|ZMAX|ZMIN|ZUS)(?!\\w)"
+        },
+        {
+          "name": "constant.language.enum.sofistik",
+          "match": "(?i)(?<!\\w)(ABS|ACAD|ACCI|ACCU|ACHS|ACSA|ACSP|ACSU|ACT|ACUE|AFIX|AGEN|AK0|AK1|AKN|ALL|ALLE|ALT|APHX|APHY|APHZ|AQB|AR|AS1|ASE|ASN|AT0|AT1|ATN|AUFL|AUSN|AUSR|AUTO|AWRP|AX|AXIA|AY|AZ|BART|BBBB|BDEF|BELL|BERA|BESI|BEST|BETO|BEUL|BGRP|BK0|BK1|BKN|BMT|BMY|BMZ|BN|BOND|BOUN|BRIC|BRUC|BS|BS1|BSEC|BSN|BT0|BT1|BTN|BTYP|BUCK|BULL|BURA|BUSI|BVY|BVZ|C2T|CABL|CAL|CALD|CAMC|CANT|CAPA|CGRP|CN|CNOM|CONC|CONS|COUN|COUP|CSM|CUT|CUTT|DECO|DESV|DIFF|DIN|DINF|DISP|DRIL|DRUC|DTY|DTZ|DUMI|DUNC|EBEN|EC2|ED|EGRE|EHE|EINZ|EKIN|EL|ELD|ELIM|ELLA|EMX|EMXY|EMY|ENR|ENX|ENXY|ENY|EPOT|EQX|EQY|ERIN|ESTR|ESUM|ETOL|EX|EXY|EZ|FACH|FACR|FAKR|FAUL|FEDE|FELD|FEM|FGXY|FGXZ|FIBR|FIRE|FIX|FIXL|FIXS|FIXZ|FK0|FK1|FKN|FORM|FRAM|FREI|FRIC|FS1|FSN|FT0|FT1|FTN|FULL|GEBR|GEOD|GIRD|GIT|GK0|GK1|GKN|GLIN|GLOB|GRAN|GS1|GSN|GT0|GT1|GTN|GUDE|HOLZ|HYPO|ILAY|IMAX|IMX|IMXY|IMY|INPL|INTE|INX|INXY|INY|IQX|IQY|JA|K1S|K2S|KEIN|KKKK|KN|KNOT|KONS|KOPP|KRAG|KX|KY|KZ|LADE|LANC|LCL0|LFL0|LIFT|LIN|LINE|LSUM|M|MAUE|MCON|MEMB|MISE|MOHR|MSEL|MSTE|MY10|MZ10|N10|NEGX|NEGY|NEGZ|NEIN|NEU|NEW|NGRE|NHPM|NK0|NK1|NKN|NLAY|NLIM|NNR|NODE|NONB|NOST|NRIL|NS1|NSCH|NSN|NT0|NT1|NTN|NV|OFF|OLD|OMP|PARA|PG|PIIA|PL|PLAN|PLB|PLBD|PLD|PMX|PMXY|PMY|PMZ|PNX|PNXY|PNY|POSX|POSY|POSZ|PP|PPPP|PRE|PRES|PT|PVX|PVY|PVZ|PXP|PXS|PXX|PYP|PYS|PYY|PZP|PZS|PZZ|QART|QGRP|QKNO|QRED|QTYP|QUA2|QUAD|QUE0|QUER|QWF|RAHM|RAND|RAUM|RAYL|REQU|RESI|REST|RLIN|RMAP|ROCK|ROST|S0|SCHU|SECT|SEIL|SERV|SHEA|SIMU|SING|SK0|SK1|SKN|SL|SLD|SMOO|SN|SNIP|SOFT|SOLV|SPAC|SPAN|SPRI|SSN|ST0|ST1|STAH|STD|STEE|STII|STN|STRE|STRG|SUM|SUPE|SVER|SVRF|SWEL|SXY|TAB|TAU2|TAUX|TAUY|TEND|TGRP|TH2|TH3|TH3B|TH3C|TH3D|THII|TIMB|TIME|TN|TOTA|TOTL|TRA0|TRAN|TRUS|UK0|UK1|UKN|UL|ULD|UNDR|UNRE|US1|USD1|USD2|USD3|USD4|USD5|USD6|USD7|USD8|USEP|USN|USP1|USP2|USP3|USP4|USP5|USP6|USP7|USP8|UT0|UT1|UTN|V|VERS|VERT|VGRP|VIIA|VKNO|VM|VMIS|VMX|VMXY|VMY|VMZ|VNX|VNXY|VNY|VOLL|VORS|VPHX|VPHY|VPHZ|VQX|VQY|VQZ|VR|VRED|VWRP|WARN|WARP|WX|WY|WZ|XX|XX18|XX19|XX20|XXX1|XXX2|XXX3|XXX4|YES|YY|ZEIT|ZSYM|ZZ)(?!\\w)"
+        },
+        {
+          "include": "#normalText"
+        }
+      ]
+    },
+    "module_BASIC": {
+      "patterns": [
+        {
+          "name": "support.function.command.sofistik",
+          "match": "(?i)(?:^\\s*|;\\s*)(CTRL|ECHO|END|ENDE|GAX|GCOL|GFA|GFAI|GGDP|GLBA|GLBL|GNT|GPL|GPLI|GPM|GPMI|GSCA|GTXI|GTXT|HEAD|HELP|KOPF|QUER|STEU|SVAL|TVAR|TXA|TXAB|TXB|TXBB|TXE|TXEB|TXEN)(?=\\b|;|$)"
+        },
+        {
+          "name": "variable.parameter.sofistik",
+          "match": "(?i)(?<!\\w)(A|ALF|AY|AZ|B|BCYZ|BEZ|BX|BY|C0|CM|CMNT|COL|D0|D2|DIM|ENTS|EXPA|FONT|G|H|HALI|INCL|INCR|IND|INES|IT|IY|IYZ|IZ|K0|K1|K2|K3|KSIG|KW|LIN|LINK|M|M0|MNO|MNR|MTPL|MYPL|MZPL|NAME|ND|NDEN|NO|NPL|NR|NX|NY|NZ|NZUF|OPT|P0|P1|P2|P3|PATH|PI|PICT|PMA1|PMA2|R|R2|RIFT|S|S1|S2|SATZ|SCAT|SCOP|SIZE|SPAC|STYL|TAND|TANR|TEXT|TITL|TYP|TYPE|UNIT|VAL|VAL2|VAL3|VAL4|VAL5|VAL6|VALI|VYPL|VZPL|WIDT|WT|WVY|WVZ|WXMA|WXMI|WYMA|WYMI|X|X1|X10|X11|X12|X13|X14|X15|X16|X2|X3|X4|X5|X6|X7|X8|X9|XMAX|XMIN|Y|Y1|Y10|Y11|Y12|Y13|Y14|Y15|Y16|Y2|Y3|Y4|Y5|Y6|Y7|Y8|Y9|YMAX|YMIN|YSC|YSMP|Z|ZMAX|ZMIN|ZSC|ZSMP)(?!\\w)"
+        },
+        {
+          "name": "constant.language.enum.sofistik",
+          "match": "(?i)(?<!\\w)(ARC|AXIS|BASE|BEAM|BGEO|BHAT|BLUE|BOTT|BPAT|BROW|BSOL|BUTT|CABL|CAP|CENT|CIRC|COLU|COMP|CORE|CYAN|DASH|DBLU|DCYA|DDOT|DGRE|DMAG|DOT|DOWN|DRED|DRUC|FACH|GREE|GREY|HALF|HATC|HOLL|LANE|LEFT|MAGE|NDAS|NDDO|NDOT|NORM|O|PATT|PIPE|RED|RIGH|SEIL|SOLI|SPLI|STAN|STUE|TEND|TOP|TRUS|UP|VEC1|VEC2|VECT|WARN|WDAS|WDDO|WDOT|WHIT|YELL)(?!\\w)"
+        },
+        {
+          "include": "#normalText"
+        }
+      ]
+    },
+    "module_BDK": {
+      "patterns": [
+        {
+          "name": "support.function.command.sofistik",
+          "match": "(?i)(?:^\\s*|;\\s*)(CTRL|CURV|CV|CVA|CVE|CVL|CVM|ECHO|EIGE|END|ENDE|HEAD|KOPF|KURV|LC|LF|MEMB|NORM|STEU|TEST|TVAR)(?=\\b|;|$)"
+        },
+        {
+          "name": "variable.parameter.sofistik",
+          "match": "(?i)(?<!\\w)(ALT|BETA|BEZ|BIS|BMQY|BMQZ|BMY|BMZ|CAT|CB|CMNT|COUN|CURV|CY|CZ|DC|DNR|DX|DY|DZ|EC3|ENR|EY|EZ|G|HDIV|HORD|ID|INK|KURV|LAT|LCST|LEV|LF|LFB|LLT0|LON|LTB|MTHD|NAME|NDC|NEIG|NO|NQ|NR|OPT|QKL|REF|S|SCL|SCOP|SEIS|SFAC|SFAK|SKY|SKZ|SNOW|SPRA|STAB|SWY|SWZ|TAB|TITL|TYP|UNIT|VAL|VON|WCAT|WERT|WIND)(?!\\w)"
+        },
+        {
+          "name": "constant.language.enum.sofistik",
+          "match": "(?i)(?<!\\w)(A|AUTO|B|BDK|BEUL|BOT|BOUN|BS|BUCK|C|CLAS|CONT|D|DESE|DIN|EN|FACH|FEDE|FLEX|FORC|FULL|G1|G2|G3|G4|JA|KIPP|KLAS|KNIC|LEFT|LINK|MAT|MCR|MID|NCRT|NCRY|NCRZ|NEIN|OBEN|PLOT|QUER|RECH|RIGH|SCHN|SECT|SLN|STRT|SUM|TOP|TRUS|UNTE|VOLL|XI|YES)(?!\\w)"
+        },
+        {
+          "include": "#normalText"
+        }
+      ]
+    },
+    "module_BEAM": {
+      "patterns": [
+        {
+          "name": "support.function.command.sofistik",
+          "match": "(?i)(?:^\\s*|;\\s*)(BDEL|COMB|COPY|CRCK|CTRL|DEFL|DELR|DESI|DGRP|DSLN|ECHO|END|ENDE|HEAD|KOPF|LPOS|LRF|PAGE|POS|SEIT|SRF|STEU)(?=\\b|;|$)"
+        },
+        {
+          "name": "variable.parameter.sofistik",
+          "match": "(?i)(?<!\\w)(AS|ASW|BETA|BEZ|D|DC|DELT|DG|EPCS|FACT|FCTE|FDX|FIRS|FORC|FORM|KOTE|LANI|LANO|LAY|LC|LEV|LINE|MARG|MRF|NO|NR|NRFB|NRST|NZEI|OPT|PAG|PHI|PLAC|PRIL|RAND|RFDE|RFSE|RH|SHFT|SPRA|SPRE|SW|T|T0|TEMP|TETA|TETB|TEXT|TITL|TS|TYPE|UNIA|UNIE|UNII|UNIO|VAL|WERT|WK|X|X1|X2|Z0)(?!\\w)"
+        },
+        {
+          "name": "constant.language.enum.sofistik",
+          "match": "(?i)(?<!\\w)(ALL|ALLE|AMIN|ANA|AQB|AREA|AUTO|AXIA|BIAX|CURV|EXTR|FORP|FULL|I|II|L100|L250|L500|LSWC|MAT|NCS|NETT|NONL|NUM|PICT|RFC|SECT|SLS|SMOO|SUM|SUP|SYST|TEST|ULS|VAR|WEB|YES)(?!\\w)"
+        },
+        {
+          "include": "#normalText"
+        }
+      ]
+    },
+    "module_BEMESS": {
+      "patterns": [
+        {
+          "name": "support.function.command.sofistik",
+          "match": "(?i)(?:^\\s*|;\\s*)(BEW|BSTR|CRAC|CTRL|DEHN|DI3D|DIRE|DREI|DUST|ECHO|ELEM|END|ENDE|EXPO|FREI|GEO|GEOM|GRP|GRUP|HEAD|HORI|KNOT|KOPF|LAY|LC|LF|MAT|MBEW|MREI|NODE|NORM|NSTR|PARA|PUNC|RI3D|RICH|RISS|S|SELE|SHFT|STEU|TEST|THRE|TVAR|VERS)(?=\\b|;|$)"
+        },
+        {
+          "name": "variable.parameter.sofistik",
+          "match": "(?i)(?<!\\w)(ABEX|ABIN|ABMI|AIMA|ALT|AM3|ART|AS|ASMA|ASO|ASO2|ASO3|ASU|ASU2|ASU3|AUGM|B|BA|BEEX|BEIN|BEMI|BET1|BET2|BETA|BETO|BETZ|BEWE|BEZ|BIS|BMOD|BMOM|BOND|BOUN|BRIC|BS|BSO|BSO2|BSO3|BSU|BSU2|BSU3|BTEN|BUBB|C1|CADI|CAT|CHKC|CHKR|CHKS|CMNT|CODE|COTT|COUN|CS|D|DA|DB|DBRU|DC|DDEB|DDES|DDHO|DDHU|DDRU|DECO|DEKO|DELT|DHEA|DHO|DHU|DKOP|DMOM|DNW|DNWU|DO|DO2|DO3|DRUC|DU|DU2|DU3|DUMY|ENVA|ENVB|ENVL|ENVU|ERH|FACH|FACL|FACP|FACT|FACU|FACV|FAKO|FAKP|FAKT|FAKU|FAKV|FATC|FC|FFCT|FROM|FY|FYS|G|GALF|GAR|GROU|GRP|GRUP|G_SD|HEAD|HO|HOHL|HRED|HU|INC|K|K1|KC|KOPF|KPU|L|LAGE|LAT|LAY|LC14|LCR|LCRI|LCRP|LCRT|LC_P|LFB|LFBD|LFBI|LFBT|LF_P|LOCP|LON|LOW|LS_L|LS_O|LS_P|LS_U|LS_V|MBEW|MBW|MINQ|MINS|MMOM|MREI|MS_|MUEZ|MX|MXY|MY|N|NAME|NDC|NO|NORM|NR|NR1|NREL|NRG|NX|NXY|NY|OAF|OAL|OBAU|OBEN|OBIN|OBMI|OPT|P|PARA|PASS|PERC|PFAI|PHI1|PHI2|PROZ|QUER|QX|QY|R|RADP|RAND|REDM|REDN|REIN|RICH|RMOD|ROBU|ROT|RO_L|RO_M|RO_V|S2|SAND|SAR|SC1|SC2|SCOP|SEE|SEIS|SEIT|SELE|SIG|SIGL|SIGO|SIGP|SIGS|SIGT|SIGU|SIGZ|SNIP|SNOW|SPRA|SS|SS1|SS2|SSO|SSO2|SSO3|SSU|SSU2|SSU3|STAH|STAN|SYST|T011|T02|T03|TENS|THIC|TO|TRD|TUGR|TYP|TYPE|UMW|UMWO|UMWU|UNAU|UNIN|UNIT|UNMI|UNTE|UPP|V2|V3|VAL|VERB|VERS|VF70|VLEV|VMIN|VON|VPD|VPDC|VRUH|VX|VY|W2|W3|WALL|WARN|WATR|WCAT|WEND|WERT|WIND|WINT|WK|WKB|WKL|WKO|WKO2|WKO3|WKU|WKU2|WKU3|WTEN|X|XMAX|XMIN|Y|YMAX|YMIN|Z|ZMAX|ZMIN)(?!\\w)"
+        },
+        {
+          "name": "constant.language.enum.sofistik",
+          "match": "(?i)(?<!\\w)(ACCI|ADD|AUTO|BEME|BRUC|BS20|BS25|BS30|BS40|BS50|BVOR|C12|C16|C20|C25|C30|C35|C40|C45|C50|CENT|CHEK|COL|DELE|DESI|DINA|DINN|DINO|DUEB|DYN|EARQ|EC2|EFOR|EINZ|FCTK|FCTM|FEST|FIX|FOUN|FRAM|FREE|FREQ|FULL|FUND|GEBR|GIRD|GLAT|I|II|III|INDX|IV|JA|K1S|K2|K2S|M|MITT|MN|NEIN|NFRE|NONF|OFF|PERM|PLAI|PREN|PROF|PRUE|RAHM|RARE|RAUM|RIB|RIPP|ROST|RSUG|RTAB|RVT|S220|S250|S400|S460|S500|SAVE|SCHN|SEPA|SERV|SHOR|SILO|SING|SLS|SPAC|SPAN|SPEI|STAT|STRE|STUE|SUPE|SYM|TAB|TREN|UEBE|ULTI|V|VOLL|WAND|WK0|YES|ZUS)(?!\\w)"
+        },
+        {
+          "include": "#normalText"
+        }
+      ]
+    },
+    "module_COLUMN": {
+      "patterns": [
+        {
+          "name": "support.function.command.sofistik",
+          "match": "(?i)(?:^\\s*|;\\s*)(BUCK|CDEL|CINP|COMB|COPY|CREP|CTRL|DGRP|DSLN|ECHO|END|ENDE|FIRE|GEOM|HEAD|IMP|KNIC|KOMB|KOPF|KRIE|L0FI|LC|LF|POS|SCHN|SLN|STEU|TEST|WARM)(?=\\b|;|$)"
+        },
+        {
+          "name": "variable.parameter.sofistik",
+          "match": "(?i)(?<!\\w)(ACHS|ALCC|ALPC|ALPL|AMXY|AMXZ|ATEN|BETY|BETZ|BEZ|BIS|CY|CZ|DINP|DTYP|EBEN|EIXY|EIXZ|EPS|EXP0|EXP1|EXP2|EXP3|EXP4|EXP5|EXP6|EXP7|EXP8|EXP9|F|FACE|FACT|FIX|FORC|ID|KURV|L|L0|LAGE|LC|LEV|LF|MTYP|MY1|MY2|MY3|MZ1|MZ2|MZ3|N|NACH|NO|NR|OPT|PHI|QNR|R|RCPY|TAR2|TEXT|TITL|TO|TYP|TYPE|VAL|VAL2|VAL3|VON|WERT|Z0)(?!\\w)"
+        },
+        {
+          "name": "constant.language.enum.sofistik",
+          "match": "(?i)(?<!\\w)(ACT|ALL|AUFL|AUTO|BEME|BEW|BFNR|BGNR|BILD|CANT|COLU|DCNO|DEFO|DESI|DGNO|EINW|EMIN|ENV|FEAB|FULL|INTE|KRAG|LAST|LOAD|MAT|NCM|NETT|NKV|PICT|QUER|REAC|REIN|SDGR|SECT|SYST|TERM|TH2|VERF|VOLL|WALL|WAND|XY|XZ)(?!\\w)"
+        },
+        {
+          "include": "#normalText"
+        }
+      ]
+    },
+    "module_COMPOSITE": {
+      "patterns": [
+        {
+          "name": "support.function.command.sofistik",
+          "match": "(?i)(?:^\\s*|;\\s*)(CTRL|DBG|ECHO|END|ENDE|FATI|FCTE|GAMA|HEAD|KOPF|LC|RENV|SEL|SELP|TASK|TS)(?=\\b|;|$)"
+        },
+        {
+          "name": "variable.parameter.sofistik",
+          "match": "(?i)(?<!\\w)(BETA|CHEC|EXTR|FORC|GAM0|GAM1|GAMC|GAMS|LC|LCO|LCR|LVL|MAT|NO|OPT|POS|SEL|STAT|TITL|TYPE|VAL|X|XW)(?!\\w)"
+        },
+        {
+          "name": "constant.language.enum.sofistik",
+          "match": "(?i)(?<!\\w)(ACCI|ALL|AUTO|BOND|BOT2|BOTH|CRAC|DETL|DSLN|ELA2|ELAS|FORM|FULL|MAMI|MAX|MIN|MINR|MNOF|MNON|MT|MY|MZ|N|OVER|PERM|PLAS|PLOT|RARE|SEIS|SLS|SUMM|TABL|ULS|ULTI|VY|VZ|WARN|YES)(?!\\w)"
+        },
+        {
+          "include": "#normalText"
+        }
+      ]
+    },
+    "module_CSA": {
+      "patterns": [
+        {
+          "name": "support.function.command.sofistik",
+          "match": "(?i)(?:^\\s*|;\\s*)(CFDE|CPHN|ECHO|END|ENDE|EXPO|FDEF|HEAD|KOPF|LIMS|LSET|MCRL|PAGE|PCAT|PCRT|PHNG|PLOT|RLAY|SEIT|TASK|TEST)(?=\\b|;|$)"
+        },
+        {
+          "name": "variable.parameter.sofistik",
+          "match": "(?i)(?<!\\w)(ALPH|AS|BEZ|CAT|CNFC|CRT|CS|FIRS|FORM|HRDF|IDLS|INC|KY|KZ|LANI|LANO|LCR|LENG|LEV|LINE|LSC|LSC2|LSCU|LSCY|LSRU|LSRY|LSSU|LSSY|LST|MARG|MAT|MTYP|MY|MZ|N|NCS|NO|NR|NRST|NZEI|OPT|P|PAG|PMAF|PRIL|RAND|RSRM|SCMC|SCMR|SCMS|SPRA|SPRE|SSRM|STAT|TAY|TAZ|TBY|TBZ|TITL|TYPE|UNIA|UNIE|UNII|UNIO|VAL|WERT)(?!\\w)"
+        },
+        {
+          "name": "constant.language.enum.sofistik",
+          "match": "(?i)(?<!\\w)(ACCI|ALL|AUTO|CALC|CALD|CALT|CAPA|CONC|CSWL|EL|ELD|EXTR|FULL|HYPE|MC|MCEX|MEAN|MM|MTAK|NEPS|NM|NMYZ|OFF|PERF|PHWL|PL|PLAS|PLD|PMM|PMY|PMZ|RF|RSLT|SEIS|SL|SLD|SMAT|STEE|SUM|TEND|UL|ULD|ULTI|YES)(?!\\w)"
+        },
+        {
+          "include": "#normalText"
+        }
+      ]
+    },
+    "module_CSM": {
+      "patterns": [
+        {
+          "name": "support.function.command.sofistik",
+          "match": "(?i)(?:^\\s*|;\\s*)(ACT|AUSW|BA|BEW|BOND|BOX|BRIO|CABL|CAMB|COMB|COPY|CREP|CS|CTRL|DECS|DEPS|DESB|DESI|ECHO|END|ENDE|EQBE|EQIT|EQLC|EQLF|EQPP|EQST|EQUU|EXPO|FREI|GAMT|GRBA|GRCS|GRP|GRPD|GRUP|HEAD|KINK|KOMB|KOPF|LAM|LAUN|LC|LCCS|LF|LFCS|MEX|PHIP|PLEX|QCUT|REIN|SCAL|SEIL|SELE|STEU|SUMA|TAKT|TBEX|TEMP|TEST|TXBA|TXCS|UEBE|WAIT)(?=\\b|;|$)"
+        },
+        {
+          "name": "variable.parameter.sofistik",
+          "match": "(?i)(?<!\\w)(AC10|AC11|AC12|ACT|ACT1|ACT2|ACT3|ACT4|ACT5|ACT6|ACT7|ACT8|ACT9|ADD|AQ_S|ASTI|ATIL|BA|BASE|BBBB|BEAM|BEDD|BETT|BEZ|BIS|BISH|BOUN|CADI|CALC|CANT|CDB|COPY|CS|DEFQ|DEPS|DESI|DIFF|DPHI|DRX|DRY|DRZ|DSIG|DT|DUST|DX|DXX|DY|DYY|DZ|DZZ|EACR|EAKR|END|EPS|ETYP|EXP|EX_Q|EX_R|EX_Y|EX_Z|FAC1|FACD|FACL|FACP|FACS|FACT|FACV|FAK1|FAKG|FAKL|FAKP|FAKS|FAKT|FAKV|FMAX|FMIN|FUER|GA10|GA11|GA12|GAM1|GAM2|GAM3|GAM4|GAM5|GAM6|GAM7|GAM8|GAM9|GAMF|GAMU|GAP|GDIV|GELE|GFIX|GRP|GRP0|GRPH|GRUP|HFIX|HING|HM|IBA1|IBAG|ICS1|ICSD|ITER|KOMB|KRAG|LAMC|LAML|LAMS|LAMT|LAST|LAU2|LAUN|LC|LC1|LC2|LCR|LEV|LF|LF1|LF2|LFB|LFBC|LFC|LML2|LMS2|LMT2|MNO|MNR|MODE|MS_|MT|MX|MY|MZ|N|NCRE|NKRI|NO|NO_L|NR|NR1|NR2|NR_T|NXMI|NYMI|OPT|ORTG|PAR1|PAR2|PAR3|PAR4|PAR5|PAR6|PAR7|PAR8|PHI|PHIF|PHIX|PHIY|PHIZ|PMAX|PMIN|PREX|PROB|PX|PY|PZ|QEMX|QGRP|QUAS|QUEA|QU_M|QU_N|QU_S|RAND|RH|SEE|SEL0|SIGD|SIGN|SITU|SLSF|SM|STAB|ST_M|ST_N|T|T0|TABB|TABC|TABF|TABK|TABN|TABR|TABV|TABW|TAK2|TAKT|TEMP|TEXT|TITL|TN|TOL|TS|TYP|TYPE|USE|UX|UY|UZ|V2|V3|V4|V5|V6|V7|V8|VAL|VERS|VON|VORX|VY|VZ|W2|W3|W4|W5|W6|W7|W8|WBIS|WERT|WSTI|X|X1|X2|XM|XMAX|XMIN|Y|Y1|Y2|YM|YMAX|YMIN|Z|ZM|ZMAX|ZMIN)(?!\\w)"
+        },
+        {
+          "name": "constant.language.enum.sofistik",
+          "match": "(?i)(?<!\\w)(ACCB|ACCI|ACCU|ACSA|ACSP|ACSU|ACTI|ACTU|ACUE|ADDF|AKTI|ALL|ALLE|ANI|AQB|ARID|ASE|ASE2|AU11|AUTA|AUTO|B0|BBOT|BEME|BEND|BRIC|BRUB|BRUC|BTOP|B_G1|CAST|CBOT|CG_B|CG_T|CHEK|CODE|CONT|CRAB|CRAC|CTOP|DECB|DECO|DEKB|DEKO|DL|DONE|DSLN|EARQ|EG|EIGE|EINZ|EMOD|EQI0|F|FACH|FAT|FEDE|FILE|FIX|FREE|FULL|G|GAMC|GPCS|GUSS|GZG|GZT|INCL|INFO|INTE|JA|KNOT|KRIE|LCEQ|LCRI|LFBI|LFEQ|LIN|LINE|MAX|MAX0|MAX2|MAX3|MAXI|MBEW|MREI|NBA|NCS|NEIN|NEU|NEW|NMAT|NODE|NONL|NORM|NSTR|PKIN|PKSU|PLAB|PLC|PLF|PRIN|PRUE|QUAD|QWF|RELZ|RISB|RISS|RSET|SAVE|SIG|SIGB|SING|SLAB|SLS|SPEI|SPRI|STAN|STOR|SUPE|SVRF|TBEA|TBOT|TG_B|TG_T|TROP|TRUS|TTOP|ULS|ULTB|ULTI|VOLL|WARN|YES|ZVAR)(?!\\w)"
+        },
+        {
+          "include": "#normalText"
+        }
+      ]
+    },
+    "module_DBINFO": {
+      "patterns": [
+        {
+          "name": "support.function.command.sofistik",
+          "match": "(?i)(?:^\\s*|;\\s*)(CDB|CTRL|ECHO|END|ENDE|HEAD|HIST|KOPF|PRT|STEU|TEST)(?=\\b|;|$)"
+        },
+        {
+          "name": "variable.parameter.sofistik",
+          "match": "(?i)(?<!\\w)(FROM|KWH|KWL|LEN|NAME|NR|NREW|OPT|OPT1|OPT2|OPT3|OPT4|OPT5|OPT6|TO|VAL|WERT)(?!\\w)"
+        },
+        {
+          "name": "constant.language.enum.sofistik",
+          "match": "(?i)(?<!\\w)(CLOS|DUMP|EXTR|FREE|FULL|GET|INIT|KENQ|LOCK|NG|PUT|USE|VOLL|YES)(?!\\w)"
+        },
+        {
+          "include": "#normalText"
+        }
+      ]
+    },
+    "module_DBMERG": {
+      "patterns": [
+        {
+          "name": "support.function.command.sofistik",
+          "match": "(?i)(?:^\\s*|;\\s*)(BEAM|BRIC|CABL|CDB|CTRL|ECHO|END|ENDE|EXTR|FACH|FEDE|GRP|GRUP|KNOT|LC|LF|MAT|NODE|QUAD|QUER|SECT|SEIL|SPRI|STAB|STEU|TRUS)(?=\\b|;|$)"
+        },
+        {
+          "name": "variable.parameter.sofistik",
+          "match": "(?i)(?<!\\w)(BIS|BY|DELT|FMB|FMT|FMX|FMXY|FMY|FMZ|FN|FNX|FNXY|FNY|FROM|FSX|FSY|FSZ|FTAU|FVX|FVY|FVZ|FX|FXX|FY|FYY|FZ|FZZ|INC|NDIV|NO|NOS|NR|NRS|OPT|PASS|STYP|TO|TREF|TYP|TYPE|UM|VAL|VON|WERT)(?!\\w)"
+        },
+        {
+          "name": "constant.language.enum.sofistik",
+          "match": "(?i)(?<!\\w)(ACCE|ALL|ALLE|AUFL|BEDD|BETT|BEWE|BLAS|BLOA|CRAC|DESI|DISP|EIGE|ERRO|ERRS|FLAS|FLOA|FORC|KEIN|KOPP|LAST|LINK|LOAD|MPHY|NBEW|NDES|NFOR|NREI|NSCH|NSPA|NSTR|PCA|PKA|REAC|REIN|REST|RISS|SCHN|SPAN|STEI|STIF|STRA|STRE|TEND|VELO|VERS|YIEL)(?!\\w)"
+        },
+        {
+          "include": "#normalText"
+        }
+      ]
+    },
+    "module_DBPRIN": {
+      "patterns": [
+        {
+          "name": "support.function.command.sofistik",
+          "match": "(?i)(?:^\\s*|;\\s*)(AUSW|BOX|DRUC|ECHO|END|ENDE|HEAD|ITEM|KOPF|LC|LF|PRIN|SELE|TEST|TEXT)(?=\\b|;|$)"
+        },
+        {
+          "name": "variable.parameter.sofistik",
+          "match": "(?i)(?<!\\w)(ART1|ART2|DNO|DNR|ENO|ENR|GRP|GRUP|LEV|MAX|MIN|NO|NR|OPT|QNR|RANG|SNO|SORT|TYP|UMF|WERT|X|XMAX|XMIN|YMAX|YMIN|ZMAX|ZMIN)(?!\\w)"
+        },
+        {
+          "name": "constant.language.enum.sofistik",
+          "match": "(?i)(?<!\\w)(A|ACCE|ALL|ALLE|ASB|ASL|ASO|ASOQ|ASS|ASSE|ASU|ASUQ|AUSN|BEAM|BEDD|BETT|BEWE|BMAX|BOUN|BOUS|CABL|CONS|DISP|ELEM|ERG|FACH|FEDE|FORC|FULL|GLOB|KMXX|KMYY|KMZZ|KNOT|KOPP|KPX|KPY|KPZ|M|MAMI|MAMZ|MAXZ|MB|MINZ|MOM|MX|MXX|MXY|MY|MYY|MZZ|N|NODE|NX|NXY|NY|P|PHID|PHIX|PHIY|PHIZ|PQ|PT|PX|PY|PZ|QUAD|QUAK|QUER|QULF|QY|QZ|RAND|RANS|REAC|REAK|REIN|RES|RMN|RPX|RPY|RPZ|RR|RX|RY|RZ|S|SCHN|SECT|SEIL|SELC|SIG|SIG1|SIG2|SIGV|SIGX|SIGY|SMAO|SMAU|SMAX|SMIN|SMIO|SMIU|SPAN|SPRI|SRMN|SRPX|SRPY|SRPZ|STAB|STAU|STEI|STIF|STM2|STMB|STMT|STMY|STMZ|STN|STPA|STPT|STPX|STPY|STPZ|STQY|STQZ|STRE|STU|STUY|STUZ|STVY|STVZ|TAU|TAU0|TAUM|TRUS|U|USAG|UT|UX|UY|UZ|V|VELO|VERS|VOLL|VX|VY|Y|Z)(?!\\w)"
+        },
+        {
+          "include": "#normalText"
+        }
+      ]
+    },
+    "module_DECREATOR": {
+      "patterns": [
+        {
+          "name": "support.function.command.sofistik",
+          "match": "(?i)(?:^\\s*|;\\s*)(CTRL|DDEL|DGEO|DSEL|DSID|DSLC|DSLN|ECHO|END|ENDE|EXPO|FPLT|GRP|HEAD|KOPF|LC|PAGE|SEIT|STEU|TEST|UNIT)(?=\\b|;|$)"
+        },
+        {
+          "name": "variable.parameter.sofistik",
+          "match": "(?i)(?<!\\w)(BEZ|CTRL|DIG|DRX|DRY|DRZ|DSLN|FIRS|FORM|FREF|GRP|GUID|HDIV|ID|KR|LANI|LANO|LEV|LINE|MARG|NCS|NCS2|NO|NR|NRST|NZEI|OPT|PAG|POS|PRIL|RAND|REF|S|SA|SE|SET|SPRA|SPRE|TITL|TO|TYPE|TYPM|TYPT|UNIA|UNIE|UNII|UNIO|USE|VAL|WERT|X1|X2|Y1|Y2|YMAX|YMIN|Z1|Z2|ZMAX|ZMIN)(?!\\w)"
+        },
+        {
+          "name": "constant.language.enum.sofistik",
+          "match": "(?i)(?<!\\w)(ALL|AUTO|AXIS|BEAM|BOX|CFAC|CINT|COLU|COMP|CORE|DETL|DISP|E1|E2|E3|E4|E5|E6|E7|EXTR|FJMP|FORC|FULL|GAUS|GC|GENE|HFAC|IFAC|IN|INOU|LOAD|LPLT|MID|MY|MZ|N|OFF|OUT|QBOX|QGRP|QSAR|QSEC|QUAD|SC|SEC|SECT|SHEA|SHRW|SLN|SPLT|STRT|SUPP|T|TEND|TND|TRUS|VY|VZ|WARP|XI|YES)(?!\\w)"
+        },
+        {
+          "include": "#normalText"
+        }
+      ]
+    },
+    "module_DOLFYN": {
+      "patterns": [
+        {
+          "name": "support.function.command.sofistik",
+          "match": "(?i)(?:^\\s*|;\\s*)(CASE|DOLF|DRAG|ECHO|END|ENDE|FLOW|HEAD|HIST|IN|INOU|KOPF|OUT|SOLV|STEP|WALL|WIND)(?=\\b|;|$)"
+        },
+        {
+          "name": "variable.parameter.sofistik",
+          "match": "(?i)(?<!\\w)(ALF|AREF|AX|AXX|AY|AYY|AZ|AZZ|BET|BEZ|BFAC|BIS|C1|C2|COND|CP|DELT|DEN|DIFF|DTM|DX|DY|DZ|EPS|F|HFLX|HG|HMA2|HMA3|HMAX|HREF|INT|K|LF|LFD|LSC|MAT|N|NR|NUE|OPT|P|PLF|PREF|PRFX|PRFY|PRFZ|R|REFX|REFY|REFZ|RELA|RHO|SLIM|T|TEMP|TFAK|TOL|TORD|TREF|TURB|TYP|U|V|VAL|VAR|VON|VREF|W|W1|W10|W11|W12|W13|W14|W15|W2|W3|W4|W5|W6|W7|W8|W9|WITH|X|Y|Z|Z0|Z0M)(?!\\w)"
+        },
+        {
+          "name": "constant.language.enum.sofistik",
+          "match": "(?i)(?<!\\w)(ABL|AIR|ALL|AR|AREA|BICG|BOX|C|CD|CD1|CD2|CD3|CHEN|CO2|DENS|GAM|GRP|H2O|KE|KELV|KEPS|KL|KR|LINE|LUD|LUX|MIN|MKL|MMK|NOSL|O|OFF|ON|P1F|PN|QUAD|RKE|RNG|SCAL|SF6|SLIP|SPK|SYMP|TUNN|UD|UVW|VNF|XE)(?!\\w)"
+        },
+        {
+          "include": "#normalText"
+        }
+      ]
+    },
+    "module_DSYNC": {
+      "patterns": [
+        {
+          "name": "support.function.command.sofistik",
+          "match": "(?i)(?:^\\s*|;\\s*)(COPY|CTRL|ECHO|END|ENDE|EVAL|HEAD|KOPF|LC|PAGE|SEIT|SET|STEU|TARG|TEST)(?=\\b|;|$)"
+        },
+        {
+          "name": "variable.parameter.sofistik",
+          "match": "(?i)(?<!\\w)(BEZ|FIRS|FORM|GUID|ID|KEY|LANI|LANO|LEV|LINE|LVL|MARG|NAME|NO|NR|NRST|NZEI|OPT|PAG|PRIL|RAND|SPRA|SPRE|TO|TYPE|UNIA|UNIE|UNII|UNIO|V1|V2|V3|V4|V5|V6|V7|VAL|WERT)(?!\\w)"
+        },
+        {
+          "name": "constant.language.enum.sofistik",
+          "match": "(?i)(?<!\\w)(ALL|BDBG|COLU|DB|RDES|RFOR|SDB|SQL|STRU|SYST|TYP|WALL)(?!\\w)"
+        },
+        {
+          "include": "#normalText"
+        }
+      ]
+    },
+    "module_DYNA": {
+      "patterns": [
+        {
+          "name": "support.function.command.sofistik",
+          "match": "(?i)(?:^\\s*|;\\s*)(ACCE|AUSW|BMAT|BOLO|CONT|CTRL|ECHO|EIGE|END|ENDE|EXTR|FUNC|FUNK|GRP|GRUP|HEAD|HIST|KOPF|LAST|LC|LF|LOAD|MASS|MAT|MODD|RESP|RLAS|SMAT|STEP|STEU|SYST)(?=\\b|;|$)"
+        },
+        {
+          "name": "variable.parameter.sofistik",
+          "match": "(?i)(?<!\\w)(A|ACT|AERO|AG|AH|ALF|ALFA|ART|AV|AX|AXX|AY|AYY|AZ|AZZ|B|BA|BAEG|BASE|BET|BEZ|BIS|C|CLAS|COH|CQ|CRI1|CRI2|CRI3|CS|CSDL|D|DEL|DELT|DIL|DLX|DLY|DLZ|DT|DTF|DUMP|E|EGX|EGY|EGZ|EIGB|EIGL|EIGS|EIGT|ERG|ETYP|EX|EY|EZ|F|F2|F3|F4|FACM|FACP|FACS|FACT|FAKM|FAKP|FAKS|FAKT|FLIE|FROM|G|GAM|GAMA|GAMB|GELE|H|HING|INC|INT|K|K1|K2|LC|LF|LFSP|LFUR|LFUT|LFUV|LINF|LMAX|LMIN|MAX|MB|MESS|MIN|MITE|MOD|MODB|MODD|MREF|MUE|MX|MXX|MXY|MXZ|MY|MYY|MYZ|MZ|MZZ|N|NEIG|NITE|NO|NR|NSCP|OAF|OAL|OPT|PA|PE|PERS|PHYS|PLF|PROB|PRZ|PX|PY|PZ|QNR|RADA|RADB|REF|RFAC|RHOX|RHOY|RHOZ|RISS|S|SA|SB|SELE|SMIN|SPEI|SPM|STAT|STHE|STYP|T|T1|T2|T3|T4|TB|TC|TD|TE|THE|TITL|TMAX|TMIN|TO|TYP|TYPE|V|V2|V3|V4|V5|V6|VAL|VON|W2|W3|W4|W5|W6|WERT|WIND|WXX|WYY|WZZ|XREF|YEX|YREF|ZONE|ZREF)(?!\\w)"
+        },
+        {
+          "name": "constant.language.enum.sofistik",
+          "match": "(?i)(?<!\\w)(ADD|ALL|APLC|ARB|ARX|ARY|ARZ|AUS|AUTO|BART|BEAM|BELL|BERA|BESI|BETA|BEUL|BLEV|BRIC|BRUC|BTYP|BUCK|BULL|BURL|BUSI|CABL|CALC|CCON|CIRC|COM|COR|CQC|CQC0|CQC1|CQC2|CQC3|CQC4|CQC5|CQC6|CQC7|CQC8|CQC9|DIN|DISP|DP|DRUC|DSRX|DSRY|DSRZ|DSX|DSY|DSZ|EAK|EC|ECD0|ECD1|ECD2|ELEM|ELF|FACH|FCM|FEDE|FJMP|FORC|FREQ|FRUN|FULL|GBF1|GBF2|GBF3|GBJ|GBR1|GBR2|GBR3|HALF|HLC|HLF|I|IBC|II|III|IS|IV|JA|JRA|JRA1|JRA2|JUMP|KNOT|LANC|LINE|M|MBA|MBE|MCON|MPI|MPIA|MPIP|MPIU|MPIV|MPLC|MT|MT2|MT2A|MT2E|MTA|MTE|MULT|MXS|MYA|MYE|MYS|MZA|MZE|MZS|NA|NCAB|NE|NEIN|NMAT|NODE|NONL|NOST|NSPR|NTC1|NTC2|NTC3|NTC4|NTRU|NXX|NXY|NYY|NZZ|OBS|OELF|OEN|OFF|ORLC|P|PAIN|PESS|PG|PHAS|PLCA|PLFA|PQ|PQX|PQY|PQZ|PRIN|PSI0|PSI1|PSI2|PT|PTX|PTY|PTZ|PXP|PXS|PXX|PYP|PYS|PYY|PZP|PZS|PZZ|QART|QTYP|QUAD|QUER|R|RAYL|RDIN|REAC|REAK|REST|RIGD|RLC|RPLC|RS1|RS10|RS11|RS12|RS13|RS14|RS15|RS16|RS17|RS18|RS19|RS2|RS20|RS21|RS22|RS23|RS24|RS25|RS26|RS27|RS28|RS29|RS3|RS30|RS31|RS4|RS5|RS6|RS7|RS8|RS9|RSET|RUN|RX|RY|RZ|SAVE|SCHN|SECT|SEIL|SERV|SFRE|SIA|SIG|SIGV|SIMU|SLVL|SNIP|SNRK|SOIL|SOLV|SP|SPHE|SPLC|SPRI|SPRX|SPRY|SPRZ|SPX|SPY|SPZ|SRES|SRS0|SRS1|SRS2|SRS3|SRS4|SRS5|SRS6|SRS7|SRS8|SRS9|SRSS|STAB|STAN|STIM|SUM|SX|SY|SZ|S_DR|S_DT|S_DX|S_DY|S_MX|S_MY|S_MZ|S_PT|S_PX|S_PY|S_PZ|S_RZ|S_UT|S_UX|S_UY|S_UZ|TAU|TH1|TH2|TH3|TIME|TMID|TRUS|TXX|TXY|TXZ|TYY|TYZ|TZZ|U|UBC|UBCA|UBCB|UBCC|UBCD|UBCE|UBCF|URB|URX|URY|URZ|USER|UX|UXX|UY|UYY|UZ|UZZ|VELO|VERS|VFRE|VOLL|VRB|VRX|VRY|VRZ|VTIM|VX|VXX|VY|VYA|VYE|VYY|VZ|VZA|VZE|WALK|WARP|X|XX|Y|YES|YY|Z|ZZ)(?!\\w)"
+        },
+        {
+          "include": "#normalText"
+        }
+      ]
+    },
+    "module_DYNR": {
+      "patterns": [
+        {
+          "name": "support.function.command.sofistik",
+          "match": "(?i)(?:^\\s*|;\\s*)(CTRL|ECHO|END|ENDE|ERRE|EXCI|FUNC|FUNK|HEAD|HIST|KOPF|RESP|SCHH|SCHR|SIZE|SPEC|SPEK|STEU)(?=\\b|;|$)"
+        },
+        {
+          "name": "variable.parameter.sofistik",
+          "match": "(?i)(?<!\\w)(BEZ|COMP|D1|D2|D3|D4|D5|DINA|DT|DUMP|F|F0|F1|F2|F3|F4|F5|F6|F7|F8|F9|FLIM|FORM|H|H1|H2|H3|H4|H5|KOMP|LCS|LFSP|LIM1|LIM2|M|NO|NR|NR0|NR1|NR2|NR3|NR4|NR5|NR6|NR7|NR8|NR9|NX|OPT|RAND|REF1|REF2|REF3|RF1|RF2|RF3|T|TDIF|TDIM|TEFF|TITL|TMAX|TMIN|TYP|TYPE|VAL|W|WERT|XTYP|YFAK|YMAX|YMIN|YTOL)(?!\\w)"
+        },
+        {
+          "name": "constant.language.enum.sofistik",
+          "match": "(?i)(?<!\\w)(A|AA|AAS|AS|AUS|AWW|AX|AXX|AY|AYY|AZ|AZZ|CABL|CD|CFX|CFY|CFZ|CL|CM|CMX|CMY|CMZ|CP|DP|DSRX|DSRY|DSRZ|DSX|DSY|DSZ|FACH|FREQ|FUEL|FULL|GENE|HN|HP|IDH|IDHG|IDT|IDTG|IDU|IDUU|IEN|IRF|IRM|ISRX|ISRY|ISRZ|ISX|ISY|ISZ|JA|LFR|LOGF|LOGT|MASS|MB|MBA|MBE|MIXF|MT|MT2|MT2A|MT2E|MTA|MTE|MXX|MXY|MY|MYA|MYE|MYY|MZ|MZA|MZE|N|NA|NE|NEIN|NXX|NXY|NYY|OBS|OFF|OXID|P|PHAS|PN|PQ|PQX|PQY|PQZ|PROD|PT|PTX|PTY|PTZ|QBH|QBRI|QBT|QH|QHPI|QQUA|QT|QTPI|R|RF|RR|RX|RY|RZ|SEIL|SIG|SIGV|SP|SPLA|SPLO|SPR|SPRR|SPVE|SPX|SPXX|SPY|SPYY|SPZ|SPZZ|SRAD|STAN|SX|SY|SZ|TAU|TDN|TIME|TKP|TN|TOM|TRUS|TXX|TXY|TXZ|TYY|TYZ|TZZ|U|URS|UWW|UX|UXX|UY|UYY|UZ|UZZ|V|VBRI|VOLL|VQUA|VXX|VY|VYA|VYE|VYY|VZ|VZA|VZE|WW|X|XY|XYZ|XZ|Y|YES|YZ|Z|ZEIT|ZTVK)(?!\\w)"
+        },
+        {
+          "include": "#normalText"
+        }
+      ]
+    },
+    "module_ELLA": {
+      "patterns": [
+        {
+          "name": "support.function.command.sofistik",
+          "match": "(?i)(?:^\\s*|;\\s*)(ACT|APPL|AUFP|AUSW|CALC|CASE|COMB|CTRL|DARS|ECHO|EINF|END|ENDE|FALL|GAX|HEAD|KOMB|KOPF|LANE|LC|LF|LGEO|LINF|LSEL|LZBL|LZPL|LZUG|POSL|PZUG|SAUS|SAVE|SGEO|SHOW|SIZE|SPUR|STEU|TRAI|TRBL|TRPL)(?=\\b|;|$)"
+        },
+        {
+          "name": "variable.parameter.sofistik",
+          "match": "(?i)(?<!\\w)(A|B|BEZ|BIS|BOGI|BW|BWH|CONT|DAB|DABO|DAWH|DEL|DELT|DINA|DIR|DIRT|DIST|DMAX|DMIN|DPOS|DSV|DX|DY|DZ|ETYP|EXCE|EXTR|F1|F10|F2|F3|F4|F5|F6|F7|F8|F9|FACT|FAKT|FORM|FRB|FRBO|FROM|FRWH|FUGA|GAMA|GAMF|GAMU|GRP|H|HF|HSA|HSE|HT|HW|IMPA|INC|INT|L|L1|L10|L2|L3|L4|L5|L6|L7|L8|L9|LDEL|LFB|LMAX|LMIN|LSEL|LSEQ|LW|LZUG|M|NO|NR|NW|NX|NY|NZ|OPT|P|P1|P2|P3|P4|P5|P6|P7|P8|P9|PART|PB|PF|PFAC|PFAK|PFAV|PHI|PHIS|PLON|PS1S|PSI0|PSI1|PSI2|PTRA|PW|QNR|R|R2|RAND|REF|RSEL|RSEQ|S|SA|SE|SMAX|SMIN|SNO|SNR|SUP|SYNC|SYST|T1|T2|T3|T4|T5|T6|TGEN|TITL|TO|TRAI|TYP|TYPE|V|V2|V3|V4|V5|V6|VAL|VON|W|W2|W3|W4|W5|W6|WERT|WHEE|WIDT|WL|WR|X|XCON|XKOL|Y|YCA|YCE|YEX|YLA|YLE|YMAX|YMIN|YRA|YRE|Z|ZW)(?!\\w)"
+        },
+        {
+          "name": "constant.language.enum.sofistik",
+          "match": "(?i)(?<!\\w)(A0|A1|A2|A3|A4|A5|A6|A7|A8|A9|ABS|ACC|AGRL|ALEX|ALL|ALLE|AUS|AUTO|AXIS|BEAM|BGEO|CABL|CODE|COMP|CONC|COND|CUBI|D|DUAL|E|EDGE|EL|ERG|EVAL|EXCL|EXEX|F|FACH|FEDE|FIX|FRAM|FREE|FULL|G|GIRD|GR0|GR1|GR11|GR12|GR13|GR14|GR15|GR16|GR17|GR2|GR20|GR21|GR22|GR23|GR24|GR25|GR26|GR27|GR2F|GR2L|GR2N|GR2T|GR3|GR31|GR4|GR5|GR6|GRU|GRU0|IL|JA|LAST|LIM|LOAD|LOWM|LPOS|MAMI|MAX|MB|MIN|MONO|MT|MT2|MXX|MXY|MY|MYY|MZ|N|NEG|NEIN|NXX|NXY|NYY|OFF|ON|PERC|PERM|PHIB|PHIX|PHIY|PHIZ|PHYS|POS|PQX|PQY|PQZ|PRCO|PTX|PTY|PTZ|Q|QGRP|QUAD|QUER|QXX|QY|QYY|QZ|RAHM|RAUM|RES|ROST|RSET|RTAB|SECT|SEIL|SING|SPAC|SPRI|STAB|STAN|STAT|STEE|SZUG|TEND|TRAV|TRUS|UNSI|URS|USEX|UX|UXL|UXXL|UY|UYL|UYYL|UZ|UZL|UZZL|VAR|VERT|VOLL|VXX|VY|VYY|VZ|YES|ZTVK|ZUG)(?!\\w)"
+        },
+        {
+          "include": "#normalText"
+        }
+      ]
+    },
+    "module_FEABENCH": {
+      "patterns": [
+        {
+          "name": "support.function.command.sofistik",
+          "match": "(?i)(?:^\\s*|;\\s*)(BEAM|CONV|CS|CTRL|DESI|DIAP|DTC|ECHO|EIGE|END|ENDE|EXTR|FFA|FFLP|FFRN|GRP|HEAD|HIST|KOPF|LC|LCPY|MASS|MCRL|MEMB|MFIX|MODF|MOVL|MSCL|MSUP|PHYS|PLC|PTRC|QPRP|QUAD|REIN|RSEL|SET|STEP|STEU|TASK|TEST|XX06|XX07)(?=\\b|;|$)"
+        },
+        {
+          "name": "variable.parameter.sofistik",
+          "match": "(?i)(?<!\\w)(ACT|ALFF|ALFM|ASMB|BETA|CRIT|CSMX|CTYP|DEFO|DFRQ|DIR|DIST|DL0|DLMN|DLMX|DLX|DLY|DLZ|DRLL|DSUP|DT|DTMN|DTMX|EPMX|EPS|EQVL|ETYP|EXCT|FAC0|FACD|FACL|FACM|FACN|FACR|FACS|FACT|FIX|FLDT|FMAX|FMXX|FMXY|FMYY|FPXX|FPXY|FPXZ|FPYY|FPYZ|FRQ1|FRQ2|FRQS|FRQT|FWC|GAMA|GAMF|GAMM|GAMU|GEOM|HC|ID|ID2|IDES|IDS|IMAX|INT|ITEM|ITYP|KEY|KIND|LCB|LCR|LCST|LCT|LDA|LDB|LDIR|LEV|LMAX|LMIN|LPTH|LSTR|LTS|MMAS|MODD|MODE|MSTP|MX|MXX|MY|MYY|MZ|MZZ|NEIG|NO|NPA|NPE|NR|NSTP|NVEC|OPT|PHYS|PLC|POI|PRFX|PRZ|PS1S|PSI0|PSI1|PSI2|RADA|RADB|RADI|RBF|REF|RFCS|RHOI|ROI|SBS|SELE|STAT|STPS|STYP|SVAL|TD|TDIR|TGT|TITL|TOL|TOLG|TRAC|TRCK|TRF|TSMX|TTAG|TVAL|TYPA|TYPC|TYPE|TZPA|V|V1|V2|V3|V4|V5|V6|V7|VAL|WW|X|XTYP|YEX)(?!\\w)"
+        },
+        {
+          "name": "constant.language.enum.sofistik",
+          "match": "(?i)(?<!\\w)(ABS|ABSE|ACCI|ADPT|AG|ALL|ALLN|ANSZ|APND|ARCL|ARX|ARY|ARZ|AUTO|AX|AY|AZ|BEDD|BFGS|BOTH|BOUN|BOUS|BRIC|BUCK|CABL|CALC|CALD|CCIP|CCPF|CHCK|CHKS|COM|CONT|COR|CORD|CQC|CQCE|CRIS|CVRT|DFLT|DISP|DRZ|DSLN|DX|DY|EAS|EAS1|EAS2|EAS3|EDGE|EL|ELD|ENRM|FEA|FIRE|FLRI|FST|FULL|FX|FY|FZ|GAX|GENA|GROS|HHTA|HSPC|IHNG|IRAM|ISO|KEEP|LANC|LDRV|LIN|LINE|LINK|LMX|LOAD|LPCK|M|MAMI|MAX|MCS|MIN|MLT|MN|MT|MXA|MXN|MXY|N|NEG|NET|NEW|NEWC|NEWE|NEWM|NEWR|NODE|NONL|NPIL|NRM2|NSYM|NX|NXY|NY|OFF|ON|OVRW|P|PBED|PEAK|PG|POS|PRE|PSE|PT|PTE|PTX|PTXE|PTY|PTYE|PTZ|PTZE|PVE|PX|PXX|PY|PYY|PZ|PZZ|QBED|QGRP|RABS|REST|RFD|RFZ|RMS|RNRM|ROS|ROSE|RSA|RZ|S|SCI|SCIF|SCIS|SDSA|SEIS|SELF|SERV|SIG|SIMU|SL|SLAB|SLD|SLN|SLVL|SMOD|SPRI|SRED|SRSE|SRSS|STD|STRT|STTC|SUM|SYMM|TH1|TH2|TH3|THRS|TRSA|TRUS|U|UG|UL|ULD|ULT|ULTI|UR|URX|URY|URZ|USER|UTX|UTY|UTZ|UX|UY|UZ|VEAC|VG|VRX|VRY|VRZ|VX|VY|VZ|WARP|WB|WBZA|WG|XY|XYZ|XZ|Y|YES|YZ|Z)(?!\\w)"
+        },
+        {
+          "include": "#normalText"
+        }
+      ]
+    },
+    "module_FEACHECK": {
+      "patterns": [
+        {
+          "name": "support.function.command.sofistik",
+          "match": "(?i)(?:^\\s*|;\\s*)(CORM|CTRL|DISP|DRFT|ECHO|END|ENDE|HEAD|KOPF|LC|PDEL|PLOT|SELE|SHPR|SHRF|SOFT|STEU|TASK|TEST|WEAK)(?=\\b|;|$)"
+        },
+        {
+          "name": "variable.parameter.sofistik",
+          "match": "(?i)(?<!\\w)(CR1|CR1X|D2HX|IMP|LC_G|LEV|MR1L|MR1U|NO|NR|NRED|OPT|PDEL|POI|QD|SR1|SR3|SRX1|SRX3|TAUC|TAUS|THT1|THT2|THTX|TOWR|TYPE|VAL|ZLVB|ZLVT)(?!\\w)"
+        },
+        {
+          "name": "constant.language.enum.sofistik",
+          "match": "(?i)(?<!\\w)(ALL|CODE|COM|EN|FULL|LOG|MAX|OFF|SLVL|STAT|US|YES)(?!\\w)"
+        },
+        {
+          "include": "#normalText"
+        }
+      ]
+    },
+    "module_FOOTING": {
+      "patterns": [
+        {
+          "name": "support.function.command.sofistik",
+          "match": "(?i)(?:^\\s*|;\\s*)(ACT|BESI|BETO|BEW|BODE|CCDB|COLU|CONC|CTRL|ECHO|EINW|END|ENDE|FCDB|GEOM|GUID|KN|KOE|LAST|LC|LCDB|LCZ|LF|LFZ|LKOE|LOAD|LSLE|MAT|MATF|NORM|POS|SLEE|SPT|STAH|STEE|STEU|TAB|TABI)(?=\\b|;|$)"
+        },
+        {
+          "name": "variable.parameter.sofistik",
+          "match": "(?i)(?<!\\w)(ALFA|ALT|AMEN|ART|AS|ASV|AUFL|AUFV|BEZ|BX|BY|C|CAT|CDB|CFUN|CKOE|CLAS|CMAX|CMIN|COLU|COUN|CX|CY|D1|D1X|D1Y|DC|DHX|DHY|DMAX|DMIN|DMX|DMY|DU|DUST|EC|ECR|EOPT|EPST|EPSY|ES|EX|EY|EZ|FBD|FC|FCN|FCR|FCT|FCTD|FCTK|FDYN|FEQR|FEQT|FFAT|FO|FP|FT|FTC|FU|FUND|FY|FYC|G|GAM|GAMF|GAMG|GAMM|GAMQ|GAMU|GEO|GF|GMOD|GUET|GUID|HA|HI|HSWI|HSWO|HX|HY|ID|K1|KA|KENN|KMOD|KN|KOAH|KOAV|KOEB|KOEH|KOEV|KON|KOTE|LAGF|LAGU|LAT|LF|LON|LUMN|MUE|MUEC|MX|MY|NBEM|NDC|NO|NR|NX|NY|NZ|OPT|PHI|POS|PROF|PROZ|PSI0|PSI1|PSI2|QA|R|REL1|REL2|REP|RHO|SCM|SCM0|SCM1|SCM2|SCOV|SDUX|SDUY|SEIS|SIG|SNOW|SOIL|SPRA|STAH|SX|SY|SZ|T|T05|T10|T15|T20|TB|TIT|TITL|TMAX|TW|TYP|TYPE|TYPR|UNIT|V|VAL|W1|WAX|WAY|WCAT|WERT|WI|WIGL|WIGR|WIND|WXGU|WXWL|WXWU|WYWU|X|Y|Z|ZUGV)(?!\\w)"
+        },
+        {
+          "name": "constant.language.enum.sofistik",
+          "match": "(?i)(?<!\\w)(A|AC|ACE|ACI|AL|AW|AWP|B|BAEL|BDS|BE|BILI|BMSZ|BNS|BOE|BPEL|BS|BSIA|BSK|BSOE|BST|BSWS|B_EN|CA|CAE|CAL|CAN|CAP|CBBK|CDIN|CE|CEB1|CEB2|CEB3|CEEN|COE|CP|CSA|CSE|CUBI|C_EN|DS|DUCT|EA|EB|ENC1|ENC2|ENC3|FEB|FEE|FEEP|FEG|FEI|FEP|GB|GBWS|GSOE|GU|HLIN|HP|IL|IRC|IRCL|IS|ISWS|JIS|JRA|JSWS|KS|KSY|LACI|LB|LBBK|LBOE|LBS|LCEN|LCSA|LDIN|LDS|LGB|LINE|LIS|LJIS|LNS|LSIA|LSNI|M|MSZ|NBR|NS|NZS|PAS|PCSA|PMSZ|PNS|PNZS|PSAC|PSBS|PSGB|PSIA|PSIS|PSJS|PSOE|PST|Q|QUAD|RN|S|SABS|SACI|SAS|SB|SBS|SCSA|SDIN|SGB|SIA|SIAB|SIAE|SIAL|SIL|SIS|SJS|SNIA|SNIB|SNIP|SNZS|SSNI|ST|STOE|S_EN|TBR|TEMP|YC|YDS|Y_EN)(?!\\w)"
+        },
+        {
+          "include": "#normalText"
+        }
+      ]
+    },
+    "module_HASE": {
+      "patterns": [
+        {
+          "name": "support.function.command.sofistik",
+          "match": "(?i)(?:^\\s*|;\\s*)(AUSP|AUSW|BOHR|BORE|CTRL|ECHO|END|ENDE|FLEX|GRP|GRUP|HALB|HALF|HEAD|KOPF|LASR|LAST|LC|LF|LOAD|LOAR|PILE|PLAS|SELE|SELP|STEU|SUBK|SUBN|TEST|XPIL|ZYXA|ZYXB|ZYXC)(?=\\b|;|$)"
+        },
+        {
+          "name": "variable.parameter.sofistik",
+          "match": "(?i)(?<!\\w)(ART|BEZ|BRIC|CC|D|D0|DPDS|DX|DY|EP|FAKX|FAKY|FAKZ|FOOT|FUSS|GRP|HMIN|LCST|LEV|LFSP|MANT|MNR|MUE|NAME|NO|NR|NR1|NR2|OPT|PMAF|PMAM|PMAX|PROF|PZ|R|RC|SPVZ|STVZ|TITL|TYPE|UC|VAL|WERT|X|Y|Z|ZMAN|ZR|ZVAR)(?!\\w)"
+        },
+        {
+          "name": "constant.language.enum.sofistik",
+          "match": "(?i)(?<!\\w)(ALL|ALLE|AUTO|BEAM|CONS|COOR|EINF|FAKU|FULL|GAUS|GDIV|INFL|JA|KNR|KONS|KOOR|LAYR|NEIN|NNO|NONL|OFF|QUAD|SOLV|STAB|SUBS|TOLS|VOLL|WARN|YES)(?!\\w)"
+        },
+        {
+          "include": "#normalText"
+        }
+      ]
+    },
+    "module_HYDRA": {
+      "patterns": [
+        {
+          "name": "support.function.command.sofistik",
+          "match": "(?i)(?:^\\s*|;\\s*)(BOUN|COPY|CTRL|ECHO|END|ENDE|FUNC|FUNK|GRP|GRUP|HIST|HMAT|IMPO|KVAL|LC|LF|LINK|NVAL|PIPE|PLC|PLF|RAND|ROHR|STEP|STEU|SURF|SYST)(?=\\b|;|$)"
+        },
+        {
+          "name": "variable.parameter.sofistik",
+          "match": "(?i)(?<!\\w)(A|ART|B|BEZ|BIS|C|COPY|DELT|DHPX|DHPY|DHPZ|DHTF|DIMQ|DIMT|DVX|DVY|DVZ|EPS|F|FROM|GDIR|HC|HOPT|HP|INC|KXX|KXY|KXZ|KYY|KYZ|KZZ|L|LAST|LCS|LCU|LCU0|LEV|LF|LFS|LFU|LFU0|LOAD|N|NACH|NB|NO|NR|NSP|OPT|PCOR|PREF|PU|QMAX|QNR|S|T|TEMP|TF|TFAK|THET|TITL|TK|TMIN|TO|TYP|TYPE|V2|V3|V4|V5|V6|V7|V8|VAL|VAL2|VAL3|VAL4|VAL5|VAL6|VON|VP|W2|W3|W4|W5|W6|WERT)(?!\\w)"
+        },
+        {
+          "name": "constant.language.enum.sofistik",
+          "match": "(?i)(?<!\\w)(AFIX|AKW|AMW|ATEM|AUFT|AW|BGRP|BRIC|BRUN|BUOY|CARB|CONT|D|DARC|DRUC|EC|EC4C|EC4S|EDGE|ELEM|ERG|ETK|ETOL|EXT|FIT|FLOW|FMAX|FMUL|FORC|FOUR|FROB|FSIN|FSIT|FULL|FVOL|GAM|GEN|H|HDIF|HDIV|HLIM|HSCM|INPO|ISO|JA|JONA|K|KG|KITE|KNOT|KW|KXYZ|KZ|LDIF|M3|MAT|MIN|MISS|MITE|MW|NEGX|NEGY|NEGZ|NEIN|NFUT|NODE|OFF|OPTI|POSX|POSY|POSZ|POT|PRES|Q|QA|QAD|QAS|QAV|QB|QGRP|QI|QID|QIS|QIV|QP|QUAD|QUAN|QUER|RADI|REST|SCON|SEC|SECT|SLNS|SOLV|SPEC|SPEZ|STAT|STRA|STRE|STRO|TEFF|TEMK|TK2C|TURB|VELO|VLIM|VOLL|W|WELL|WESC|YES)(?!\\w)"
+        },
+        {
+          "include": "#normalText"
+        }
+      ]
+    },
+    "module_MAXIMA": {
+      "patterns": [
+        {
+          "name": "support.function.command.sofistik",
+          "match": "(?i)(?:^\\s*|;\\s*)(ACT|ADA|ADD|COMB|CTRL|ECHO|END|ENDE|EXPO|HEAD|KOMB|KOPF|LC|LF|PAGE|SEIT|STEU|SUM|SUPP|TEST|TRAC)(?=\\b|;|$)"
+        },
+        {
+          "name": "variable.parameter.sofistik",
+          "match": "(?i)(?<!\\w)(BASE|BEZ|BIS|COMC|DELT|ELEM|ETYP|EXTR|FACT|FAKF|FAKT|FAKU|FIRS|FORM|GAMA|GAMF|GAMU|KOMB|KOMC|KSAV|LANI|LANO|LF|LINE|MARG|NO|NR|NRST|NZEI|OPT|PAG|PART|PASS|PRIL|PS1S|PSI0|PSI1|PSI2|RAND|SELE|SPRA|SPRE|SUP|TITL|TO|TYP|TYPE|UNIA|UNIE|UNII|UNIO|VAL|VAL2|VON|WERT|X|ZUST)(?!\\w)"
+        },
+        {
+          "name": "constant.language.enum.sofistik",
+          "match": "(?i)(?<!\\w)(ALEX|AUTO|AX|AY|AZ|BEAM|BNOD|BOUN|BOUS|BRIC|BRIK|BSCT|BSEC|CABL|CFM|CHCK|COND|DELE|DR|DSLN|DX|DY|EXCL|EXEX|FACH|FEDE|FULL|GAM|GAMM|JA|KFG|KFG0|KFG1|KFG2|KFGS|KFI|KINE|KNOT|LAST|LOAD|LOES|M|MAMI|MAX|MB|MIN|MT|MT2|MX|MXX|MXY|MY|MYY|MZ|N|NEIN|NODE|NXX|NXY|NYY|P|P1SF|P1SG|P1SU|PA|PERC|PERM|PS1A|PS1F|PS1G|PS1U|PS2A|PS2F|PS2G|PS2U|PSIA|PSIF|PSIG|PSIU|PSSA|PTX|PTY|PTZ|PX|PY|PZ|QBED|QBET|QNOD|QUAD|QUAK|RANS|RSET|RZ|S|SABS|SAVE|SEIL|SIG|SIGT|SLVL|SPAC|SPRI|SRSE|SRSS|STAB|SX|SXB|SXT|SXY|SXYB|SXYT|SXZ|SY|SYB|SYT|SYZ|SZ|TABS|TABU|TAU|TRUS|U|UNSI|UR|URB|URX|URY|URZ|USEX|UTX|UTY|UTZ|UX|UY|UZ|V|VOLL|VX|VY|VZ|XKFG|XKFI|XKGA|XKGU|XSI|XSIA|XSIF|XSIG|XSIU|YES)(?!\\w)"
+        },
+        {
+          "include": "#normalText"
+        }
+      ]
+    },
+    "module_RELY": {
+      "patterns": [
+        {
+          "name": "support.function.command.sofistik",
+          "match": "(?i)(?:^\\s*|;\\s*)(ADS|CTRL|DS|ECHO|END|ENDE|EXDS|FORM|HEAD|IS|KOPF|LS|MC|MVFO|OUTP|RSF|SORM|STEU|STST|SUBS|VAR)(?=\\b|;|$)"
+        },
+        {
+          "name": "variable.parameter.sofistik",
+          "match": "(?i)(?<!\\w)(ANSA|C|CDB|CDBP|CHAV|CLSE|CNTR|CORR|DAT|DSPT|ENTR|EPSC|EXPR|FSAP|FSAV|FUNC|GRDM|GSTP|IMON|LMDA|LOAD|LSF|LSFR|MIT1|MIT2|NAME|NCS|NPRI|NSPL|OPT|OPTA|OVAR|P0|P1|P2|P3|P4|PROJ|PRUV|PRXV|PTYP|RELA|REST|SAIF|SAPD|SAVE|SDES|SEED|SENS|SLSF|SMU|SPLS|SPNT|SPRD|SVAL|TID|TRAN|TXT|TYPE|UMAX|UMIN|V1|V2|V3|V4|VAL|VAR1|VAR2|VARN)(?!\\w)"
+        },
+        {
+          "name": "constant.language.enum.sofistik",
+          "match": "(?i)(?<!\\w)(CC|COBY|COMP|CTRD|FF|FFS|FWD|GRAD|HLRF|HRMT|JOA|KEEP|LHS|LRGE|MAX|MEDI|MIN|MOME|NATF|NLPQ|NO|P2MT|P2NM|PARA|PRAN|RFLS|RND|ROSE|SMAL|U|USE|VDBG|X|YES)(?!\\w)"
+        },
+        {
+          "include": "#normalText"
+        }
+      ]
+    },
+    "module_RESULTS": {
+      "patterns": [
+        {
+          "name": "support.function.command.sofistik",
+          "match": "(?i)(?:^\\s*|;\\s*)(AND|BEAM|BEOB|BILD|BRIC|CDB|CROS|CTRL|DBO|DEFO|DIAP|DIAX|DLAB|DLIN|ECHO|END|ENDE|FF|FLT|GRP|GRUP|HEAD|INTE|KNOT|KOPF|LC|LF|NODE|PAGE|PERS|PFA|PICT|PLN|PMR|QUAD|QUER|RSET|SEIT|SICH|SIZE|STAB|STEU|STRU|TINF|TXTP|UND|VERS|VIEW|VISI)(?=\\b|;|$)"
+        },
+        {
+          "name": "variable.parameter.sofistik",
+          "match": "(?i)(?<!\\w)(A|ACHS|ACT|ARCH|ASB|AUSR|AXFL|AXFU|AXIS|B|BA|BEME|BEZ|BLEG|BLIC|BMAX|BMIN|BRBZ|BREI|BRTI|BX|BY|BZ|CDB|CLNM|COL|COLO|CS|CUTP|DARS|DATE|DEC|DELI|DESC|DESI|DEZ|DGRA|DIAG|DINA|DMAX|DMIN|DREH|DREL|DRUL|DRUO|DRUR|DRUU|ELEM|ENO|ENR|ERG|ETYP|EXPO|EXPT|EXPX|EXPY|EXPZ|EXRF|EXTP|EXTR|FAC|FAK|FILL|FILT|FIRS|FORM|FREI|G|GDEF|H|HIDD|HIST|HLEG|ID|ID1|ID2|ID3|ID4|INFO|JOIN|LABL|LANI|LANO|LAUN|LBAX|LC|LEGB|LEGE|LF|LFTP|LINE|M|MARG|MASS|MAT|MEDI|MITT|MODE|MSCA|NAME|ND|NMAT|NO|NR|NRST|NUMB|NZEI|OPT|OPTI|OVLP|P1|P10|P11|P12|P2|P3|P4|P5|P6|P7|P8|P9|PAG|PICT|POS|POSD|POSI|POSL|POSO|POSR|POSU|PRIL|PRON|PROT|QNR|R|RAND|REF|REPE|REPR|RESU|ROTA|ROW|RTYP|RULE|SC|SCHH|SCHP|SCHR|SECT|SHOW|SIZE|SKOP|SMOV|SORT|SPA1|SPA2|SPAL|SPLT|SPNM|SPPL|SPRA|SPRE|STYP|T|TAKT|TEIL|THRH|TICK|TIME|TITL|TLEG|TOTA|TREN|TXT|TYP|TYPE|UMBR|UNIA|UNIE|UNII|UNIO|UNIT|V2|VAL|VAL1|VAL2|VAL3|VAL4|VAL5|W|W2|WERT|WIDT|WS|X|XI|XIV|XLSX|Y|YUP|Z|ZEIL|ZEIT)(?!\\w)"
+        },
+        {
+          "name": "constant.language.enum.sofistik",
+          "match": "(?i)(?<!\\w)(A0|A00|A01|A02|A03|A04|A05|A06|A07|A08|A09|A0B|A0B0|A0B1|A0B2|A0B3|A0B4|A0B5|A0B6|A0B7|A0B8|A0B9|A0BA|A0BB|A0BC|A0BD|A0BE|A0L|A0M|A0R|A0T|A0T0|A0T1|A0T2|A0T3|A0T4|A0T5|A0T6|A0T7|A0T8|A0T9|A0TA|A0TB|A0TC|A0TD|A0TE|AA|AAV|AAX|AAXY|AAY|AAZ|AB|ABH|ABI|ABL|ABLH|ABLI|ABLM|ABLQ|ABM|ABO|ABOH|ABOI|ABOM|ABOQ|ABQ|ABST|ABTR|ABU|ABUH|ABUI|ABUM|ABUQ|ACCU|ACTI|ACTL|ACTT|ADD|ADDI|AE|AFAC|AFAK|AFED|AFP|AFPQ|AFPX|AFPY|AFPZ|AGAM|AGE|AH|AI|AIH|AII|AIL|AILH|AILI|AILM|AILQ|AIM|AIO|AIOH|AIOI|AIOM|AIOQ|AIQ|AIR|AIU|AIUH|AIUI|AIUM|AIUQ|AK|AKTI|AKTU|AL|ALFA|ALL|ALLE|ALTE|AM|AM0|AM1|AM2|AM3|AM4|AM5|AM6|AM7|AM8|AM9|AMAX|AMB|AMIN|AML|AMPT|AMR|AMV|AMX|AMXL|AMXY|AMY|AMYL|AMZ|AMZL|ANZE|AO|AOH|AOI|AOM|AOO|AOOH|AOOI|AOOM|AOOQ|AOQ|AOU|AOUH|AOUI|AOUM|AOUQ|APSG|AR|AR0|AR1|AR2|AR3|AR4|AR5|AR6|AR7|AR8|AR9|ARBL|AREA|AREF|ARL|ARNO|ARR|ART|ARTL|AS|AS0|AS1|AS2|AS3|AS4|AS5|AS6|AS7|AS8|AS9|ASB0|ASB1|ASB2|ASB3|ASB4|ASB5|ASB6|ASB7|ASB8|ASB9|ASBA|ASBB|ASBC|ASBD|ASBE|ASCE|ASE|ASE0|ASE1|ASE2|ASE3|ASE4|ASE5|ASE6|ASE7|ASE8|ASE9|ASEA|ASEB|ASEC|ASED|ASEE|ASER|ASH|ASI|ASL|ASLH|ASLI|ASLM|ASLP|ASLQ|ASLR|ASLX|ASM|ASO|ASOH|ASOI|ASOM|ASOQ|ASOV|ASOX|ASP|ASPS|ASPV|ASPX|ASPY|ASPZ|ASQ|ASR|ASRK|ASS|ASSB|ASSE|ASSG|ASSX|AST|AST0|AST1|AST2|AST3|AST4|AST5|AST6|AST7|AST8|AST9|ASTA|ASTB|ASTC|ASTD|ASTE|ASU|ASU0|ASU1|ASU2|ASU3|ASU4|ASU5|ASU6|ASU7|ASU8|ASU9|ASUA|ASUB|ASUC|ASUD|ASUE|ASUH|ASUI|ASUM|ASUQ|ASUR|ASUV|ASUX|ASV|ASV1|ASV2|ASV3|ASV4|ASV5|ASV6|ASV7|ASV8|ASX|AT|ATTC|ATTL|AUF|AUS|AUSG|AUSN|AUTO|AV|AVR|AVX|AVY|AW|AWH|AWI|AWL|AWLH|AWLI|AWLM|AWLQ|AWM|AWQ|AWU|AWUH|AWUI|AWUM|AWUQ|AWY|AWYY|AWZ|AWZZ|AX|AXL|AXY|AY|AYL|AYYY|AYYZ|AYZZ|AZ|AZL|AZPH|AZZZ|BAA|BAE|BCOR|BDSM|BDSO|BDSU|BE2K|BE2N|BEAL|BENO|BETA|BETS|BEUL|BEW|BEWM|BEWR|BFKN|BIT1|BIT2|BKN|BKNA|BKNF|BKNO|BLCK|BLUE|BM|BNDO|BNOD|BOHA|BOHQ|BOHR|BOHS|BOND|BORA|BORE|BORL|BORT|BOUN|BOX|BPNL|BPNO|BPNR|BRIK|BROW|BSCH|BSEC|BSND|BT|BTEN|BTFC|BTFT|BUCK|BV|BVW|BW|BWA|BWAM|BWC|BWCT|BWD|BWE|BWES|BWET|BWEX|BWFC|BWFT|BWKP|BWM|BWMT|BWP|BWS|BWSS|BWST|BWV|BWX|BWXY|BWY|BWZ|BXY|CA|CAB|CABL|CAS|CASB|CASU|CCR1|CCR2|CCR3|CCW|CD1|CD2|CDX|CDY|CECK|CECL|CEEL|CEMY|CESP|CESR|CEVZ|CF|CFV|CFX|CFY|CFZ|CHS|CIRC|CIS1|CIS2|CM|CMB|CMS|CMV|CMX|CMXY|CMY|CMZ|CNGR|CNS|COHE|COMM|COMP|CONS|CONT|COOM|COOR|COOX|COOY|COOZ|COTT|COUP|COVL|COVO|COVU|COYE|COZE|CP2C|CP2S|CP2W|CPCK|CPCL|CPL|CPM|CPT|CPU|CQB|CQBE|CQBN|CQBQ|CQBY|CRA1|CRA2|CRA3|CREV|CRF|CRI1|CRI2|CRI3|CRSS|CS3|CSA|CSCL|CSE|CSGC|CSGD|CSGR|CSGT|CSGV|CSHE|CSI|CSII|CSN|CSNT|CSPR|CSRE|CST|CSV|CSX|CSY|CSZ|CTAC|CTAU|CTMP|CTXY|CTXZ|CTYP|CTYZ|CURR|CUT|CXY|CYAN|CYL|CYLD|D|DABT|DABW|DAD2|DAD3|DADO|DAMP|DARE|DAS2|DAS3|DASH|DC|DCE0|DCH|DCI|DCKY|DCKZ|DCL|DCLH|DCLI|DCLQ|DCMY|DCN|DCO|DCOH|DCOI|DCOQ|DCQ|DCU|DCUH|DCUI|DCUQ|DCUT|DCV|DDUS|DECO|DEF|DEFA|DEFF|DEFX|DEFY|DEFZ|DEKO|DFFL|DFGA|DFLA|DFRI|DFVO|DHOH|DI|DIAM|DIB|DICK|DIH|DII|DIL|DILH|DILI|DILQ|DIMI|DIML|DIO|DIOH|DIOI|DIOQ|DIQ|DIRE|DIS|DISO|DIST|DIU|DIUH|DIUI|DIUQ|DL|DLCT|DLST|DLX|DLY|DLZ|DM|DMH|DMI|DML|DMLH|DMLI|DMLQ|DMO|DMOH|DMOI|DMOQ|DMQ|DMU|DMUH|DMUI|DMUQ|DOMA|DOPP|DOT|DOT2|DOT3|DP|DQ|DREP|DRUC|DRUS|DRUX|DRUY|DRUZ|DSCH|DSGN|DSGP|DSIG|DSLN|DSTR|DT|DTEN|DTXT|DU|DUCY|DUCZ|DUST|DV|DVCO|DVEC|DVEK|DVSR|DVTE|DW|DX|DXL|DXY|DY|DYL|DZ|DZD1|DZD2|DZDX|DZDY|DZL|DZMZ|E|E1|E2|E2K|E2N|E2ND|E3|E3RD|E4|E4TH|E5|E5TH|E6|E7|E8|E9|E90|E90D|EA|EBET|EBRI|EBSR|ECON|EE2K|EE2N|EFAC|EFED|EFFS|EG3|EGX|EGXY|EGXZ|EGY|EGYZ|EGZ|EIIL|EIIO|EIIU|EIL|EIN|EINZ|EIO|EIU|EIY|EIZ|EKIN|EKNO|ELMX|ELMY|ELMZ|ELPX|ELPY|ELPZ|ELST|EM|EMAX|EMD|EMIN|EMPT|EMT|EMY|EMZ|EN|ENER|ENTA|ENTC|ENUT|EPNL|EPNO|EPNU|EPS|EPSC|EPSL|EPSO|EPSR|EPST|EPSU|EPSX|EPTL|EPTO|EPTU|EQUA|ERAN|EREC|ERET|ERIN|ERIS|EROH|ES|ESD|ESEI|ESHY|ESHZ|ESIR|ESTA|ESTD|ESTZ|ET|ETD|ETOT|ETSY|ETSZ|EVL|EVO|EVU|EVY|EVZ|EX|EXCY|EXCZ|EXD|EXHY|EXHZ|EXL|EXO|EXP|EXPL|EXSY|EXSZ|EXU|EXY|EXYD|EXYL|EXYO|EXYU|EXZB|EXZG|EXZH|EXZL|EXZO|EXZS|EXZU|EXZY|EXZZ|EY|EYD|EYL|EYO|EYU|EZ|EZD|EZMA|EZMI|F0|FACH|FACT|FACV|FAKT|FAKV|FBIT|FCM|FCP|FCQ|FCS|FCTP|FDIL|FE|FEDE|FFLI|FGAP|FIBE|FIND|FIX|FIXA|FIXB|FIXG|FIXK|FIXL|FKOH|FKS|FL|FLA|FLAE|FLI2|FLI3|FLI4|FLI5|FLIE|FLIK|FLIO|FLIU|FLKO|FLNR|FLSC|FLSD|FLST|FLSZ|FLX|FLY|FLYC|FLYD|FLYT|FLYZ|FLZ|FMUE|FP|FPX|FPY|FPZ|FREQ|FRGL|FRIC|FRIS|FT|FTTP|FULL|FVOR|FXAL|FXBL|FY|FYSW|FZSW|G2K|G2N|GALL|GAM|GAMB|GAME|GAMM|GAR|GARB|GAUS|GAXP|GAY|GAZ|GDY|GDZ|GE0|GEN|GENA|GENE|GENR|GH|GIT|GKY|GKZ|GLAS|GLEI|GLEX|GLN|GLNB|GLNR|GLNS|GMAT|GMB|GMB1|GMB2|GMB3|GMB4|GMB5|GMBD|GMBF|GMBG|GMBL|GMBP|GMBS|GMBW|GMBZ|GMME|GMNO|GMRN|GMT|GMT1|GMT2|GMT3|GMT4|GMT5|GMTD|GMTF|GMTG|GMTL|GMTP|GMTS|GMTZ|GMY|GMY1|GMY2|GMY3|GMY4|GMY5|GMYD|GMYF|GMYG|GMYL|GMYP|GMYS|GMYZ|GMZ|GMZ1|GMZ2|GMZ3|GMZ4|GMZ5|GMZD|GMZF|GMZG|GMZL|GMZP|GMZS|GMZZ|GN|GNC1|GNC2|GNC3|GNC4|GNC5|GND|GNF|GNG|GNL|GNP|GNS|GNZ|GPT|GPTB|GPTR|GR|GRAY|GREE|GREN|GRPL|GTYP|GUID|GV|GVO|GVOB|GVW|GVY|GVY1|GVY2|GVY3|GVY4|GVY5|GVYD|GVYF|GVYG|GVYL|GVYP|GVYS|GVYZ|GVZ|GVZ1|GVZ2|GVZ3|GVZ4|GVZ5|GVZD|GVZF|GVZG|GVZL|GVZP|GVZS|GVZZ|GW|GWV|GWX|GWXY|GWY|GWZ|GX|GXY|GY|GZ|H2MT|HALL|HARW|HARX|HARY|HARZ|HAX|HAY|HAZ|HDGR|HDPP|HDUS|HEAT|HF|HFB|HFN|HFP|HFQ|HFR|HFRX|HFRY|HFRZ|HFUN|HH|HHB|HHN|HHP|HHQ|HHR|HIL|HILH|HILI|HILQ|HINT|HIO|HIOH|HIOI|HIOQ|HIU|HIUH|HIUI|HIUQ|HL|HLEV|HM|HMB|HMB1|HMB2|HMB3|HMB4|HMB5|HMBC|HMBF|HMBG|HMBL|HMBP|HMBS|HMBT|HMT|HMT1|HMT2|HMT3|HMT4|HMT5|HMTC|HMTF|HMTG|HMTL|HMTP|HMTS|HMTT|HMX|HMXY|HMY|HMY1|HMY2|HMY3|HMY4|HMY5|HMYC|HMYF|HMYG|HMYL|HMYP|HMYS|HMYT|HMZ|HMZ1|HMZ2|HMZ3|HMZ4|HMZ5|HMZC|HMZF|HMZG|HMZL|HMZP|HMZS|HMZT|HN|HNC|HNC1|HNC2|HNC3|HNC4|HNC5|HNF|HNG|HNL|HNP|HNS|HNT|HNX|HNXY|HNY|HOPT|HOR|HPRX|HPRY|HPRZ|HPTP|HPTX|HPTY|HPTZ|HRLI|HRLQ|HROI|HROQ|HRRX|HRRY|HRRZ|HRUI|HRUQ|HRUX|HRUY|HRUZ|HS|HS3D|HSE|HSGV|HSIG|HSL|HSLA|HSM|HSO|HSP|HSPX|HSPY|HSPZ|HSU|HSX|HSXI|HSY|HSZ|HT|HTAU|HTK|HTKO|HTX|HTXY|HTXZ|HTY|HTYZ|HTZ|HURW|HURX|HURY|HURZ|HUX|HUY|HUZ|HVM|HVMM|HVMO|HVMW|HVRW|HVRX|HVRY|HVRZ|HVX|HVY|HVY1|HVY2|HVY3|HVY4|HVY5|HVYC|HVYF|HVYG|HVYL|HVYP|HVYS|HVYT|HVZ|HVZ1|HVZ2|HVZ3|HVZ4|HVZ5|HVZC|HVZF|HVZG|HVZL|HVZP|HVZS|HVZT|HW|HYAD|HYAZ|HYFC|HYFD|HYFK|HYFS|HYFT|HYFZ|HYRC|HYRT|H_MB|H_MT|H_MY|H_MZ|H_N|H_SX|H_SY|H_SZ|H_VY|H_VZ|IBA1|IBA2|IBA3|IBSR|ICS1|ICS2|ICS3|IDUS|IDV|IDX|IDXY|IDY|IDZ|IMB|IMT|IMY|IMZ|IN|IN1|IN2|INFI|INT|INVA|IPSC|IR|IRV|IRX|IRXY|IRY|IRZ|IS1|IS1A|IS1L|IS1M|IS1O|IS1U|IS1X|IS2|IS2A|IS2L|IS2M|IS2O|IS2U|IS2X|ISTA|IT|IU|IUV|IUX|IUXY|IUY|IUZ|IVY|IVZ|IY|IYE|IYZ|IYZE|IZ|IZE|JA|K|K1AN|K1CA|K1CE|K1CS|K1DA|K1DI|K1DW|K1FE|K1FS|K1FW|K1MA|K1PD|K1PS|K1RA|K1RE|K1SW|K1TS|K1WI|K1ZF|K2AN|K2CA|K2CE|K2CS|K2DA|K2DI|K2DW|K2FE|K2FS|K2FW|K2MA|K2PD|K2PS|K2RA|K2RE|K2SW|K2TS|K2WI|K2ZF|K3AN|K3CA|K3CE|K3CS|K3DA|K3DI|K3DW|K3FE|K3FS|K3FW|K3MA|K3PD|K3PS|K3RA|K3RE|K3SW|K3TS|K3WI|K3ZF|KAPD|KAPP|KBEW|KEIN|KEX|KFED|KGEO|KIND|KINE|KINI|KINL|KK|KKOM|KKOR|KLF1|KLF2|KLF3|KLUF|KM|KMB|KMV|KMX|KMXY|KMY|KMZ|KNDL|KNIC|KNO1|KNO2|KNO3|KNO4|KNO5|KNO6|KNO7|KNO8|KNR|KOHE|KOMM|KONS|KONT|KOOM|KOOR|KOOX|KOOY|KOOZ|KOP|KOPI|KOPL|KOYE|KOZE|KPX|KPY|KPZ|KREI|KSIG|KUG|KUGA|KV|KX|KXX|KXY|KY|KYY|KZ|KZZ|L0|LAGA|LAGB|LAGE|LANG|LAST|LAYE|LAYM|LAYS|LAYZ|LBEA|LBEW|LBOU|LBRI|LCAB|LDAR|LDT|LEER|LEFT|LENG|LFAC|LFAK|LFR|LFTO|LG10|LINK|LITC|LKNO|LNAH|LNOD|LOES|LP|LPX|LPXX|LPY|LPYY|LPZ|LPZZ|LQUA|LRAN|LRF|LSEI|LSTA|LT|LT0|LT1|LT2|LT3|LT4|LT5|LT6|LT7|LT8|LT9|LTL|LTR|LTRU|LTYP|LVFL|LYNO|LYTP|M2PC|M2PD|M2PL|M2PM|M90|M90D|MA|MAB|MABL|MAGE|MAH|MAI|MAL|MALH|MALI|MALQ|MAO|MAOH|MAOI|MAOQ|MAPL|MAQ|MAS|MATA|MATB|MATC|MATL|MATQ|MATR|MAU|MAUH|MAUI|MAUQ|MAX|MAXE|MAXV|MAXW|MB|MBPC|MBPD|MBPL|MBPM|MBW|MBWL|MCO2|MDIM|MEAS|MEMB|MENG|MESH|MESS|MFRF|MFRO|MFRP|MI|MIB|MIBL|MIH|MII|MIL|MILH|MILI|MILQ|MIMA|MIN|MINE|MINV|MINW|MIO|MIOH|MIOI|MIOQ|MIPL|MIQ|MIS|MIU|MIUH|MIUI|MIUQ|MLCA|MLCD|MLCG|MLCM|MLCS|MLCT|MLCY|MLPD|MLPG|MLPM|MLPS|MLPY|MN|MNO|MNOL|MNT|MODU|MOFA|MORW|MP1|MP10|MP11|MP12|MP2|MP3|MP4|MP5|MP6|MP7|MP8|MP9|MRNL|MRNO|MT|MT1|MT2|MTAL|MTCL|MTDC|MTDS|MTDT|MTMP|MTOC|MTOE|MTOG|MTOM|MTOS|MTOT|MTPB|MTPC|MTPD|MTPK|MTPL|MTPM|MTPN|MTPS|MTQL|MTRL|MUE|MUET|MV|MX|MXX|MXY|MY|MYPC|MYPD|MYPL|MYPM|MYY|MZ|MZPC|MZPD|MZPL|MZPM|N|NA|NCOM|NCOR|NDY|NDZ|NEFF|NEG|NEGX|NEGY|NEGZ|NEIN|NEX|NEXT|NGEO|NI|NII|NIVE|NLBT|NLCO|NLDM|NLEF|NLFR|NLGE|NLLC|NLLG|NLLS|NLLY|NLMS|NLTC|NLTG|NLTS|NLTY|NLUS|NM|NN|NNO|NNT|NOD1|NOD2|NOD3|NOD4|NOD5|NOD6|NOD7|NOD8|NOHE|NONL|NPC|NPD|NPL|NPM|NRA|NRKP|NRNM|NRQ|NRQL|NS|NSE|NSL|NSLA|NSM|NSO|NSP|NSU|NSXI|NT|NUME|NX|NXX|NXY|NY|NYY|OAL|OBUN|OFF|ON|OPTG|OUTP|P|PA|PAAR|PAIR|PAKO|PANE|PAR|PARA|PATC|PATG|PAX|PAY|PAZ|PCOH|PEFF|PH|PHAN|PHTX|PIEZ|PIPE|PKOH|PKT|PLC|PLDL|PLDU|PLF|PLUS|PMAX|PNS|POLY|POST|POSX|POSY|POSZ|POT|PPT|PR|PRDF|PRE|PRES|PREV|PRGR|PRLI|PROF|PROL|PROX|PROY|PROZ|PRST|PRSX|PRSY|PRSZ|PRTP|PS|PSIG|PT|PTR|PTT|PTY|PTZ|PUNC|PV|PX|PXY|PY|PZ|Q|QHS|QIS1|QIS2|QK|QKN|QKNO|QN|QNOD|QNS|QS3|QSBW|QSCH|QSEC|QSI|QSII|QSN|QSNT|QST|QSTR|QSX|QSY|QSZ|QTAK|QTAU|QTEN|QTXY|QTXZ|QTYP|QTYZ|QUAN|QUHG|QUMO|QUNO|QUNR|QUSP|QUST|QUTI|QUZT|R2|RAL|RANG|RAUM|RBEA|RBOU|RBRI|RCAB|RCN|RCT|RCX|RCY|RCZ|RDN|RDT|RDX|RDY|RDZ|RE|RECH|RED|REDF|REDO|REIB|REIM|REIN|RELE|RELZ|REM|REMV|REMX|REMY|REMZ|REP|REPL|RETS|REV|REX|REXY|REY|REZ|RF|RFA|RFAM|RFBE|RFC|RFCT|RFD|RFE|RFES|RFET|RFEX|RFFC|RFFT|RFKP|RFM|RFMT|RFP|RFS|RFSH|RFSS|RFST|RFX|RGNR|RGRD|RGTP|RHO|RIGH|RKIN|RKL1|RKL2|RKL3|RL|RLAY|RM|RMAS|RMD|RMXY|RN|RND|RNGM|RNGS|RNGZ|RNOD|ROHR|RPIP|RQUA|RS|RSD|RSIR|RSPR|RT|RTD|RTFC|RTFT|RTRU|RV|RW|RX|RXD|RXL|RXY|RXYD|RY|RYD|RYL|RZ|RZD|RZL|S|S0|S21L|S21O|S21U|S22L|S22O|S22U|S2L|S2LN|S2LT|S2LX|S2LY|S2NL|S2NO|S2NU|S2O|S2ON|S2OT|S2OX|S2OY|S2TL|S2TO|S2TU|S2U|S2UN|S2UT|S2UX|S2UY|S2VL|S2VO|S2VU|S3D1|S3D2|S3D3|SADX|SADY|SAVE|SBBW|SBCT|SBMT|SBPT|SBSB|SBSC|SBSM|SBSP|SBZM|SBZX|SBZY|SCBN|SCCB|SCCT|SCF|SCHN|SCHW|SCL|SCM|SCM2|SCMB|SCMT|SCMY|SCMZ|SCN|SCOH|SCOP|SCP|SCQ|SCRA|SCVY|SCVZ|SDBW|SDIL|SDMA|SDO1|SDO2|SDO3|SDOM|SDPT|SDRF|SDSS|SDTD|SDTM|SDTX|SDTY|SDU1|SDU2|SDU3|SDUM|SDV|SEIL|SEMI|SEN|SENK|SET0|SETL|SETZ|SF3|SG|SGAH|SGAP|SGB|SGH|SGI|SGL|SGLH|SGLI|SGLQ|SGNT|SGO|SGOH|SGOI|SGOQ|SGP|SGQ|SGR1|SGR2|SGR3|SGR4|SGRP|SGS|SGSI|SGU|SGUH|SGUI|SGUQ|SH0|SH1|SH10|SH15|SH2|SH20|SH3|SH30|SH5|SHD|SHDC|SHDP|SHDX|SHDY|SHOR|SHZ|SHZC|SHZP|SHZX|SHZY|SI|SIE|SIG|SIG2|SIGA|SIGC|SIGD|SIGL|SIGN|SIGO|SIGP|SIGT|SIGU|SIGV|SIGW|SIGZ|SII|SIIA|SIIE|SIII|SIIL|SIIM|SIIO|SIIP|SIIU|SIIX|SIL|SILA|SIM|SING|SIO|SIP|SIR|SIU|SIXI|SKOR|SL|SLBE|SLVL|SM|SMAL|SMAO|SMAU|SMB|SMIL|SMIO|SMIU|SML|SMLM|SMO|SMOK|SMOM|SMU|SMUE|SMUM|SMV|SMX|SMXL|SMXY|SMY|SMYL|SMZ|SMZL|SN|SNCT|SNE|SNL|SNLA|SNM|SNO|SNOL|SNP|SNT|SNTA|SNTL|SNTM|SNTO|SNTU|SNTX|SNU|SNXI|SOL|SPAC|SPC|SPCC|SPCP|SPCS|SPCX|SPCY|SPEI|SPH|SPHD|SPRI|SPT|SPTC|SPTP|SPTS|SPTX|SPTY|SPX|SPY|SPZ|SRL1|SRL2|SRL3|SRLM|SRMA|SRMN|SRMX|SRMY|SRMZ|SRU1|SRU2|SRU3|SRUM|SRX|SRY|SRZ|SSIG|SSL1|SSL2|SSL3|SSLM|SSMA|SSO1|SSO2|SSO3|SSOM|SSPR|SSR|SSS|SSTR|SSU1|SSU2|SSU3|SSUM|SSV|ST|STAN|STAU|STCT|STE|STEI|STGL|STI|STIF|STL|STLA|STM|STNR|STP|STPT|STRP|STSB|STSL|STU|STUE|STUS|STV1|STV2|STV3|STV4|STV5|STV6|STV7|STV8|STV9|STXI|SUMM|SUMX|SUMY|SUMZ|SUPP|SV|SV10|SVL|SVM|SVO|SVPT|SVU|SVXI|SWCT|SWMT|SWPT|SWRF|SWSC|SWSL|SWSM|SWSP|SX|SXE|SXL|SXLA|SXM|SXO|SXP|SXU|SXXI|SXY|SY|SYE|SYIE|SYL|SYLA|SYM|SYO|SYP|SYS|SYU|SYXI|SZ|SZBW|SZE|SZL|SZP|SZPH|SZPT|SZRF|S_DR|S_DT|S_DX|S_DY|S_MX|S_MY|S_MZ|S_PT|S_PX|S_PY|S_PZ|S_RZ|S_UT|S_UX|S_UY|S_UZ|TAB|TAND|TANR|TAP|TAU|TAU0|TAU2|TAUC|TAUF|TAUM|TAUT|TAUW|TAUY|TAUZ|TCF|TCR1|TCR2|TCR3|TD|TDN|TDUS|TE|TE0|TED|TEFF|TEMN|TEMP|TEMX|TEMY|TEMZ|TEND|TEX|TEXT|TEY|TEZ|TH|THD|THEL|THEO|THIC|THRC|THRU|TIML|TK|TK0|TKN|TKY|TKZ|TM|TMU|TOBO|TOHT|TOPT|TORS|TOWR|TP|TRAN|TRAP|TRUS|TSCR|TSD|TSGA|TSI|TSPR|TSYI|TWAR|TX|TXLA|TXTD|TXY|TXYE|TXYL|TXYM|TXYO|TXYP|TXYU|TXYX|TXZ|TXZE|TXZP|TY|TYEI|TYEX|TYGR|TYST|TYZ|TYZE|TYZP|U|UL|ULCT|ULM2|ULMB|ULMT|ULMY|ULMZ|ULN|ULSC|ULT0|ULVY|ULVZ|UMDR|UNGU|URED|URS|USER|UT|UTIL|UTOT|UUN|UUT|UUX|UUXY|UUY|UUZ|UV|UWRN|UX|UXL|UXY|UXYZ|UY|UYL|UZ|UZL|V|VA|VALU|VAR|VARC|VARF|VARI|VAV|VAX|VAXY|VAY|VAZ|VBBT|VBDF|VBST|VBTP|VED|VEDR|VER|VERB|VERT|VMAX|VN|VOL|VOLL|VOLU|VOR|VPUN|VR|VRAT|VRBA|VSD|VSMA|VSML|VSMO|VSMU|VT|VTOT|VTRN|VTX|VTY|VTZ|VV|VX|VXLA|VXX|VXY|VY|VYLA|VYPC|VYPD|VYPL|VYPM|VYY|VZ|VZPC|VZPD|VZPL|VZPM|WAND|WARM|WDEF|WEG|WELD|WHIT|WING|WINK|WK|WKL|WKO|WKU|WL|WLMX|WMAX|WMIN|WO|WOMX|WRK1|WRK2|WRL|WRN|WRO|WRU|WT|WT2|WU|WUMX|WVY|WVZ|XAHR|XAQR|XARB|XBEA|XBEN|XBIE|XCOM|XCON|XCS|XDRU|XEND|XFAC|XFCB|XFMB|XGLK|XGLN|XHNG|XHS|XINT|XKNO|XLAG|XMAX|XMIN|XMS|XNOD|XNRQ|XOUT|XPLA|XPOS|XQS|XS|XSNO|XSPR|XSTA|XTRU|XVI1|XVI2|XVI3|XVI4|XVOU|XWRK|XY|XYZ|XZ|YELL|YES|YHR|YIE2|YIE3|YIE4|YIE5|YIEK|YIEL|YMAX|YMIN|YS|YSE|YSME|YSMP|YSPC|YSPD|YSPL|YSPM|YX|YZ|ZHR|ZKL1|ZKL2|ZKL3|ZLEV|ZMAX|ZMIN|ZS|ZS2K|ZS2R|ZS2S|ZSE|ZSME|ZSMP|ZSPC|ZSPD|ZSPL|ZSPM|ZTVK|ZUGS|ZUSA|ZUSC|ZUV1|ZUV2|ZUV3|ZUV4|ZUV5|ZUV6|ZUV7|ZUV8|ZUV9|ZV10|ZWAN|ZX|ZY|ZYL|ZYLA)(?!\\w)"
+        },
+        {
+          "include": "#normalText"
+        }
+      ]
+    },
+    "module_SHEARWALL": {
+      "patterns": [
+        {
+          "name": "support.function.command.sofistik",
+          "match": "(?i)(?:^\\s*|;\\s*)(CHCK|CTRL|DESI|ECHO|END|ENDE|HEAD|KOPF|LC|PAGE|PLOT|RF|SEIT|SEL|STEU)(?=\\b|;|$)"
+        },
+        {
+          "name": "variable.parameter.sofistik",
+          "match": "(?i)(?<!\\w)(A|AS|BEZ|CMAX|D|DC|FIRS|FORM|LANI|LANO|LENA|LENB|LINE|MARG|MAXA|MAXB|MY|MZ|N|NCS|NO|NRST|NZEI|OPT|PAG|PRIL|RAND|REF|SCMC|SCMR|SCMS|SPRA|SPRE|STAT|TITL|TMAX|TYPA|TYPB|TYPE|UNIA|UNIE|UNII|UNIO|VAL|VAL1|VAL2|WERT|ZLVL)(?!\\w)"
+        },
+        {
+          "name": "constant.language.enum.sofistik",
+          "match": "(?i)(?<!\\w)(ACCI|ALL|AUTO|CAPC|CHEC|COMB|CORE|CTM|DSLN|EXTR|FIX|FLEX|FORC|FULL|GRP|MAT|MIN|MM|NM|NMY|NMZ|NORM|OFF|SEIS|SHEA|SHRZ|SKET|ULTI|WALL|YES)(?!\\w)"
+        },
+        {
+          "include": "#normalText"
+        }
+      ]
+    },
+    "module_SIR": {
+      "patterns": [
+        {
+          "name": "support.function.command.sofistik",
+          "match": "(?i)(?:^\\s*|;\\s*)(COLO|CTRL|ECHO|END|ENDE|FARB|GRP|GRUP|HEAD|KOPF|LC|LF|SCHH|SCHN|SCHR|SECT|SIZE|STEU|TEST)(?=\\b|;|$)"
+        },
+        {
+          "name": "variable.parameter.sofistik",
+          "match": "(?i)(?<!\\w)(ART|BAMA|BAMI|C1|C10|C11|C12|C2|C3|C4|C5|C6|C7|C8|C9|CSMA|CSMI|DINA|ETYP|F1|F10|F11|F12|F2|F3|F4|F5|F6|F7|F8|F9|FORM|H|H1|H2|H3|H4|H5|H6|HE|HF|HL|KIND|KR|LAY|LEV|M|MNO|MNR|ND|NO|NR|NREF|NX|NY|NZ|OPT|QNR|RAND|RANG|REF|SNO|SPEC|SPEZ|SX|SY|SZ|TEIL|TEXT|TYPH|TYPM|TYPQ|TYPT|VAL|W|WERT|X|XM|XMAX|XMIN|XS|Y|YM|YMAX|YMIN|YSC|YSMP|Z|ZM|ZMAX|ZMIN|ZSC|ZSMP)(?!\\w)"
+        },
+        {
+          "name": "constant.language.enum.sofistik",
+          "match": "(?i)(?<!\\w)(AQBS|AQUA|AUS|BEAM|BRIC|CABL|FACH|FEDE|FULL|GDIV|JA|LCR|LFB|LMI|MX|MY|MZ|NEGX|NEGY|NEGZ|NEIN|OFF|OMI|OUT|PLOT|QMIN|QSP|QUAD|RMI|SCUT|SEIL|SMIN|SPRI|SPT|SQS|STAB|STAN|STRA|TEND|TOLG|TOLP|TRUS|UMI|URS|V|V2MT|VOLL|VY|VZ|XX|YES|YY|ZTVK|ZZ)(?!\\w)"
+        },
+        {
+          "include": "#normalText"
+        }
+      ]
+    },
+    "module_SOFILOAD": {
+      "patterns": [
+        {
+          "name": "support.function.command.sofistik",
+          "match": "(?i)(?:^\\s*|;\\s*)(ACCE|ACT|AREA|BEAM|BEPL|BRIC|CABL|COOR|COPY|CTRL|CURV|ECHO|END|ENDE|EVAL|EXPO|FACH|FIMP|FUNC|FUNK|GAX|GRP|GRUP|HEAD|KNOT|KOPF|LANE|LAR|LC|LF|LINE|LTD|LTDG|LZBL|LZPL|LZUG|NODE|POIN|PUSH|QUAD|RESP|REVA|SEIL|SIMQ|SPUR|STAB|STEL|STEP|STEU|TRAI|TRB|TRBA|TRBC|TRBL|TRBP|TRBS|TREX|TRPL|TRUS|UNIT|VOLU|WAVE|WGEN|WIND|WIPT|WPRO|WRAU|WROU|WSPE|WTOP|WTST)(?=\\b|;|$)"
+        },
+        {
+          "name": "variable.parameter.sofistik",
+          "match": "(?i)(?<!\\w)(A|A1|A2|A3|A4|A5|A6|A7|A8|A9|AG|AH|ALF|ALPH|ARED|ASL|AV|AX|AXX|AY|AYY|AZ|AZZ|B|BA|BEFF|BEZ|BIS|BOGI|BW|C3D|CASE|CCAV|CFR|CLAS|CNOD|COMP|CONT|CRI1|CRI2|CRI3|CRIT|CS|CTYP|CU|CV|CW|D|D1|D2|D3|D4|D5|DAB|DABO|DAWH|DEFF|DELT|DIG|DIR|DIRT|DIST|DLX|DLY|DLZ|DMAX|DMIN|DPOS|DPX|DPY|DPZ|DSTR|DT|DX|DXR|DY|DYR|DZ|DZR|EGX|EGY|EGZ|ELIM|EXPU|EXX|EY|EYA|EYE|EYY|EZ|EZA|EZE|EZZ|F|F0|F1|F10|F11|F12|F13|F14|F15|F2|F3|F4|F5|F6|F7|F8|F9|FACD|FACT|FAKG|FAKT|FANG|FANT|FDEL|FFIX|FLAT|FLON|FMAX|FMIN|FRAD|FRB|FRBO|FROM|FRWH|FTYP|FUGA|FVER|GAM|GAMA|GAMF|GAMU|GH|GRP|GRP1|GRP2|GRP3|GUID|H|HEFF|HF|HMIN|HMOM|HSA|HSE|HTYP|HW|ID|INC|INCA|INCD|INCE|IND|ITER|K1|K2|KLAS|KUU|KUV|KUW|KVU|KVV|KVW|KWU|KWV|KWW|L|LAT|LCC0|LCC1|LCDM|LDEL|LEFF|LEIG|LEV|LF|LFG|LFSP|LFUN|LINF|LINT|LKOH|LLAT|LLON|LMAX|LON|LPHI|LSPE|LTOT|LVER|LW|M|MEER|MESS|MNAM|MOD|MODE|N|NAME|NAR|NEIG|NF|NFRE|NLCC|NO|NODE|NORM|NR|NR0|NR1|NR2|NR3|NR4|NR5|NR6|NR7|NR8|NR9|NRE|NREF|NTYP|NW|NX|NY|NZ|OPT|P|P1|P2|P3|P4|P5|P6|P7|P8|P9|PA|PART|PASS|PB|PE|PF|PFAC|PFAK|PFAV|PHI|PHIS|POLY|PROJ|PS1S|PSI0|PSI1|PSI2|PW|QNR|QP0|R|R1|R2|R3|R4|R5|R6|R7|R8|R9|RAMP|REF|REF1|REF2|REF3|REFI|REFT|REFX|REFY|REFZ|RHO|RID1|RID2|RID3|RX|RY|RZ|S|SA|SAR|SB|SE|SEA|SEL|SELT|SET|SHOW|SIGA|SIGB|SMIN|SNO|SPEK|SPL1|SPL2|SPL3|SPL4|SPL5|SRC|SRCT|SRLC|STIF|SUP|SWL|T|T1|T2|T3|T4|TAG|TB|TBLC|TC|TD|TDIF|TE|TEFF|TINI|TITL|TLAT|TLON|TMAX|TMIN|TO|TOL|TRG|TRGM|TRGT|TVER|TYP|TYPE|TYPT|U|UC|USE|V|V2|V3|V4|V5|V6|VAL|VAL1|VAR|VB0|VBOE|VER|VON|VP0|VTYP|W2|W3|W4|W5|W6|WAVE|WERT|WHEE|WIDE|WIDT|WIND|WL|WR|WREF|WXX|WYY|WZZ|X|X1|X2|X3|X4|X5|X6|XABS|XCOL|XCON|XKOL|XM|XMAX|XMIN|XREF|XV1|XV10|XV11|XV12|XV13|XV14|XV2|XV3|XV4|XV5|XV6|XV7|XV8|XV9|Y|Y1|Y2|Y3|Y4|Y5|Y6|YCA|YCE|YEX|YLA|YLE|YM|YMAX|YMIN|YRA|YRE|YREF|Z|Z0|Z1|Z10|Z11|Z12|Z13|Z14|Z15|Z2|Z3|Z4|Z5|Z6|Z7|Z8|Z9|ZM|ZMAX|ZMIN|ZONE|ZREF|ZW)(?!\\w)"
+        },
+        {
+          "name": "constant.language.enum.sofistik",
+          "match": "(?i)(?<!\\w)(AA|AAS|ABS|ACCF|ACCI|ADD|AGRP|AIRY|ALEX|ALL|ALLE|AS|ATC|ATMO|AUFL|AUS|AUTO|BASE|BGRP|BREA|C|CD|CEN|CENL|CFDL|CFDP|CHEC|CL|CM|CMX|CMY|CMZ|CNOI|COMB|CONC|COND|CONP|CONS|COTB|CPX|CPY|CPZ|CUBA|CUBE|CUBM|CYF|CYK|CYL|CYLF|CYLK|CYLR|CYR|DAV1|DAV2|DAVE|DDXY|DDYZ|DDZX|DESF|DESI|DFT|DIN|DIN4|DIRC|DIRE|DIRN|DISP|DISX|DISY|DISZ|DP|DTXY|DTY|DTZ|DXX|DXY|DYN|DYY|DYZ|DZX|DZZ|E|E1|E2|E3|E4|E5|E6|E7|EAK|EC|EC8|ECD0|ECD1|ECD2|EDG|EDGE|EL|ELEM|ELLA|EN|ENTH|ESDU|EX|EXCL|EXEX|EXMC|EXTR|FALL|FEMA|FGRP|FJMP|FMU|FMUL|FMV|FMVL|FREQ|FRUN|FUEL|FULL|G|GAR|GBF1|GBF2|GBF3|GBJ|GBR1|GBR2|GBR3|GFA|GLN|GPT|GR0|GR1|GR11|GR12|GR13|GR14|GR15|GR16|GR17|GR2|GR20|GR21|GR22|GR23|GR24|GR25|GR26|GR27|GR2F|GR2L|GR2N|GR2T|GR3|GR31|GR4|GR5|GR6|GRU|GRU0|GTOL|GUST|GVO|GXX|GYY|GZZ|HARR|HILL|I|I0|I1|IBC|IGN|II|III|IMPO|IMXX|IMXY|IMYY|IN|INDI|INEL|INFL|INOU|INTE|INXX|INXY|INYY|IS|ISO|IV|IVX|IVY|JA|JONS|JRA|JRA1|JRA2|JUMP|KAIL|KAIM|KAIV|KARL|KARM|KFG|KFG0|KFG1|KFG2|KFGS|KFI|KKKK|KREN|KX|KY|KZ|LAST|LDFT|LFR|LINA|LINM|LLFT|LLGF|LLGT|LOAD|LOGF|LOGT|LOGX|LOGY|LOWM|LSS|MASS|MAX|MB|MBOD|MCEN|MEAN|MIN|MIXF|MM|MOMT|MONI|MOVE|MT|MT2|MULT|MX|MXP|MXX|MXY|MY|MYP|MYY|MZ|MZP|MZZ|NEIN|NODA|NODC|NONF|NSMO|NTC1|NTC2|NTC3|NTC4|NXX|NXY|NYY|OEN|OFF|OLES|ON|OUT|OXID|P1SF|P1SG|P1SU|PAUF|PCFD|PDS|PDS0|PDS1|PDSN|PEDG|PERC|PERM|PG|PMXX|PMXY|PMY|PMYI|PMYY|PMZ|PMZI|PN|PNX|PNXI|PNXX|PNXY|PNYY|PP|PPPP|PRCO|PRE|PREX|PRIM|PRIP|PROD|PS1F|PS1G|PS1U|PS2F|PS2G|PS2U|PSI|PSIF|PSIG|PSIU|PSPT|PSUP|PT|PTX|PTY|PTZ|PV|PVX|PVY|PX|PXP|PXPX|PXPY|PXPZ|PXX|PXXP|PXXX|PXXY|PXXZ|PXY|PXYP|PXYS|PXYY|PXZP|PXZZ|PY|PYP|PYPX|PYPY|PYPZ|PYXP|PYXX|PYY|PYYP|PYYX|PYYY|PYYZ|PYZ|PYZP|PYZS|PYZZ|PZ|PZP|PZPX|PZPY|PZPZ|PZX|PZXP|PZXS|PZXX|PZYP|PZYY|PZZ|PZZP|PZZX|PZZY|PZZZ|Q|QBH|QBRI|QBT|QENT|QFUE|QGRP|QH|QHPI|QLFR|QMIX|QOXI|QPRO|QQUA|QSRA|QT|QTDN|QTKN|QTOM|QTPI|QU|QUAA|QUAE|QUAM|QV|QW|RA|RAA|RARE|RDIN|RF|RFF|RI|RIDG|RII|RP|RPP|RR|RU|RUN|RUU|RV|RVV|SBTA|SBTB|SBTC|SDIV|SDOF|SIA|SIA3|SIG|SIGV|SLN|SMO|SNIP|SNOW|SNRK|SP|SPEZ|SPLI|SPT|SPX|SPXX|SPY|SPYY|SPZ|SPZZ|SRAD|SS|SSS|STAT|STD|STEE|STOK|STOL|SUML|SUMX|SUMY|SUMZ|SUPP|SVO|SWEL|SX|TASK|TAU|TDN|TEIG|TEMP|TEQV|TIME|TKN|TKP|TMAS|TOLG|TOLS|TOM|TRAP|TRAZ|TRBD|TXX|TXY|TXZ|TYY|TYZ|TZZ|UBC|UBCA|UBCB|UBCC|UBCD|UBCE|UBCF|UNSI|UPOL|USER|USEX|UV|UVW|UW|UX|UXS|UY|UYS|UZ|UZS|VB|VBRI|VGB|VGRP|VOLL|VQUA|VV|VW|VX|VXX|VY|VYY|VZ|W|WALK|WCOH|WCOU|WCOV|WCOW|WELL|WW|WX|WY|WZ|XKFG|XKFI|XKGU|XSI|XSIF|XSIG|XSIU|XX|XXL|XY|XYZ|XZ|YES|YY|YYL|YZ|ZEIT|ZZ|ZZL)(?!\\w)"
+        },
+        {
+          "include": "#normalText"
+        }
+      ]
+    },
+    "module_SOFIMSHA": {
+      "patterns": [
+        {
+          "name": "support.function.command.sofistik",
+          "match": "(?i)(?:^\\s*|;\\s*)(ADDM|BEAM|BOUN|BRIC|BSEC|CABL|CTRL|DAMP|DEL|ECHO|EDGE|END|ENDE|EXPO|EXTR|FACH|FEDE|FLEX|GETN|GRP|GRUP|HEAD|IMPD|IMPO|INTF|KINE|KNOT|KOPF|LOFT|MASS|MIRR|MOD|NODE|QUAD|RAND|RSET|SBOX|SCHN|SEIL|SPIE|SPRI|STAB|STEU|SYST|TRAN|TRUS|UBND|UMSH|UNIT)(?=\\b|;|$)"
+        },
+        {
+          "name": "variable.parameter.sofistik",
+          "match": "(?i)(?<!\\w)(A|A1X|A1Y|A1Z|A2X|A2Y|A2Z|A3X|A3Y|A3Z|A4X|A4Y|A4Z|A5X|A5Y|A5Z|AHIN|ALFY|ALFZ|ALPH|ANFA|AR|ART|B|B1X|B1Y|B1Z|B2X|B2Y|B2Z|B3X|B3Y|B3Z|B4X|B4Y|B4Z|B5X|B5Y|B5Z|BASE|BETA|BETY|BETZ|BEZ|BIS|C|CA|CE|CELL|CM|COH|CP|CQ|CRAC|CT|D|DEFO|DELT|DIG|DIL|DIST|DIV|DM|DNO|DNON|DNR|DNRN|DP|DQ|DROT|DRX|DRY|DRZ|DT|DX|DXC|DXSQ|DY|DYC|DYSQ|DZ|DZC|DZSQ|EHIN|ENDE|EXPM|EXPP|EXPQ|EXPT|FAC|FACT|FAK|FAKX|FAKY|FAKZ|FD1|FD10|FD11|FD12|FD13|FD14|FD15|FD16|FD17|FD18|FD19|FD2|FD20|FD21|FD3|FD4|FD5|FD6|FD7|FD8|FD9|FIX|FLIE|FLIP|FROM|GAP|GAPQ|GAPT|GDIR|GDIV|GRP|HMAX|IBA|IBE|ICE|ICS|ID|IDSC|IDTG|INC|IND|ITEM|K|K1|K2|K3|K4|K5|K6|K7|K8|KA|KARE|KE|KERE|KM|KMRE|KR|LAGE|LF|M|M12|M15|M23|M26|M34|M37|M41|M48|M56|M67|M78|M85|MB|MBW|MCRA|MESS|MFLI|MGAP|MNO|MNR|MP1|MP2|MP3|MPRE|MRIS|MUE|MVOR|MX|MXX|MXY|MXZ|MY|MYIE|MYY|MYZ|MZ|MZZ|N|N1|N10|N11|N12|N13|N14|N15|N16|N17|N18|N19|N2|N20|N21|N22|N23|N24|N25|N26|N27|N28|N29|N3|N30|N31|N32|N33|N34|N35|N36|N4|N5|N6|N7|N8|N9|NA|NAR|NARE|NCS|ND|ND1|ND10|ND11|ND12|ND13|ND14|ND15|ND16|ND17|ND18|ND19|ND2|ND20|ND21|ND3|ND4|ND5|ND6|ND7|ND8|ND9|NE|NERE|NFIT|NG|NM|NO|NP|NR|NR1|NR2|NR3|NR4|NRA|OPT|P|PASS|PATH|PER|PHIG|PHIX|PHIY|PHIZ|PRE|PROG|PROP|PRZ|QNR|R|RC|REF|REFS|REFT|REFX|REFY|REFZ|RISS|RX|RY|RZ|SAR|SEL|SELE|SET|SLN|SNAP|SPEC|SPEZ|SREF|T|T1|T11|T12|T13|T2|T21|T22|T23|T3|T31|T32|T33|T4|TD|TEIL|THET|TITL|TO|TOL|TX|TXY|TY|TYP|TYPE|TYPH|TYPM|TYPQ|TYPT|UNIT|USE|UW|UX|UXX|UY|UYY|UZ|UZZ|V01|V02|V03|V04|V05|V06|V07|V08|V09|V1|V10|V11|V12|V13|V14|V15|V16|V17|V18|V19|V2|V20|V21|V22|V23|V24|V25|V26|V27|V28|V29|V3|V30|V31|V32|V33|V34|V35|V36|V37|V38|V39|V40|V41|V42|V43|V44|V45|V46|V47|V48|VAL|VAR|VON|VOR|W2|W3|WERT|WIDE|X|XA|XC|XE|XMAX|XMIN|XREF|Y|YA|YC|YE|YIEL|YMAX|YMIN|YREF|Z|ZA|ZC|ZE|ZMAX|ZMIN|ZREF)(?!\\w)"
+        },
+        {
+          "name": "constant.language.enum.sofistik",
+          "match": "(?i)(?<!\\w)(ABOV|ABSC|AGEL|AIND|ALL|ALLE|ANSC|AUTO|AXIA|BELO|BGRP|CENT|CONS|CONT|COOR|DAX|DIR|DOL0|DOL1|DOL2|DOL3|DOL4|DOL5|DOL6|DOL7|DOLF|DOLG|DPS|DSL|DSN|DSS|DXLN|DXPT|DYLN|DYPT|DZAR|DZLN|DZPT|E1|E2|E3|E4|E5|E6|E7|EBEN|EDEH|ESPA|FACE|FIT|FITL|FRAM|FULL|GAR|GEOM|GIRD|GLN|GLOB|GPT|GTOL|GVO|HFAC|HMIN|IFAC|IMSH|IN|INIT|INOU|KNOF|KNOS|KOPP|LN|LOCA|LOCX|LOCY|LOCZ|LOKA|MAT|MESH|MITT|NEGQ|NEGS|NEGX|NEGY|NEGZ|NODC|NODT|NORM|OBEN|OCTR|OPTI|OUT|PAIN|PART|PERP|PESS|PG|PGB|PGIR|PGS|PGSB|PHY|PHY0|PHY1|PHY2|PHY3|PHY4|PHY5|PHY6|PHY7|PLAN|POSQ|POSS|POSX|POSY|POSZ|PROS|PSI0|PSI1|PSI2|PSLA|PSOF|PT|PWKS|PX|PXB|PXX|PXXB|PY|PYB|PYY|PYYB|PZ|PZB|PZZ|PZZB|QGRP|QGRX|QGRY|QGRZ|QREF|QUER|RADI|RAHM|RAUM|REST|ROST|S|SCHU|SECT|SELF|SHEA|SLAB|SPAC|SPT|SS|STAT|STIF|STRU|SUB|SVO|TANG|TEMP|TET|TOPO|TRI|UNTE|VOLL|VTK|VTK0|VTK1|VTK2|VTK3|VTK4|VTK5|VTK6|VTK7|WAXI|WEDE|WESP|WFRA|WPAI|WPES|WRAH|XAR|XLN|XPT|XX|XY|XZ|YES|YX|YY|YZ|ZX|ZY|ZZ)(?!\\w)"
+        },
+        {
+          "include": "#normalText"
+        }
+      ]
+    },
+    "module_SOFIMSHC": {
+      "patterns": [
+        {
+          "name": "support.function.command.sofistik",
+          "match": "(?i)(?:^\\s*|;\\s*)(BBOX|COOR|CTRL|ECHO|END|ENDE|EVAL|EXPO|GAR|GARA|GARC|GARS|GAX|GAXA|GAXB|GAXC|GAXD|GAXH|GAXN|GAXP|GAXS|GAXV|GRP|GRUP|GUID|HEAD|IMPO|KOPF|MATT|SAR|SARB|SARC|SARN|SARP|SARQ|SARR|SARS|SLN|SLNB|SLNN|SLNP|SLNS|SLSC|SLVL|SPT|SPTF|SPTH|SPTP|SPTS|SRES|STEU|SVO|SVOB|SVOS|SYST|TEST|TOWR|UNIT|XCON|XSUB)(?=\\b|;|$)"
+        },
+        {
+          "name": "variable.parameter.sofistik",
+          "match": "(?i)(?<!\\w)(AE1|AE2|AKT|ALF|ALFX|ALFY|ALFZ|AR|ART|AS1|AS2|AT|AX|AY|BASE|BEZ|BFIX|BX|BY|CA|CB|CCTL|CD|CDB|CHK4|CHK5|CHK6|CHK7|CL|CM|CMX|CMY|CMZ|COH|CP|CQ|CT|CX|CY|CZ|D|DEGR|DEGS|DEGT|DEGU|DEGV|DFIX|DIG|DIL|DIR|DPHI|DPOS|DROT|DRX|DRY|DRZ|DTXT|DV|DX|DY|DZ|ELVB|ELVT|EX|EXA|EXE|EY|EYA|EYE|EZ|EZA|EZE|FAK0|FAK1|FCTA|FCTE|FIMA|FIME|FIX|FIXA|FIXE|FIXL|FIXM|FIXS|FLIE|FROM|GAP|GAPQ|GDIR|GDIV|GID1|GID2|GRP|GUID|H|H1|H2|H3|HA|HI|IBA|IBE|ICE|ICS|ID|ID2|ID3|ID4|ID5|IDP|IDS|INCL|INCR|KR|L|LA|LE|LEV|LSKN|M|MBW|MCTL|MNO|MNR|MREF|MUE|MUL|MXPF|MXSK|N|NA|NAME|NAR|NARA|NARE|NE|NL|NO|NP|NPA|NPE|NR|NRA|NREF|NRQ|NU0|NU1|NV0|NV1|NX|NY|NZ|OPT|PASS|PHI|PHI0|POS|PSKN|QNR|QREF|R|RA|RCTL|RE|REF|REFT|RISS|RPT0|RPTR|S|S1|S2|SDIV|SEGT|SEL|SET|SPT|STYP|SUR1|SUR2|SX|SY|SZ|T|T11|T12|T13|T2|T21|T22|T23|T31|T32|T33|TA|TB|TD|TFA1|TFAK|TITL|TO|TREF|TX|TXY|TY|TYP|TYPC|TYPE|TYPH|TYPM|TYPS|TYPT|TZ|U|UMAX|UMIN|USE|V|V2|V3|V4|VAL|VALM|VALQ|VAXI|VMAX|VMIN|VOR|W|W2|W3|W4|WERT|WIDE|X|X1|X2|X3|X4|XA|XFLG|XM|XMAX|XMIN|XREF|XUV1|XUV2|XUV3|XUV4|XX|Y|Y1|Y2|Y3|Y4|YA|YM|YMAX|YMIN|YREF|YUV1|YUV2|YUV3|YUV4|YY|Z|Z1|Z2|Z3|Z4|ZA|ZBAS|ZLVL|ZM|ZMAX|ZMIN|ZREF|ZUV1|ZUV2|ZUV3|ZUV4|ZZ)(?!\\w)"
+        },
+        {
+          "name": "constant.language.enum.sofistik",
+          "match": "(?i)(?<!\\w)(A|ABOV|ADAP|AFIT|ARC|ARXY|ARYZ|ARZX|AUS|AUTO|AUXI|AXAR|AXAX|AXIA|AXIS|AXXY|AXYZ|AXZX|B|BCUB|BEAM|BEAR|BELO|BEZI|BGEO|BGRP|BIQU|BLIN|BLOC|BLOS|BMAT|BOUN|BRIC|BSEC|C|CBEZ|CENT|CENU|CEXP|CFAC|CFIT|CIRC|CLOT|CNUR|CONS|COON|CORN|COS|CSP|CSPL|CUBI|CYLI|DAX|DELN|DPS|DSL|DSN|DSS|E|E1|E2|E3|E4|E5|E6|E7|EBEN|EDEH|EDRL|EFAC|EFAK|EFIT|EINZ|ENUR|ESPA|EXTR|F|FEDE|FEIN|FINE|FIT|FRAM|FULL|FUNC|G|GEOM|GIRD|GRID|HEAL|HEX|HFAC|HFAK|HINT|HMIN|I|IFAC|IN|INIT|INOU|INTE|INTF|J|K|KNOT|KOE|LANE|LFND|LIST|LOCA|LSUP|MAT|MESH|MID|MITT|NEGQ|NEGS|NEGX|NEGY|NEGZ|NFND|NODE|NUM|NURB|O|OBEN|OPTI|OUT|P|PAIN|PARA|PART|PCYL|PESS|PFIT|PGIR|PHY|PHY0|PHY1|PHY2|PHY3|PHY4|PHY5|PHY6|PHY7|PLAN|POLY|POSQ|POSS|POST|POSX|POSY|POSZ|PPOL|PROP|PROS|PSLA|PSOF|PSUP|PT|PWKS|Q|QGRP|QUAD|QUER|RAHM|RAND|RAUM|RAW|RELA|REST|ROST|ROTA|SECT|SHEA|SIN|SLAB|SLBF|SLEE|SPAC|SPAN|SPHE|SPLI|SPRI|STAB|STAT|STIF|STRE|STRP|STRT|SUB|SURF|SWEE|TEND|TET|TOLG|TOLN|TOPO|UNTE|VOID|VOLL|WARN|WAXI|WEDE|WESP|WFRA|WPAI|WPES|WRAH|WRLD|XI)(?!\\w)"
+        },
+        {
+          "include": "#normalText"
+        }
+      ]
+    },
+    "module_STAR2": {
+      "patterns": [
+        {
+          "name": "support.function.command.sofistik",
+          "match": "(?i)(?:^\\s*|;\\s*)(BEME|BEW|CL|CTRL|DEHN|DESI|ECHO|EINF|EL|END|ENDE|FL|GEL|GGL|GL|GRP|GRUP|GSL|GTL|GUL|GVL|HEAD|INFL|KL|KOPF|LC|LCC|LF|LV|NL|NSTR|PAGE|REIN|SEIT|SL|STEU|TEST|TL|UL|VL)(?=\\b|;|$)"
+        },
+        {
+          "name": "variable.parameter.sofistik",
+          "match": "(?i)(?<!\\w)(A|ALPH|AM1|AM2|AM3|AM4|AMAX|BA|BAMA|BAMI|BB|BEZ|BIS|BMOD|C1|C2|CFRO|CHKC|CHKS|CHKT|CINC|CRAC|CRI1|CRI2|CRI3|CS|CTO|CW|DEL|DELR|DELT|DUMP|DUMY|DY|DYA|DYE|DZ|DZA|DZE|EGX|EGY|EGZ|EPS|FACG|FACP|FACS|FACT|FAKG|FAKS|FAKT|FAKV|FAT|FBIS|FDEL|FFAK|FFCT|FIRS|FMAX|FORM|FROM|FVON|GAMA|GAMF|GAMU|HMAX|HMIN|INC|KBIS|KDEL|KMAX|KMIN|KMOD|KSB|KSV|KTAU|KTYP|KVON|L|LANI|LANO|LCR|LEV|LFB|LINE|MARG|MESS|MOD|MSCD|NAME|NFRO|NINC|NO|NOE|NR|NRE|NRST|NSHI|NTO|NZEI|OPT|P|P1|P10|P11|P12|P2|P3|P6|P7|P8|P9|PA|PAG|PE|PF|PHI|PRES|PRIL|PS1S|PSI0|PSI1|PSI2|QUER|RAND|REF|RISS|RMOD|RW|S1|S2|SBIS|SC|SC1|SC2|SCL|SCS|SDEL|SECT|SELE|SFAC|SIGS|SMOD|SMP|SPRA|SPRE|SS0|SS1|SS2|STAT|STEI|STEP|STEX|STIF|SVON|TANA|TANB|TANC|TANS|TFRO|TINC|TITL|TO|TTO|TTOL|TVS|TYP|TYPE|UNIA|UNIE|UNII|UNIO|VAL|VAL1|VAL2|VAL3|VAL4|VAL5|VAL6|VON|VOR|WERT|Z1|Z2|ZGRP|ZUS)(?!\\w)"
+        },
+        {
+          "name": "constant.language.enum.sofistik",
+          "match": "(?i)(?<!\\w)(ABS|ACCI|ACCU|ACHS|ACSA|ACSP|ACSU|ACT|ACUE|AFIX|AGEN|AK0|AK1|AKN|ALL|ALLE|AS1|ASN|AUSN|AUSR|AXIA|BEAM|BENT|BEST|BETO|BK0|BK1|BKN|BRIC|BRUC|BRUT|BS|BS1|BSEC|BSN|C2T|CABL|CAL|CALC|CALD|CAPA|CNOM|COMP|CONC|CONV|COUN|DECO|DEKO|DESV|DIN|DINF|DRUC|EC2|ED|EGRE|EHE|EIGE|EINZ|ELD|ELIM|EN92|ETOL|FACH|FELD|FEM|FIRE|FIX|FIXL|FIXM|FIXS|FIXT|FK0|FK1|FKN|FS1|FSN|FULL|GDIV|GEBR|GEN|GENM|GESA|GK0|GK1|GKN|GLOB|GS1|GSN|HOLZ|IMAX|INTE|JA|K0|K1|K1S|K2|K2S|KEIN|KN|KONV|LIN0|LIN1|MAT|MAUE|MSEL|MY10|MZ10|N|N10|NEIN|NEU|NEW|NGRE|NK0|NK1|NKN|NLIM|NONL|NOTO|NRIL|NS1|NSN|OFF|PIIA|PL|PLB|PLBD|PLC|PLD|PLF|POL|POL1|QRED|QWF|RENT|REQU|REST|S|S0|SAVE|SCHU|SEIL|SERV|SHEA|SING|SK0|SK1|SKN|SLD|SMOO|SN|SNIP|SOLV|SPAN|SPEI|SPL|SPL1|SSN|STAB|STAH|STD|STEE|STRE|STYP|SUPE|SVRF|TAB|TIMB|TOLI|TOLS|TOTA|TOTL|TRUS|UEBE|UK0|UK1|UKN|ULD|ULTI|UNBE|UNNT|UNRE|URNT|US1|USEP|USN|VERT|VIIA|VM|VOLL|VRED|YES|ZSYM)(?!\\w)"
+        },
+        {
+          "include": "#normalText"
+        }
+      ]
+    },
+    "module_TALPA": {
+      "patterns": [
+        {
+          "name": "support.function.command.sofistik",
+          "match": "(?i)(?:^\\s*|;\\s*)(BOLO|CCRL|CGRP|CGW|CLAS|CLOA|CS|CSYS|CTRL|CTXT|DEHN|ECHO|ELLO|END|ENDE|FLAS|GRP|GRUP|GWO|HEAD|HIST|KOPF|LAST|LC|LCC|LF|LOAD|MAT|MATE|NMAT|NSTR|PHRS|PLC|PLCT|PLF|PLFT|RLAS|STEU|SYST|TASK|TEST|TPLC|TPLF)(?=\\b|;|$)"
+        },
+        {
+          "name": "variable.parameter.sofistik",
+          "match": "(?i)(?<!\\w)(AKT|AKT2|ALFA|ALP0|ALPH|ART|BB|BEZ|BIS|CHKC|CHKS|CHKT|CRAC|CRI3|CW|DEFO|DELT|DPZ|DT|E|E90|EGX|EGY|EGZ|EMAX|EMIN|ETYP|EY|FACD|FACL|FACP|FACQ|FACS|FACT|FACU|FADD|FAKG|FAKL|FAKP|FAKQ|FAKS|FAKT|FAKU|FAT|FCT|FMAX|FMIN|FROM|FS2L|FT|FY|G|GAM|GAMA|GAMF|GAMU|GCOH|GELE|GF|GFRI|GFS|H|HING|HMAX|HMIN|HPLC|HPLF|HW|IDES|INC|ITER|K|KBIS|KDEL|KMAX|KMIN|KMOD|KNR|KSB|KSV|KVON|LADD|LC|LC1|LC2|LEV|LF|LF1|LF2|M90|MESS|MNO|MNR|MSTP|MTYP|MUE|MX|MXY|MY|MZ|NAME|NFRO|NGP|NINC|NNO|NO|NOG|NR|NRG|NSHI|NTO|OAF|OAL|OCR|OPT|P|P1|P10|P11|P12|P13|P14|P15|P16|P17|P18|P19|P2|P20|P21|P22|P23|P24|P25|P26|P27|P28|P29|P3|P30|P4|P5|P6|P7|P8|P9|PA|PCS|PE|PLC|PLF|PLQ|POP|PROB|PS1S|PSI0|PSI1|PSI2|PTSZ|PTYP|PX|PY|PZ|REF|REFZ|RISS|RW|SAVE|SDIS|SIGH|SIGN|SIGS|SPEI|SPM|STEX|T|T1|T2|TANC|TANS|TCRL|TO|TREF|TYP|TYPE|VAL|VON|WERT|XYA|XYE)(?!\\w)"
+        },
+        {
+          "name": "constant.language.enum.sofistik",
+          "match": "(?i)(?<!\\w)(ACRY|ACTI|AFIX|AIR|AKTI|ALL|ALLE|AR|ARCL|ASPH|AUFL|AUS|AUTO|AXIA|BEAM|BETO|BID|BITU|BRAS|BRIC|BRON|BS|BUTA|C0|C1|CABL|CAMC|CARP|CH|CH4|CI|CL|CLAY|CLIN|CO2|CONC|CORK|CSG|CSIG|CSPL|CU|DBM|DEAC|DEAK|DIN|DINF|DRAI|DRUC|DTZ|DUNC|EBON|EC2|EDEH|EHE|EIN|EPDM|EPOL|EPOX|ERIN|ESG|ESPA|EX|FACH|FAUL|FEA|FELL|FFIN|FIBR|FINI|FIRE|FIX|FOAC|FOAE|FOAM|FOAR|FOAS|FOAU|FULL|GC|GLAS|GM|GP|GRAN|GUDE|GW|GYPS|H2O|HE|HYPE|HYPO|IGYP|IN|ISTE|JA|K0|K1|KEIN|KITE|KN|KR|LADE|LIN|LINE|LINO|LSEQ|LSRC|LSUM|MART|MEMB|MG|MH|MI|MISE|ML|MOCE|MOCH|MODI|MOGY|MOHR|MSTE|N2|NE|NEG|NEIN|NEOP|NHPM|NONL|NONP|NOST|O2|OFF|PAIN|PB|PC|PEHD|PELD|PESS|PEST|PG|PHEN|PHIC|PLAS|PMMA|POM|POS|PP|PRE|PS|PSUL|PTFE|PUR|PVC|PXP|PXX|PYP|PYY|QART|QUAD|RESI|RLX|ROC1|ROC2|ROC3|ROC4|ROCK|RUBB|S0|S1|S2L|SAND|SBM|SC|SEIL|SF6|SI|SILA|SITU|SLBR|SLCT|SM|SN|SNIP|SOLV|SP|SPRI|STAB|STAT|STD|STEP|STRN|SW|SWEL|TAB|TEMP|TRUS|TSTF|TVG|UNDR|USD1|USD2|USD3|USD4|USD5|USD6|USD7|USD8|USP1|USP2|USP3|USP4|USP5|USP6|USP7|USP8|UX|UY|VMIS|VOLL|VSGH|VSGV|W|WARN|WOOL|XBID|XE|XNEG|XPOS|XX|YES|YY|ZN)(?!\\w)"
+        },
+        {
+          "include": "#normalText"
+        }
+      ]
+    },
+    "module_TEMPLATE": {
+      "patterns": [
+        {
+          "name": "support.function.command.sofistik",
+          "match": "(?i)(?:^\\s*|;\\s*)(CTRL|ECHO|END|ENDE|HEAD|KOPF|STEU|TEST|TVAR)(?=\\b|;|$)"
+        },
+        {
+          "name": "variable.parameter.sofistik",
+          "match": "(?i)(?<!\\w)(CMNT|CNOM|IDX|LOP1|LOP2|LOP3|LOP4|NAME|NR|OPT|OPT1|OPT2|OPT3|OPT4|OPT5|OPT6|SCOP|V2|V3|V4|V5|V6|VAL|W2|W3|W4|W5|W6|WERT)(?!\\w)"
+        },
+        {
+          "name": "constant.language.enum.sofistik",
+          "match": "(?i)(?<!\\w)(ACT|FULL|NO|OBS|SYST|VOLL|YES)(?!\\w)"
+        },
+        {
+          "include": "#normalText"
+        }
+      ]
+    },
+    "module_TENDON": {
+      "patterns": [
+        {
+          "name": "support.function.command.sofistik",
+          "match": "(?i)(?:^\\s*|;\\s*)(AND|AXES|COLO|COMP|CS|CTRL|DWTL|ECHO|END|ENDE|EXPO|FARB|FRIC|GEOX|GRP|GRUP|HEAD|HOCH|HOHL|INFO|KOPF|LAST|LOAD|MODI|PAAS|PAGE|PDAT|PDEF|PFAC|PLAN|PLOT|PPTL|PPTR|PSIG|PSTG|PSTL|PTFV|PTSV|PTUV|PTYP|PVAL|QUAD|RDEF|REIB|RFAC|RFAK|ROTH|ROTS|ROTV|SCHH|SCHR|SEIT|SGEO|SIZE|SLAB|SLBS|SPAB|SPAW|SPGT|SPGW|STAU|STEL|STER|STEU|STR1|STR2|STRW|SYSG|SYSJ|SYSP|SYSS|SYST|TDEL|TEND|TEST|TGEO|TGP1|TGP2|TGVL|TOPL|TOPP|TTXT|TVAL|UND|UPDA|VAAS|VDAT|VDEL|VERB|VFAK|VSIG|VVOR|XX11|XX24|XX26|XX29|XX36|XX37|XX38|XX39|XX44|XX49|XX52|XX53|XX54|XX55|XX56|XX57|XX58|XX59|XX75|XX76|XX77|XX78|XX79|XX82|XX83|XX84|XX85|XX86|XX87|ZPFV|ZPGV|ZPUV)(?=\\b|;|$)"
+        },
+        {
+          "name": "variable.parameter.sofistik",
+          "match": "(?i)(?<!\\w)(AB|ABM|AC|ACHS|ACM|AL|ALFA|ANWS|ANZ|AP|AR|ART|AUSG|AUSW|AXES|AXID|AZ|BEFL|BETA|BETB|BETE|BETG|BETS|BETT|BETZ|BEZ|BIS|BIT|BLCK|C1|C10|C11|C12|C13|C14|C2|C3|C4|C5|C6|C7|C8|C9|CMD|COMP|CSP|DA|DELT|DI|DIA|DINA|DL|DLB|DLC|DLT|DLTF|DNRT|DR|DRT|DRZ|DU|DUS|DV|DVS|DZ|DZS|EB|EINL|ELEM|ELL|ELR|ETYP|EXPO|EXZ|EZ|F1|F10|F11|F12|F13|F14|F2|F3|F4|F5|F6|F7|F8|F9|FAC|FACA|FACE|FACF|FACS|FAK|FAKA|FAKE|FAKF|FAKH|FAKS|FIRM|FIRS|FIXR|FORM|FRL|FRLL|FRLO|FROM|FTL|FTYP|GDIV|GEO|GUID|H|H1|H10|H2|H3|H4|H5|H6|H7|H8|H9|IBA1|IBA2|IBA3|ID|K1|K10|K2|K3|K4|K5|K6|K7|K8|K9|KAPA|KAPL|KIND|LAGE|LANI|LANK|LANO|LB|LC|LC0|LEER|LEV|LF|LF0|LFIX|LINE|LITZ|LK|LKOP|LNAL|LOVR|LP|LREL|LRET|LS|LUEB|LW|LWSP|M|MARG|MAT|MATA|MINR|MUE|N|NAME|NL|NO|NODB|NOG|NOH|NOL|NOPS|NOT|NR|NRG|NRH|NRL|NRS|NRST|NRSV|NSP|NST|NSTR|NTG|NTO|NZEI|OPT|PAG|PASS|PBEZ|POSI|PRIL|PRK0|QSP|R|RAND|REFS|REL|RER|RH|RICH|RL|RSL|RSR|RV|S|S0|SBIS|SEP|SF|SGEO|SIG0|SIGE|SIGF|SIGM|SIGS|SK|SL|SLL|SLR|SNAM|SP|SPL|SPLB|SPLL|SPLR|SPRA|SPRE|SR|SS|STAU|STL|STLB|STLL|STLR|STR|STRN|STVB|SVON|TDIR|TEIL|TEND|TEXT|TGEO|TGLC|TGLL|TGLR|TITL|TO|TTL|TVL|TVLC|TVLL|TVLR|TYP|TYPE|TYPG|U|UNIA|UNIE|UNII|UNIO|UZ|V|VAL|VAL1|VAL2|VAL3|VAL4|VAL5|VAL6|VAL7|VAL8|VART|VF|VK|VNAL|VON|VOVR|VP|VREL|VRET|VS|VUEB|VWSP|W|W1|W2|W3|W4|W5|W6|W7|WBIS|WERT|WL|WR|WVON|X|XA|XE|XM|XREF|YA|YE|YM|Z|ZA|ZE|ZM|ZS|ZSPO|ZSPU|ZULG|ZV)(?!\\w)"
+        },
+        {
+          "name": "constant.language.enum.sofistik",
+          "match": "(?i)(?<!\\w)(A|ADD|AEND|ALL|AN|AUS|AUTO|AXIS|B|BBV|BEAM|BRIC|C|CIRC|COMA|COND|COUP|CSV|D|DOT|DUCT|DUTE|DYWD|ETA|EXTR|FACT|FAKT|FELD|FEST|FIX|FREY|FTTL|FULL|GAX|GEOA|GEOE|GEOG|GEOM|GEOP|HP1|HP2|HP3|HP4|HPA|HPB|HPC|HPD|HT|JA|KNOT|KOPP|LANE|LE|LERI|LIRE|LLIN|LPAR|MASS|MP|MPW|NEIN|NODE|OFF|OFFI|OFFN|ON|PARA|PLB|POLY|PRES|PRFX|PROT|RE|RECH|RECT|REF|REFB|REFX|RELI|RI|RILE|RLIN|RPAR|RUND|SECT|SEKT|SLN|SNAP|SPAA|SPAG|SPAN|SPFE|SPUR|STAB|STAN|STRG|SUSP|SYMM|TNDE|TNDP|TXT|URS|USER|VECT|VEKT|VOLL|VSL|VT|WARN|WOSY|YES|ZTVK|ZUST|ZV0|ZWA)(?!\\w)"
+        },
+        {
+          "include": "#normalText"
+        }
+      ]
+    },
+    "module_TEXTILE": {
+      "patterns": [
+        {
+          "name": "support.function.command.sofistik",
+          "match": "(?i)(?:^\\s*|;\\s*)(COMP|CTRL|CUTS|CUTT|ECHO|END|ENDE|GRAV|GRP|GRUP|HEAD|KOPF|LINE|PREP|QUAD|STEU|SYST|TEST)(?=\\b|;|$)"
+        },
+        {
+          "name": "variable.parameter.sofistik",
+          "match": "(?i)(?<!\\w)(ART|BIS|DECL|DECO|DELT|EDGE|EDGI|EXPO|GRUP|I1|I2|I3|I4|I5|I6|I7|I8|I9|LEV|LF|LOCX|M|MNR|N|NAHT|NO|NR|NX|NY|NZ|OPT|PROJ|RAND|TYP|VAL|VON|VX|VY|VZ|W1|W10|W2|W3|W4|W5|W6|W7|W8|W9|WERT|X|XA|XE|Y|YA|YE|Z|ZA|ZE)(?!\\w)"
+        },
+        {
+          "name": "constant.language.enum.sofistik",
+          "match": "(?i)(?<!\\w)(ADJU|AUTO|AVER|CE1|CE2|DE1|DE2|E1|E2|FIX|GEOD|JA|KEEP|MITT|NEIN|NXYZ|ORIG|REST|S1|S2|SOLV|SPEI|STOR|VERS|XNYZ|XX|XYNZ|XYZ|YES|YY|ZZ)(?!\\w)"
+        },
+        {
+          "include": "#normalText"
+        }
+      ]
+    },
+    "module_TUNARS": {
+      "patterns": [
+        {
+          "name": "support.function.command.sofistik",
+          "match": "(?i)(?:^\\s*|;\\s*)(AUSG|BENC|BOGE|DL|ECHO|END|ENDE|FIRS|GEO|HEAD|KOPF|LC|LF|OUTP|PL|ROOF|SIZE|TEST|XL|YL)(?=\\b|;|$)"
+        },
+        {
+          "name": "variable.parameter.sofistik",
+          "match": "(?i)(?<!\\w)(ALFA|BETA|BEZ|C|CDB|CE|COH|CQ|CQE|D|DBL|DINA|DPHI|DPX|DPY|E|ENDE|FIXA|FIXB|FORM|GAM|GINN|H|IERR|INES|KEY|KWH|KWL|LEV|M|MUE|NAME|NO|NR|OCKS|OPT|P|PHI|PIC|PICT|PROB|PROG|PX|PY|QNR|R|RAND|RFAK|RIFT|SEL1|SEL2|SEL3|SEL4|SEL5|SEL6|TE|TEX|TEXT|TFAK|TITL|TYP|VAL|W|X|XCM|XMAX|XMIN|XREF|Y|YCM|YMAX|YMIN|YREF)(?!\\w)"
+        },
+        {
+          "name": "constant.language.enum.sofistik",
+          "match": "(?i)(?<!\\w)(ABOV|ASE|AUS|BELO|FULL|JA|LEFT|LINK|NEIN|NONL|OBEN|OFF|RECH|RIGH|SEPP|STAN|STAR|TALP|THII|UNTE|URS|VOLL|YES|ZTVK)(?!\\w)"
+        },
+        {
+          "include": "#normalText"
+        }
+      ]
+    },
+    "module_WING": {
+      "patterns": [
+        {
+          "name": "support.function.command.sofistik",
+          "match": "(?i)(?:^\\s*|;\\s*)(AND|ARRO|AUSW|BEAM|BEOB|BOX|BRIC|COL2|COLB|COLO|CTRL|CURV|CUTP|DB|DCDB|DDEF|DEFO|DETP|DFNC|DFNK|DGRP|DMET|DRAW|DSGN|DSIR|DUTP|DVAL|DVDF|ECHO|END|ENDE|FAR2|FARB|FARH|FILL|GRID|GRP|GRUP|HEAD|HOEH|INTE|ISOL|KNOT|KOPF|LAST|LC|LEGO|LF|LIST|LOAD|MOVE|NODE|PAGE|PALE|PERS|PFEI|QUAD|RAST|SCH2|SCH3|SCHH|SCHN|SCHR|SECT|SEIT|SEL|SELE|SICH|SIZ2|SIZE|SPUR|STAB|STEU|STRE|STRO|STRU|TEXT|UND|UNIT|VERS|VIEW|VISI|ZUSF)(?=\\b|;|$)"
+        },
+        {
+          "name": "variable.parameter.sofistik",
+          "match": "(?i)(?<!\\w)(A|ABSL|ABSO|ABSQ|ABST|ABSX|ABSY|ABSZ|ACHS|ADD|ADJU|ALIG|ALTE|ANSC|ANZ|ANZD|ANZL|APRU|ARE|ARND|ART|ART2|ART3|ASB|ASCH|AUSW|AVER|AXIS|BAUF|BDSL|BEME|BEOB|BER|BEZ|BFDA|BFDD|BFDK|BFDR|BFRM|BFRP|BGRP|BILD|BIS|BKON|BKPR|BLAU|BLEG|BLIC|BOX|BREI|BRID|BSIR|BSTG|BX|BY|BZ|C1|C10|C11|C12|C13|C14|C15|C16|C17|C18|C19|C2|C20|C21|C22|C23|C24|C25|C26|C27|C28|C29|C3|C30|C31|C32|C33|C34|C35|C36|C37|C38|C39|C4|C40|C41|C42|C43|C44|C45|C5|C6|C7|C8|C9|CDIS|CINC|CROS|CUT|DABS|DAR1|DAR2|DAR3|DAR4|DAR5|DARS|DART|DATE|DB|DBRE|DC|DD|DEF|DEFO|DELO|DELT|DESI|DEX|DH|DIF1|DIF2|DIF3|DIFF|DIG|DIM|DINA|DIRE|DIST|DMAX|DMIN|DMOD|DOFF|DOMA|DOPP|DOPT|DOUB|DP|DQ|DREH|DREL|DRUL|DRUO|DRUR|DRUU|DSCH|DT|DTYP|DUNK|DUSS|DVER|DVL1|DVL2|DVL3|DWIN|DX|EIGE|EINF|EINZ|ELEM|ENO|ENR|EP|ETP1|ETP2|ETP3|ETP4|ETP5|ETP6|ETP7|ETP8|ETYP|EXPO|EXTR|EXTS|EXZE|F|F1|F10|F11|F12|F13|F14|F15|F16|F17|F18|F19|F2|F20|F21|F22|F23|F24|F25|F26|F27|F28|F29|F3|F30|F31|F32|F33|F34|F35|F36|F37|F38|F39|F4|F40|F41|F42|F43|F44|F45|F5|F6|F7|F8|F9|FAC|FAC1|FAC2|FAC3|FACS|FACW|FAK|FAK1|FAK2|FAK3|FAKB|FAKH|FAKS|FAKT|FARB|FARH|FARR|FART|FDAB|FDIC|FDIL|FDIS|FH|FILL|FIRS|FKIN|FLA|FLEG|FLOA|FNK1|FNK2|FNK3|FNK4|FNK5|FNK6|FORM|FREI|FROM|FSHX|FSHY|FVER|GDIV|GFRB|GRNR|GRP|GRUE|GRUP|GTYP|H|H1|H10|H2|H3|H4|H5|H6|H7|H8|HAUF|HDSL|HELL|HFDD|HFDK|HFDM|HFDR|HFDT|HFRM|HFRP|HIDD|HINT|HINX|HINY|HKPA|HKPK|HKPR|HLEG|HMAX|HMIN|HOEH|HS|HSCM|HSCR|HSIR|HSTG|HT|ID|INC|INDX|INIT|INT|KIN2|KIN3|KIND|KOPF|KREF|KW|KWL|LANG|LANI|LANO|LC|LCRV|LEGB|LEGX|LEGY|LENG|LF|LFRB|LFS|LICH|LIN|LINE|LIPX|LIPY|LIPZ|LMAX|LMIN|LOST|LRIC|LRND|LTD|M|MARG|MARK|MASS|MAT|MAX1|MAX2|MAX3|MAXF|MAXH|MAXN|MAXR|MAXW|MAXX|METH|MFAK|MFIX|MHOH|MIN|MIN1|MIN2|MIN3|MINB|MINH|MINN|MINQ|MINW|MITT|MMOD|MNR|MODE|MPKT|MPNT|MPRP|MS|MSCA|NACH|NCRV|ND|NIVE|NMAT|NO|NR|NRST|NUMB|NUME|NUMK|NX|NY|NZ|NZEI|OFF3|OFFC|OFFE|OFFK|OFFP|OFFS|OFFZ|OHNE|OPER|OPT|OPTI|PA10|PA11|PA12|PA13|PA14|PA15|PA16|PA17|PA18|PA19|PA20|PA21|PA22|PA23|PA24|PA25|PA26|PA27|PA28|PA29|PA30|PAG|PAR1|PAR2|PAR3|PAR4|PAR5|PAR6|PAR7|PAR8|PAR9|PERF|PERS|PMAX|PMIN|PMOD|POSD|POSI|POSL|POSO|POSR|POST|POSU|PRIL|PROP|PRUE|PRUX|PRUY|PTOL|QNR|QUER|RAND|RANL|RANO|RANR|RANU|REF|REPR|REST|RESU|REVI|REVX|REVY|RICH|RICX|RICY|RICZ|RMAX|RMIN|RMOD|ROPT|ROT|ROTA|RSCH|RTOL|SBOX|SC|SCHH|SCHR|SCHT|SEL|SELE|SELK|SELN|SEPA|SET|SGRP|SICH|SING|SIZC|SIZH|SIZP|SIZQ|SIZW|SKOP|SMAX|SMIN|SMOV|SPRA|SPRE|STAC|STAL|STAP|STAT|STYP|SUME|SUMM|SUMR|SYST|T|TABS|TEIL|TITL|TKOP|TLEG|TO|TOL|TOLA|TOLW|TOLZ|TOTA|TOTT|TREN|TREV|TT|TYP|TYPE|TZUS|UDIS|UKI2|UKI3|UKIN|UMA2|UMAX|UMBR|UMI2|UMIN|UNI2|UNIA|UNIE|UNII|UNIO|UNIT|UOFF|UPRO|UR|USE|UTP1|UTP2|UTP3|UTP4|UWID|V2|VAL|VAL1|VAL2|VAL3|VAL4|VAL5|VAL6|VAL7|VAL8|VAL9|VERS|VIEW|VISI|VL10|VM3|VMH|VMQ|VON|VOR|VORP|VORT|VSTR|VTYP|VWER|VX|VXCM|VY|VYCM|VZ|W|W2|WERT|WGLA|WIDE|WINK|WKON|X|XMAX|XMIN|Y|YMAX|YMIN|Z|ZMAX|ZMIN|ZUSC|ZUST|ZUSW|ZWIS)(?!\\w)"
+        },
+        {
+          "name": "constant.language.enum.sofistik",
+          "match": "(?i)(?<!\\w)(AA|AAV|AAX|AAXY|AAY|AAZ|AB|ABH|ABI|ABL|ABLH|ABLI|ABLM|ABLQ|ABM|ABO|ABOH|ABOI|ABOM|ABOQ|ABOV|ABQ|ABTR|ABU|ABUH|ABUI|ABUM|ABUQ|ABV|ACCU|ACGE|ACLA|ACOL|ACST|ACTE|ACTX|ACUN|ADDI|AE|AEQU|AFED|AFLO|AFP|AFPM|AFPQ|AFPX|AFPY|AFPZ|AGAM|AGE|AH|AHAT|AHTM|AI|AIH|AIHC|AII|AIL|AILC|AILH|AILI|AILM|AILQ|AIM|AINT|AIO|AIOH|AIOI|AIOM|AIOQ|AIQ|AIR|AIU|AIUH|AIUI|AIUM|AIUQ|AI_C|AK|AKTU|AL|ALAL|ALEL|ALFA|ALFL|ALGL|ALL|ALLA|ALLB|ALLC|ALLE|ALLF|ALLK|ALLL|ALLO|ALLW|ALP|ALPL|ALT|ALVL|ALX|ALXP|ALXX|ALXY|ALY|ALYP|ALYY|ALZ|ALZP|ALZZ|AM|AMAX|AMB|AMIN|AML|AMN|AMO|AMV|AMX|AMXL|AMXY|AMY|AMYL|AMZ|AMZL|ANDN|ANI|ANN|ANTM|AO|AOH|AOI|AOM|AOO|AOOH|AOOI|AOOM|AOOQ|AOQ|AOU|AOUH|AOUI|AOUM|AOUQ|APAT|APSG|AQ|AR|AREA|ARGB|ARNO|ARS|ARS1|ARS2|ARS3|ARSM|AS|AS0|AS1|AS2|AS3|AS4|AS5|AS6|AS7|AS8|AS9|ASA|ASB0|ASB1|ASB2|ASB3|ASB4|ASB5|ASB6|ASB7|ASB8|ASB9|ASBA|ASBB|ASBC|ASBD|ASBE|ASBF|ASEC|ASEK|ASER|ASF|ASFB|ASH|ASI|ASL|ASLC|ASLH|ASLI|ASLM|ASLQ|ASLR|ASLX|ASM|ASO|ASOH|ASOI|ASOM|ASOQ|ASOV|ASOX|ASP|ASPC|ASPM|ASPS|ASPV|ASPX|ASPY|ASPZ|ASQ|ASR|ASS|ASSB|ASSE|ASSG|ASSX|AST|AST0|AST1|AST2|AST3|AST4|AST5|AST6|AST7|AST8|AST9|ASTA|ASTB|ASTC|ASTD|ASTE|ASTF|ASU|ASU0|ASU1|ASU2|ASU3|ASU4|ASU5|ASU6|ASU7|ASU8|ASU9|ASUA|ASUB|ASUC|ASUD|ASUE|ASUF|ASUH|ASUI|ASUM|ASUQ|ASUR|ASUV|ASUX|ASV|ASW|ASX|AS_C|AT|ATXM|ATYM|AUFL|AUS|AUSN|AUSS|AV|AVEC|AVEK|AVR|AVV|AVX|AVY|AW|AWH|AWI|AWL|AWLH|AWLI|AWLM|AWLQ|AWM|AWQ|AWU|AWUH|AWUI|AWUM|AWUQ|AX|AXE|AXGE|AXL|AXLA|AXST|AXTE|AXUN|AXX|AXY|AY|AYL|AYY|AZ|AZL|AZPH|AZZ|A_E|B|B0LC|B0_C|BA|BABL|BADD|BAMN|BAMX|BAQA|BAQE|BAQL|BA_B|BBIL|BCOR|BCRO|BDIF|BDIV|BDPO|BDSM|BDSO|BDSU|BE|BE2K|BE2N|BEAL|BELO|BEND|BENO|BEPL|BEST|BFEN|BFK|BFKN|BIT1|BIT2|BKN|BKNA|BKNF|BKNO|BKRE|BLAS|BLLO|BLUS|BM|BMUL|BNDA|BNDO|BNOD|BOHA|BOHD|BOHL|BOHP|BOHQ|BOHR|BOHS|BOHZ|BOND|BORA|BORE|BORL|BORT|BOUN|BPBP|BPDS|BPIC|BPL|BPNL|BPNO|BPNR|BPOI|BQBE|BRAS|BRIK|BSCH|BSEC|BSHC|BSLC|BSND|BS_C|BT|BTEN|BTPL|BUCK|BV|BVAL|BVOL|BVW|BW|BWIN|BWV|BWX|BWXY|BWY|BWZ|BXX|BXY|BYY|BZZ|CA|CAB|CABL|CAL|CAMC|CAN|CAP|CAPA|CAS|CASB|CASU|CBIL|CCHK|CCR1|CCR2|CCR3|CCSA|CCSE|CCSL|CCW|CD|CD1|CD2|CD3|CDM|CDX|CDY|CECL|CEEL|CEMY|CESP|CESR|CEVZ|CF|CFV|CFX|CFY|CFZ|CGLB|CHS|CIS1|CIS2|CLMB|CM|CMB|CMS|CMV|CMX|CMXY|CMY|CMZ|CNGE|CNGR|CNO|CNS|COD|COM|COMP|COMZ|CONE|CONN|CONS|CONT|COOM|COOP|COOR|COOS|COOX|COOY|COOZ|COR|COSL|COTT|COUP|COVL|COVO|COVU|CP2C|CP2S|CP2W|CPCL|CPIC|CPL|CPM|CPOL|CPU|CQ|CQB|CQBE|CQBN|CQBQ|CQBY|CRA1|CRA2|CRA3|CRAC|CREE|CREV|CS|CS3|CSCA|CSCE|CSCL|CSGB|CSGC|CSGD|CSGL|CSGR|CSGT|CSGV|CSHE|CSI|CSII|CSLC|CSN|CSNG|CSNT|CSPR|CSRI|CST|CSX|CSY|CSZ|CS_C|CTAC|CTAN|CTAT|CTAU|CTXT|CTXY|CTXZ|CTYZ|CU|CURR|CVC|CXX|CXY|CYL|CYLD|CYY|CZZ|D|D3S2|DA00|DA01|DA02|DA03|DA04|DA05|DA06|DA07|DA08|DA09|DA10|DA11|DA12|DA13|DA14|DA15|DA16|DA17|DA18|DA19|DA20|DABT|DADD|DAE|DAFE|DAKT|DALF|DAMA|DAQ|DARB|DARE|DASB|DASD|DASF|DASS|DASZ|DAVE|DAXS|DB8A|DB8I|DB8M|DB8N|DBAU|DBEM|DBET|DBFK|DBGN|DBGP|DBGR|DBIT|DBLA|DBLD|DBLF|DBNE|DBQK|DBR0|DBR1|DBR2|DBR3|DBRM|DBRN|DBRV|DBSC|DBSR|DBTA|DBTN|DBTO|DBTP|DBTQ|DBTS|DBW1|DBW2|DBW3|DBW4|DBWL|DBWM|DBWR|DBWV|DBX|DBY|DC1|DC2|DC3|DCDM|DCDR|DCE0|DCH|DCI|DCKY|DCKZ|DCL|DCLF|DCLH|DCLI|DCLQ|DCMY|DCMZ|DCN|DCO|DCOH|DCOI|DCON|DCOQ|DCOV|DCQ|DCSA|DCSB|DCSM|DCSN|DCSX|DCU|DCUH|DCUI|DCUQ|DCUR|DCUT|DCV|DCW|DCWU|DCWV|DCXZ|DCYX|DCZX|DD1H|DD1T|DD1Z|DDE1|DDE2|DDED|DDES|DDEX|DDIV|DDMY|DDMZ|DDSM|DDSX|DDSY|DDTN|DDTO|DDVT|DECO|DECX|DECY|DECZ|DEDG|DEFB|DEFE|DEFF|DEFL|DEFX|DEFY|DEFZ|DEG|DEGH|DEGL|DEGO|DEGW|DEKO|DEMS|DENA|DENL|DENW|DEP|DEQ|DEQ0|DEQU|DER1|DER2|DER3|DERG|DERH|DERO|DEXP|DEXZ|DEYZ|DEZO|DEZU|DFAL|DFAN|DFAR|DFCM|DFCP|DFCQ|DFD1|DFD2|DFD3|DFDM|DFED|DFEN|DFFL|DFGA|DFLA|DFLN|DFLR|DFRI|DFRR|DFVO|DGAL|DGAR|DGCT|DGEO|DGK|DGLN|DGLS|DGMB|DGMT|DGMY|DGMZ|DGN|DGPT|DGQ|DGTR|DGTX|DGTY|DGTZ|DGVO|DGVY|DGVZ|DH31|DH32|DH33|DH3A|DHC|DHD1|DHD2|DHDH|DHN1|DHN2|DHNH|DHOH|DHS1|DHS2|DHSH|DHT1|DHT2|DHTH|DI|DI1|DI2|DI2D|DI2E|DI3|DI3D|DIA|DIAM|DIB|DIC|DIF|DIH|DII|DIIR|DIIS|DIL|DILH|DILI|DILQ|DIML|DINK|DIO|DIOH|DIOI|DIOQ|DIQ|DIR|DIR1|DIR2|DIR3|DIRX|DIRY|DIRZ|DIS|DISO|DISP|DIU|DIUH|DIUI|DIUQ|DIV|DKDM|DKDN|DKDO|DKDU|DKDX|DKEM|DKEX|DKFE|DKG|DKI|DKLF|DKLN|DKM|DKNG|DKNN|DKOK|DKOP|DKTR|DKTX|DKTY|DKTZ|DL|DLAR|DLAS|DLBW|DLCT|DLDD|DLED|DLF|DLFF|DLIN|DLND|DLNE|DLNH|DLNO|DLST|DLVE|DLX|DLY|DLZ|DM|DMAT|DMH|DMI|DML|DMLF|DMLH|DMLI|DMLQ|DMNR|DMO|DMOH|DMOI|DMOQ|DMQ|DMSK|DMU|DMUH|DMUI|DMUL|DMUQ|DNAL|DNBE|DNBR|DNCR|DNEB|DNGL|DNJN|DNLB|DNLC|DNLF|DNLN|DNLY|DNM|DNMA|DNMB|DNMR|DNMT|DNON|DNQK|DNRA|DNRH|DNRM|DNRO|DNSB|DNSC|DNST|DNZ|DN_B|DN_C|DO1H|DO1T|DO1Z|DOBL|DOM|DORT|DPAG|DPAT|DPFN|DPFS|DPKD|DPKT|DPLF|DPOI|DPP|DPQ|DPRL|DPRS|DPS|DPSS|DPTD|DPZ|DQ4A|DQ4I|DQ4M|DQ4N|DQCT|DQER|DQGN|DQGR|DQLF|DQND|DQNE|DQPM|DQPT|DQTN|DQTP|DQUD|DQUE|DQUN|DQUR|DR2X|DR2Y|DR2Z|DRAN|DREP|DRHM|DRKN|DRON|DROS|DRUC|DRUS|DRUX|DRUY|DRUZ|DSED|DSEN|DSGP|DSIG|DSIN|DSIS|DSLF|DSLL|DSLN|DSLP|DSLS|DSLT|DSLV|DSPO|DSPU|DSQR|DSTA|DSTD|DSTN|DSTR|DSTS|DSTU|DSUB|DSWL|DSYS|DS_B|DTAB|DTEN|DTI2|DTIM|DTLF|DTMX|DTRB|DTWR|DTXT|DTXY|DTY|DTY2|DTZ|DUCT|DUMB|DUNC|DUNI|DUS|DUSR|DUST|DV|DV2D|DVBD|DVCO|DVEC|DVED|DVEK|DVK|DVQ|DVS3|DVSM|DVSN|DVSO|DVSR|DVSU|DVTE|DW|DWAL|DWG|DWKL|DWKT|DWL|DWTN|DWV|DWW|DXL|DXV|DXX|DXY|DXZ|DY|DYL|DYV|DYY|DYZ|DZ|DZBT|DZD1|DZD2|DZDX|DZDY|DZL|DZSM|DZSX|DZSY|DZV|DZZ|D_AN|D_EQ|D_GE|D_GT|D_IF|D_LE|D_LT|D_NE|D_OR|D_RW|D_ST|E|E1|E2|E2K|E2N|E3|E4|E5|E6|E7|E90|E90D|EA|EAE|EAMN|EAMX|EBET|EBIT|EBSR|ECCE|ECDA|ECDB|ECLC|ECON|EC_C|EE|EE2K|EE2N|EFEG|EFEM|EFEN|EFEQ|EFFS|EFKR|EFLD|EFLE|EFLK|EFLM|EFLT|EFLU|EFMA|EFME|EFPE|EFPK|EFPM|EFT0|EFTD|EFVM|EFVN|EFVQ|EFW0|EFWF|EG|EG3|EGEN|EGX|EGXY|EGXZ|EGY|EGYZ|EGZ|EHHA|EHHP|EIIL|EIIO|EIIU|EIL|EIN|EIN1|EIN2|EIN3|EINA|EINB|EING|EINV|EIO|EIU|EIY|EIYE|EIZ|EIZE|EKLB|EKLD|EKLK|EKLM|EKLV|EKME|EKON|EKPE|ELAS|ELEG|ELIM|ELIN|ELIQ|ELLD|ELLK|ELLM|ELLT|ELLU|ELLV|ELLW|ELME|ELMX|ELMY|ELMZ|ELPE|ELPK|ELPM|ELPX|ELPY|ELPZ|ELSN|ELST|ELT0|ELTD|ELVM|ELVN|ELVQ|ELWI|EM|EMAX|EMD|EMIN|EMOM|EMPT|EMT|EMY|EMZ|EN|ENL|ENPL|ENTA|ENTC|ENU|ENUT|EPAA|EPAI|EPIL|EPNL|EPNO|EPNU|EPPL|EPS|EPSC|EPSL|EPSO|EPSR|EPST|EPSU|EPSX|EPSY|EPSZ|EPTL|EPTO|EPTU|EQ|EQUI|EREC|ERET|ERIN|ERIS|ERMA|ERMI|ERXY|ES|ESD|ESG|ESHY|ESHZ|ESTD|ESTZ|ESUM|ET|ETD|ETRA|ETSY|ETSZ|ETXY|EVEG|EVL|EVLC|EVLD|EVLK|EVLM|EVLS|EVLT|EVLV|EVO|EVPK|EVU|EVY|EVZ|EX|EXCY|EXCZ|EXD|EXHY|EXHZ|EXL|EXO|EXSY|EXSZ|EXU|EXX|EXY|EXYD|EXYL|EXYO|EXYU|EXZ|EXZB|EXZG|EXZH|EXZL|EXZO|EXZS|EXZU|EXZY|EXZZ|EY|EYD|EYL|EYO|EYU|EYY|EYZ|EZ|EZD|EZMA|EZMI|EZZ|F0|FACH|FACV|FAKV|FASB|FAST|FASU|FAUL|FBIT|FCM|FCMA|FCMD|FCMR|FCP|FCPR|FCQ|FCQR|FCS|FDAR|FEDE|FEG|FEM|FEN|FENS|FEQ|FFAZ|FFLI|FFLR|FFRZ|FFVZ|FGAP|FIND|FIX|FIXB|FIXC|FIXL|FKOH|FKR|FKS|FL|FLAE|FLD|FLDD|FLDZ|FLE|FLI2|FLI3|FLI4|FLI5|FLIE|FLIK|FLIO|FLIU|FLK|FLKO|FLM|FLNR|FLSD|FLSZ|FLT|FLU|FLX|FLY|FLYC|FLYD|FLYT|FLYZ|FLZ|FMA|FME|FMUE|FP|FPE|FPIC|FPK|FPM|FPQ|FPX|FPY|FPZ|FRGL|FRIR|FRIS|FSKL|FT0|FTD|FULE|FULL|FVM|FVN|FVOR|FVQ|FW0|FWF|FXX|FYY|FZZ|G|G2K|G2N|GALL|GAM|GAMA|GAR|GARB|GARL|GAUS|GAY|GAZ|GBHC|GBLC|GB_C|GDY|GDZ|GE0|GENA|GENE|GENR|GH|GIT|GK|GKY|GKZ|GLAS|GLN|GLNB|GLNL|GLNR|GLNS|GLOB|GLRL|GMAT|GMAX|GMB|GMB1|GMB2|GMB3|GMB4|GMB5|GMBD|GMBL|GMBP|GMBS|GMBW|GMBZ|GMNO|GMRN|GMT|GMT1|GMT2|GMT3|GMT4|GMT5|GMTD|GMTL|GMTP|GMTS|GMTZ|GMY|GMY1|GMY2|GMY3|GMY4|GMY5|GMYD|GMYL|GMYP|GMYS|GMYZ|GMZ|GMZ1|GMZ2|GMZ3|GMZ4|GMZ5|GMZD|GMZL|GMZP|GMZS|GMZZ|GN|GNC1|GNC2|GNC3|GNC4|GNC5|GND|GNL|GNP|GNR|GNS|GNZ|GPRL|GPT|GPTB|GPTL|GPTR|GQ|GR|GRAN|GRE|GREN|GRL|GRND|GRPL|GSCH|GSEC|GSTR|GUDE|GV|GVEC|GVEK|GVO|GVOB|GVOL|GVW|GVY|GVY1|GVY2|GVY3|GVY4|GVY5|GVYD|GVYL|GVYP|GVYS|GVYZ|GVZ|GVZ1|GVZ2|GVZ3|GVZ4|GVZ5|GVZD|GVZL|GVZP|GVZS|GVZZ|GW|GWV|GWX|GWXY|GWY|GWZ|GX|GXY|GY|GZ|H2O|HALL|HATC|HC|HDGR|HDH|HDR|HEAT|HEM|HEN|HF|HFL|HFR|HFVX|HFVY|HFVZ|HI|HII|HIL|HILH|HILI|HILQ|HING|HIO|HIOH|HIOI|HIOQ|HIU|HIUH|HIUI|HIUQ|HL|HLEV|HM|HMB|HMB1|HMB2|HMB3|HMB4|HMB5|HMBC|HMBL|HMBP|HMBS|HMBT|HMFF|HMFO|HMFP|HMT|HMT1|HMT2|HMT3|HMT4|HMT5|HMTC|HMTL|HMTP|HMTS|HMTT|HMY|HMY1|HMY2|HMY3|HMY4|HMY5|HMYC|HMYL|HMYP|HMYS|HMYT|HMZ|HMZ1|HMZ2|HMZ3|HMZ4|HMZ5|HMZC|HMZL|HMZP|HMZS|HMZT|HN|HNC|HNC1|HNC2|HNC3|HNC4|HNC5|HNL|HNP|HNS|HNT|HOPT|HPCF|HPI1|HPI2|HPI3|HPI4|HPI5|HPPT|HPT|HPW|HRLI|HRLQ|HROI|HROQ|HRUI|HRUQ|HS3D|HSC|HSE|HSL|HSM|HSO|HSP|HSU|HSX|HSY|HSZ|HTAU|HTC|HTD|HTE|HTG|HTK|HTKO|HTM|HTUL|HTUM|HTUO|HTUU|HTV|HTX|HTY|HTZ|HVM|HVMM|HVMO|HVMW|HVXK|HVXV|HVY|HVY1|HVY2|HVY3|HVY4|HVY5|HVYC|HVYK|HVYL|HVYP|HVYS|HVYT|HVYV|HVZ|HVZ1|HVZ2|HVZ3|HVZ4|HVZ5|HVZC|HVZK|HVZL|HVZP|HVZS|HVZT|HVZV|HW|HWA|HWD|HXYX|HXYY|HXZX|HXZZ|HYAD|HYAZ|HYFC|HYFD|HYFK|HYFS|HYFT|HYFZ|HYPO|HYRC|HYRT|HYZY|HYZZ|I1|I2|IBA1|IBA2|IBA3|IBSR|ICF|ICS1|ICS2|ICS3|IDGE|IDV|IDX|IDXY|IDY|IDZ|IEN|IFCL|IGNO|ILLC|IL_C|IM|IMB|IMPO|IMT|IMX|IMXY|IMY|IMZ|IN|IN1|IN2|INFI|INK|INNE|INOU|INP|INP1|INP2|INP3|INPA|INPB|INPV|INR|INX|INXY|INY|IR|IRV|IRX|IRXY|IRY|IRZ|IR_C|IS1|IS1L|IS1M|IS1O|IS1U|IS2|IS2L|IS2M|IS2O|IS2U|ISLC|IS_C|IT|IU|IUV|IUX|IUXY|IUY|IUZ|IV|IVX|IVY|IVZ|IY|IYE|IYZ|IYZE|IZ|IZE|JA|JAL|JILC|JI_C|JR_C|K|K1|K1AN|K1CA|K1CS|K1DA|K1DI|K1DW|K1FS|K1FW|K1MA|K1RA|K1SW|K1TE|K1TS|K1WI|K1ZE|K1ZF|K2|K2AN|K2CA|K2CS|K2DA|K2DI|K2DW|K2FS|K2FW|K2MA|K2RA|K2SW|K2TE|K2TS|K2WI|K2ZE|K2ZF|K3AN|K3CA|K3CS|K3DA|K3DI|K3DW|K3FS|K3FW|K3MA|K3RA|K3SW|K3TE|K3TS|K3WI|K3ZE|K3ZF|KAPA|KETT|KEX|KFED|KFL|KFLK|KFLX|KFLY|KFLZ|KFX|KFXY|KFXZ|KFYZ|KG|KGEO|KI|KIK|KIM|KINE|KINI|KINL|KK|KKOM|KKOR|KKP|KLB|KLD|KLF1|KLF2|KLF3|KLK|KLM|KLUF|KLV|KM|KMB|KME|KMV|KMX|KMXY|KMY|KMZ|KNIC|KNO|KNO1|KNO2|KNO3|KNO4|KNO5|KNO6|KNO7|KNO8|KNR|KOMP|KON|KONE|KONS|KONT|KOOM|KOOQ|KOOR|KOOS|KOOT|KOOX|KOOY|KOOZ|KOP|KOPI|KOPL|KOPP|KOR|KPE|KPX|KPY|KPZ|KREU|KRIE|KSIG|KUG|KUGA|KV|KX|KXX|KXY|KY|KYY|KZ|KZZ|L0|LADE|LAGE|LAR|LARD|LARK|LARM|LARX|LARY|LARZ|LAY|LAYE|LCX|LCY|LCZ|LDAR|LEER|LEFT|LEG|LFAC|LFAK|LFGR|LFR|LFX|LFY|LFZ|LG_1|LG_2|LG_3|LG_4|LILO|LIM|LIMI|LINK|LIQ|LLAS|LLD|LLK|LLM|LLT|LLU|LLV|LLW|LMAT|LME|LNG|LOCA|LOES|LOKA|LONG|LOWE|LPE|LPK|LPM|LSI|LSN|LST|LT0|LVEC|LVEK|LVFL|LVM|LVN|LVQ|LWI|M001|M002|M003|M004|M005|M006|M007|M008|M010|M011|M014|M015|M016|M017|M018|M019|M020|M2PC|M2PD|M2PL|M2PM|M90|M901|M902|M903|M904|M905|M906|M907|M908|M909|M90D|M910|M911|M999|MA|MA1|MA2|MA3|MAA|MAB|MABL|MAH|MAI|MAL|MALH|MALI|MALQ|MAO|MAOH|MAOI|MAOQ|MAPL|MAQ|MAS|MATA|MATC|MATL|MATQ|MATR|MAU|MAUH|MAUI|MAUQ|MAX|MAXC|MAXP|MAXV|MAXZ|MB|MBLU|MBPC|MBPD|MBPL|MBPM|MBW|MBWL|MCL|MDC|MEAS|MEMB|MER|MERV|MERX|MERY|MERZ|MESH|MESS|MET|METV|METX|METY|METZ|MF|MFRF|MFRO|MFRP|MG|MGRE|MI|MI1|MI2|MI3|MIA|MIB|MIBL|MID|MIDD|MIH|MII|MIL|MILH|MILI|MILQ|MINC|MINF|MIO|MIOH|MIOI|MIOQ|MIPL|MIQ|MIS|MISE|MIT|MIU|MIUH|MIUI|MIUQ|MM|MMP|MN|MNOL|MNRL|MNRV|MNRX|MNRY|MNRZ|MNT|MNTV|MNTX|MNTY|MNTZ|MODA|MODW|MOFA|MOHR|MOM|MONO|MORW|MP1|MP10|MP11|MP12|MP2|MP3|MP4|MP5|MP6|MP7|MP8|MP9|MPIL|MRED|MRNL|MRNO|MSD|MSH|MSHA|MSHE|MSHF|MSHL|MSHP|MSIK|MSLC|MSMA|MSMI|MSR|MS_C|MT|MT1|MT2|MTAL|MTCL|MTPB|MTPC|MTPD|MTPK|MTPL|MTPM|MTPN|MTPS|MTQL|MTRL|MUE|MUET|MUL|MWK|MX|MXCC|MXCT|MXP|MXX|MXY|MXZ|MY|MYP|MYPC|MYPD|MYPL|MYPM|MYY|MYZ|MZ|MZP|MZPC|MZPD|MZPL|MZPM|MZZ|N|N1|N2|NA|NAME|NBLC|NBPC|NB_C|NCOM|NCOR|NDEL|NDIM|NDY|NDZ|NEBE|NEG1|NEG2|NEGS|NEGX|NEGY|NEGZ|NEIL|NEIN|NEU|NEW|NEX|NEXT|NFL|NFLK|NFLX|NFLY|NFLZ|NFXY|NFXZ|NFYZ|NGEO|NI|NII|NLBT|NLCO|NLDM|NLEF|NLFR|NLGE|NLLC|NLLG|NLLS|NLLY|NLMS|NLS|NLS1|NLS2|NLS3|NLSM|NLTC|NLTG|NLTS|NLTY|NLUS|NM|NMAX|NN|NNO|NNT|NOD1|NOD2|NOD3|NOD4|NOD5|NOD6|NOD7|NOD8|NOHE|NPC|NPD|NPL|NPLA|NPM|NRA|NRKP|NRQ|NRQL|NRXY|NS|NSE|NSL|NSLC|NSM|NSO|NSP|NST|NSU|NS_C|NT|NTM|NTXY|NULL|NVS|NXX|NXY|NYY|NZLC|NZPC|NZ_C|OAL|OBEN|OBUN|OD|ODE|ODEK|ODER|ODK|ODL|ODV|ODX|ODXL|ODXY|ODY|ODYL|ODZ|ODZL|OELB|OESB|OE_B|OFF|OFFL|OLD|OLDG|ON|ONLY|OPTG|OR|ORIL|ORL|ORN|ORV|ORX|ORXL|ORXY|ORY|ORYL|ORZ|ORZL|OU|OUL|OUT|OUV|OUX|OUXL|OUXY|OUY|OUYL|OUZ|OUZL|OVER|P|PA|PAAR|PABL|PAE|PAIR|PAKO|PANF|PAR|PARA|PART|PAT|PATC|PATG|PATL|PATT|PAX|PAY|PAZ|PB|PBE|PBEG|PCLA|PCOH|PDIM|PEFF|PEND|PENW|PF|PG|PGAM|PH|PHAN|PIPE|PKOH|PL|PLAN|PLAP|PLDL|PLDU|PLEG|PLF|PLON|PM|PM1|PM2|PMF|PMH|PMHI|PMI|PMI1|PMI2|PMID|PMIT|PMTI|PMUE|PMX|PMXI|PMXY|PMY|PMYI|PMZ|PMZI|PN|PN1|PN2|PNH|PNHI|PNI|PNI1|PNI2|PNS|PNSI|PNX|PNXI|PNXY|PNY|PNYI|POIN|POLO|POLY|PORE|PORW|POS1|POS2|POSS|POSX|POSY|POSZ|POT|PP|PPCO|PPLA|PPMX|PPP|PQ|PR|PRB|PRDF|PRE|PRES|PREV|PRGR|PROC|PROZ|PRST|PRSX|PRSY|PRSZ|PRTP|PRWC|PS|PSEC|PSEK|PSIG|PT|PTR|PTRX|PTRY|PTRZ|PTT|PTX|PTY|PTZ|PUNC|PUT|PUTG|PV|PVAL|PVI|PVMX|PVX|PVXI|PVY|PVYI|PVZ|PVZI|PX|PXLA|PXP|PXX|PXY|PXYP|PXYS|PXZ|PXZP|PXZS|PY|PYP|PYY|PYZ|PYZP|PYZS|PZ|PZP|PZZ|Q|QBAA|QBAE|QBAL|QBET|QCOR|QCOX|QCOY|QCOZ|QFNR|QHS|QIS1|QIS2|QK|QKN|QKNO|QKO|QKOR|QKOX|QKOY|QKOZ|QLAS|QN|QNOD|QNRA|QNRL|QNS|QOTD|QOTX|QOTY|QOU|QOXY|QS3|QSCH|QSCL|QSEC|QSI|QSII|QSLL|QSN|QSNT|QST|QSTR|QSX|QSY|QSZ|QTAK|QTAN|QTAT|QTAU|QTBT|QTEN|QTXY|QTXZ|QTYZ|QUBE|QUCB|QUDS|QUHG|QULO|QUMO|QUNO|QUNR|QUPI|QUSI|QUSL|QUSP|QUST|QUTI|QUTR|QUZT|QV|QVK|R|R2TR|RAL|RAMA|RAMI|RAMN|RAMX|RAUM|RC|RCM|RCN|RCN2|RCN3|RCT|RCX|RCY|RCZ|RD|RDEF|RDN|RDN2|RDN3|RDT|RDX|RDY|RDZ|RE|RECH|REDF|RELZ|REM|REMV|REMX|REMY|REMZ|REPE|REPL|REV|REX|REXY|REY|REZ|RGB|RGB2|RGBD|RGBH|RGBL|RGRD|RHAT|RIC|RIGH|RIN|RISS|RKL1|RKL2|RKL3|RKM|RKN|RKS|RKT|RKX|RKXY|RKY|RKZ|RL|RM|RMAS|RMAT|RMD|RMM|RMN|RMS|RMT|RMX|RMXY|RMY|RMZ|RN|RND|RNG0|RNG1|RNG2|RNG3|RNG4|RNG5|RNG6|RNG7|RNG8|RNG9|ROCK|ROHR|RPAT|RPL|RPLF|RPR|RPRB|RPRW|RS|RSD|RSTA|RT|RTD|RTRP|RV|RW|RWC|RX|RXD|RXL|RXY|RXYD|RY|RYD|RYL|RZ|RZD|RZL|S|S0|S21L|S21O|S21U|S22L|S22O|S22U|S2L|S2LN|S2LT|S2LX|S2LY|S2NL|S2NO|S2NU|S2O|S2ON|S2OT|S2OX|S2OY|S2SL|S2SO|S2SU|S2TL|S2TO|S2TU|S2U|S2UN|S2UT|S2UX|S2UY|S2VL|S2VO|S2VU|S3D1|S3D2|S3D3|S3NL|S3NM|S3NO|S3NU|SADD|SADX|SADY|SALC|SAMN|SAMX|SAPC|SAVE|SA_C|SBBW|SBCT|SBIL|SBMT|SBPO|SBPT|SBSB|SBSC|SBSM|SBSP|SBZM|SBZX|SBZY|SCBN|SCCB|SCCT|SCF|SCHE|SCHW|SCL|SCM|SCM2|SCMB|SCMR|SCMT|SCMY|SCMZ|SCN|SCOH|SCP|SCPR|SCQ|SCQR|SCRA|SCRE|SCRR|SCUT|SCVY|SCVZ|SD|SD1|SD2|SD3|SDBW|SDIF|SDIL|SDIV|SDL|SDLA|SDLI|SDM|SDMA|SDO|SDO1|SDO2|SDO3|SDOA|SDOI|SDOM|SDPL|SDPO|SDPT|SDPU|SDRF|SDSS|SDTD|SDTM|SDTX|SDTY|SDU|SDU1|SDU2|SDU3|SDUA|SDUI|SDUM|SDV|SEGL|SEIL|SEN|SENK|SERI|SETZ|SG|SG1|SG2|SG3|SGA|SGAH|SGAP|SGB|SGH|SGI|SGL|SGLH|SGLI|SGLQ|SGMA|SGMI|SGO|SGOH|SGOI|SGOQ|SGP|SGPM|SGQ|SGS|SGSI|SGSS|SGSW|SGTD|SGU|SGUH|SGUI|SGUQ|SH0|SH1|SH10|SH15|SH2|SH20|SH3|SH30|SH5|SHD|SHDC|SHDP|SHDX|SHDY|SHOR|SHZ|SHZC|SHZP|SHZX|SHZY|SI|SIDE|SIE|SIF|SIG2|SIGC|SIGD|SIGL|SIGO|SIGP|SIGT|SIGU|SIGV|SIGW|SIGZ|SII|SIIE|SIII|SIIL|SIIM|SIIO|SIIP|SIIU|SIL|SIM|SIN|SINK|SIO|SIP|SIR|SIU|SKOR|SL|SLAR|SLBE|SLLL|SLVL|SLXA|SLXI|SLYA|SLYI|SM|SMAL|SMAO|SMAU|SMB|SMIL|SMIO|SMIU|SML|SMLM|SMO|SMOK|SMOM|SMU|SMUE|SMUL|SMUM|SMV|SMX|SMXL|SMXY|SMY|SMYL|SMZ|SMZL|SN|SN2|SN3|SNCT|SNE|SNI|SNL|SNLC|SNM|SNOL|SNOW|SNP|SNT|SNTL|SNTM|SNTO|SNTU|SNU|SN_C|SP|SPAC|SPC|SPCC|SPCP|SPCX|SPCY|SPEC|SPEG|SPEI|SPH|SPHD|SPIC|SPM|SPRI|SPT|SPTC|SPTP|SPTX|SPTY|SPV|SPX|SPY|SPZ|SQ2|SQ3|SQI|SR|SR1|SR2|SR3|SRL1|SRL2|SRL3|SRLM|SRM|SRMA|SRMN|SRMX|SRMY|SRMZ|SRU1|SRU2|SRU3|SRUM|SRX|SRY|SRZ|SSIG|SSL1|SSL2|SSL3|SSLM|SSMA|SSO1|SSO2|SSO3|SSOM|SSPR|SSR|SSS|SSTR|SSU1|SSU2|SSU3|SSUM|SSV|ST|ST3|STAE|STAN|STAU|STCT|STE|STEI|STEL|STEP|STEX|STEY|STFX|STFY|STGL|STI|STIF|STL|STM|STNR|STP|STPT|STR|STRA|STRP|STS|STSB|STSL|STU|STUE|STUS|STV1|STV2|STV3|STV4|STV5|STV6|STV7|STV8|STV9|SUM|SV|SV10|SVL|SVM|SVO|SVPT|SVU|SW3|SWCT|SWEL|SWL|SWL1|SWL2|SWL3|SWMT|SWN|SWNL|SWNM|SWNO|SWNU|SWPO|SWPT|SWRF|SWS1|SWS2|SWS3|SWSC|SWSL|SWSM|SWSP|SWST|SWVT|SWWA|SWWB|SX|SXE|SXL|SXM|SXO|SXP|SXU|SXX|SXY|SY|SYE|SYIE|SYIR|SYL|SYM|SYO|SYP|SYU|SYY|SZ|SZBW|SZE|SZL|SZP|SZPH|SZPT|SZRF|SZSS|SZTD|SZZ|S_DR|S_DT|S_DX|S_DY|S_MX|S_MY|S_MZ|S_PT|S_PX|S_PY|S_PZ|S_RZ|S_UT|S_UX|S_UY|S_UZ|TADD|TAMN|TAMX|TAND|TANR|TAP|TAU|TAU0|TAUM|TBAD|TBAN|TBAX|TBDF|TBDV|TBMA|TBMI|TBML|TCF|TCOM|TCR1|TCR2|TCR3|TD|TDEL|TDIF|TDIV|TDN|TDSI|TE|TE0|TEAN|TEAX|TED|TEMA|TEMI|TEMN|TEMP|TEMX|TEMY|TEMZ|TEND|TEX|TEY|TEZ|THG|THRC|THRU|TK|TK0|TKN|TKY|TKZ|TLCY|TLCZ|TLUY|TLUZ|TMAX|TMIN|TMPK|TMUL|TNM|TOBO|TOG|TOHT|TOWR|TP|TRAN|TRAP|TRAX|TRB|TRBD|TRBK|TRBM|TRBX|TRBY|TRBZ|TRMA|TRMI|TRUS|TSAD|TSAN|TSAX|TSCR|TSD|TSDF|TSDV|TSGA|TSI|TSMA|TSMI|TSML|TSPR|TSRR|TSYI|TSYR|TTM|TVG|TWAR|TWID|TWIS|TWRA|TWRB|TWRH|TWRL|TWRZ|TX|TXM|TXR|TXY|TXYE|TXYL|TXYM|TXYO|TXYP|TXYU|TXZ|TXZE|TXZP|TY|TYM|TYR|TYZ|TYZE|TYZP|TZG|U|UDIF|UEBE|UL|ULCT|ULM2|ULMB|ULMT|ULMY|ULMZ|ULN|ULSC|ULT0|ULVY|ULVZ|UMDR|UNDK|UNDR|UNK|UNTE|UPPE|URI|URIC|URS|USD1|USD2|USD3|USD4|USD5|USD6|USD7|USD8|USER|USP1|USP2|USP3|USP4|USP5|USP6|USP7|USP8|USTR|UT|UTIC|UTIL|UUN|UUT|UUX|UUXY|UUY|UUZ|UV|UVST|UWRN|UX|UXL|UXS|UXY|UXYZ|UY|UYL|UYS|UZ|UZL|UZS|V|VA|VAR|VARC|VARF|VARI|VAV|VAX|VAXY|VAY|VAZ|VBBT|VBDF|VBST|VBTB|VBTP|VCCW|VECT|VED|VEDR|VEG|VEIN|VEKT|VER|VERB|VERF|VERT|VERZ|VFM|VFS|VGLB|VGRP|VK|VKA|VKN|VLC|VLD|VLK|VLM|VLS|VLT|VLV|VMIS|VN|VNON|VOL|VOLE|VOLL|VOLU|VPK|VPO|VPOL|VQ|VR|VRAT|VRBA|VRBL|VRGB|VRGD|VRGH|VRGL|VRTR|VSD|VSG|VSGB|VSGH|VSGL|VSGV|VSMA|VSML|VSMO|VSMU|VSRI|VSV|VSVB|VT|VV|VXX|VXY|VYPC|VYPD|VYPL|VYPM|VYY|VZPC|VZPD|VZPL|VZPM|WARM|WARP|WC|WDEF|WDRU|WEG|WG|WIND|WING|WINX|WINY|WINZ|WK|WK1|WK2|WK3|WKA|WKH|WKI|WKL|WKL1|WKL2|WKL3|WKLH|WKLI|WKLM|WKLQ|WKM|WKO|WKO1|WKO2|WKO3|WKOH|WKOI|WKOM|WKOQ|WKQ|WKU|WKU1|WKU2|WKU3|WKUH|WKUI|WKUM|WKUQ|WL|WLL|WLMX|WO|WOMX|WPRE|WRK1|WRK2|WRL|WRN|WRO|WRU|WT|WT2|WU|WUMX|WV|WVY|WVZ|WW|WX|WXX|WY|WYY|WZ|WZZ|XAHR|XAQR|XARB|XBEN|XBIE|XCOM|XCON|XCS|XDRU|XEND|XFCB|XFMB|XHS|XINT|XM|XMS|XNRQ|XOUT|XPLA|XQS|XS|XSNO|XSPR|XV|XVI1|XVI2|XVI3|XVI4|XVOU|XWRK|XX|XY|XYZ|XZ|X_|YES|YESL|YIE2|YIE3|YIE4|YIE5|YIEK|YIEL|YM|YS|YSE|YSMP|YSPC|YSPD|YSPL|YSPM|YV|YX|YY|YZ|Y_|ZBIL|ZENT|ZERO|ZKL1|ZKL2|ZKL3|ZKOM|ZLEV|ZM|ZN|ZS|ZS2K|ZS2R|ZS2S|ZSE|ZSMP|ZSPC|ZSPD|ZSPL|ZSPM|ZTVK|ZUC|ZUF|ZUGS|ZUK|ZUP|ZUS|ZUSA|ZUV1|ZUV2|ZUV3|ZUV4|ZUV5|ZUV6|ZUV7|ZUV8|ZUV9|ZV|ZV10|ZWAN|ZX|ZXX|ZY|ZYL|ZYLA|ZYY|ZZ|ZZZ|Z_)(?!\\w)"
+        },
+        {
+          "include": "#normalText"
+        }
+      ]
+    }
+  }
+}

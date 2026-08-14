@@ -1,0 +1,24 @@
+{
+  "name": "SOFiSTiK DEF",
+  "scopeName": "source.sofistik-def",
+  "patterns": [
+    {
+      "name": "comment.line.number-sign.sofistik-def",
+      "match": "^\\s*(#.*)$"
+    },
+    {
+      "match": "^\\s*([\\w.]+)\\s*(=)\\s*(.*)$",
+      "captures": {
+        "1": {
+          "name": "variable.other.key.sofistik-def"
+        },
+        "2": {
+          "name": "keyword.operator.assignment.sofistik-def"
+        },
+        "3": {
+          "name": "string.unquoted.value.sofistik-def"
+        }
+      }
+    }
+  ]
+}
